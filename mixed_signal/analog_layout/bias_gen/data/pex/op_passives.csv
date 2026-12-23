@@ -1,0 +1,12 @@
+name,model,value,unit,note
+XR1,ppolyf_u,4082.69,ohm,one strip
+XR_string,ppolyf_u,20413.4,ohm,5 strips
+XCP,cap_mim_2f0_m4m5_noshield,1.01628e-12,F,AC 1e+06 Hz
+XCN,cap_mim_2f0_m4m5_noshield,1.01628e-12,F,AC 1e+06 Hz
+v_ns,,0.0697401,V,node
+v_nb,,0.626447,V,node
+v_pb,,2.51462,V,node
+i_icmp,,3.24601e-06,A,icmp0
+i_iramp,,3.25726e-06,A,iramp
+i_ivref,,1.11677e-05,A,ivref
+i_vdd,,4.55771e-05,A,isup

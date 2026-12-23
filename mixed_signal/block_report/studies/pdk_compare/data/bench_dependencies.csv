@@ -1,0 +1,6 @@
+block,loads,files
+comparator,Analog_top;bias_gen,"Analog_top: comparator_sch.py | bias_gen: gain_pvt.py,intent.py"
+latch,Analog_top,Analog_top: xschemrc
+sample_seq,Analog_top,Analog_top: xschemrc
+ramp_simple,ic_source;vrlo_ref,ic_source: adc4.py | vrlo_ref: rs_common.py
+cell_trannoise,Analog_top,"Analog_top: ct.sh,ct_bench.py,ct_netlist.py,ct_xtb.py"

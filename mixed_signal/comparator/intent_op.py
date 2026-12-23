@@ -13,7 +13,7 @@ while it tracks (plate on VREF).
        above / below inn) against intent.CONVERTING_UA.
   dc   inp swept through the static trip in 1 uV steps at the macro bias:
        peak DC slope of each stage (REPORT, not judged): OTA outa / inp,
-       starved inverter outb / outa, inverter outc / outb, output inverter
+       INV1 outb / outa, INV2 outc / outb, INV3
        dout / outc, and inp -> dout.
 
     python3 intent_op.py        (cwd = this block)
@@ -33,9 +33,9 @@ import intent as I  # noqa: E402
 
 W = os.path.join(HERE, "work", "intent")
 NET = os.path.join(HERE, "work", "comparator_sch.spice")
-DEVS = ["xtail", "xinp", "xinn", "xloadd", "xloadm", "xbst", "xbuf4", "xbuf6"]
+DEVS = ["xtail", "xinp", "xinn", "xloadd", "xloadm", "xinv1n", "xinv1p", "xinv2n", "xinv2p", "xinv3n", "xinv3p"]
 VCM = 1.65
-REF_L, REF_W = I.BASE.SZ["l_b"], I.BASE.SZ["w_fp"] * 1e6
+REF_L, REF_W = 0.28, 1.0          # the bias diode XREFP: one tail finger (L 0.28 um, 1 um)
 CROWBAR_ZERO_UA = 1.0          # a marker drawn as 0 (not drawn) must be below this
 
 
@@ -115,6 +115,8 @@ def main():
     st = 0
     for state, want_tab, ib in (("ib", I.INTENT_UA, I.I_B_UA), ("mtrip", I.MACRO_UA, I.MACRO_I_B_UA)):
         for d in DEVS:
+            if d not in want_tab:          # the weak device of an inverter carries its partner's current
+                continue
             want, sim = want_tab[d], cur[state][d]
             print("intent_%s_%s_ua = %.4f" % (state, d, sim))
             if want == 0:
@@ -137,9 +139,10 @@ def main():
     for k, v in pw.items():
         print("static_power_%s_uw = %.2f" % (k, v))
     c = cur["mtrip"]
-    print("REPORT: at the macro bias %g uA, inp = inn (tracking): XREFP %.2f + XTAIL %.2f + XBST %.2f + XBUF4 %.2f"
-          " + XBUF6 %.3f uA, %.1f uW from AVDD" % (I.MACRO_I_B_UA, c["xrefp"], c["xtail"], c["xbst"],
-                                                   c["xbuf4"], c["xbuf6"], pw["mtrip"]))
+    print("REPORT: at the macro bias %g uA, inp = inn (tracking): XREFP %.2f + XTAIL %.2f + INV1 %.2f + INV2 %.2f"
+          " + INV3 %.3f uA, %.1f uW from AVDD; at I_B %g uA: INV1 %.2f + INV2 %.2f + INV3 %.3f uA, %.1f uW"
+          % (I.MACRO_I_B_UA, c["xrefp"], c["xtail"], c["xinv1n"], c["xinv2p"], c["xinv3n"], pw["mtrip"],
+             I.I_B_UA, cur["ib"]["xinv1n"], cur["ib"]["xinv2p"], cur["ib"]["xinv3n"], pw["ib"]))
 
     dc = np.loadtxt(os.path.join(W, "dc_macro.txt"))
     vin, oa, ob, oc, do = dc[:, 1], dc[:, 3], dc[:, 5], dc[:, 7], dc[:, 9]
@@ -149,12 +152,12 @@ def main():
         i = int(np.argmax(np.abs(dy)))
         return float(abs(dy[i] / dx[i])) if dx[i] != 0 else float("nan")
 
-    gains = {"ota": g(oa, vin), "starved": g(ob, oa), "inv": g(oc, ob), "outinv": g(do, oc), "total": g(do, vin)}
+    gains = {"ota": g(oa, vin), "inv1": g(ob, oa), "inv2": g(oc, ob), "inv3": g(do, oc), "total": g(do, vin)}
     for k, a in gains.items():
         print("gain_macro_%s_vv = %.4g" % (k, a))
-    print("REPORT: gain at the macro bias (peak DC slope, typical): OTA %.1f x starved %.1f x inverter %.1f"
-          " x output inverter %.1f; inp -> dout %.4g V/V (%.1f dB)"
-          % (gains["ota"], gains["starved"], gains["inv"], gains["outinv"], gains["total"],
+    print("REPORT: gain at the macro bias (peak DC slope, typical): OTA %.1f x INV1 %.1f x INV2 %.1f"
+          " x INV3 %.1f; inp -> dout %.4g V/V (%.1f dB)"
+          % (gains["ota"], gains["inv1"], gains["inv2"], gains["inv3"], gains["total"],
              20 * np.log10(gains["total"])))
     i_half = int(np.argmin(np.abs(do - VCM)))
     print("REPORT: at the macro bias dout falls as inp rises: dout %.3f V at inp - 4 mV, %.3f V at inp + 4 mV;"

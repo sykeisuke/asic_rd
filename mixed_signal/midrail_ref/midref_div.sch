@@ -8,7 +8,7 @@ T {MIDREF_DIV  -  VDD/2 divider} 40 -900 0 0 0.6 0.6 {}
 T {layout: XRT / XRB identical, ratio set by matching} 40 -840 0 0 0.36 0.36 {}
 T {204.1 kOhm} 215 -598 0 0 0.36 0.36 {layer=4}
 T {204.1 kOhm} 60 -205 0 0 0.36 0.36 {layer=4}
-T {C = 43.1 fF} 335 -282 0 0 0.36 0.36 {layer=4}
+T {C = 54.5 fF} 335 -282 0 0 0.36 0.36 {layer=4}
 N 200 -700 200 -580 {lab=vdd}
 N 200 -520 200 -400 {lab=vin}
 N 200 -400 200 -280 {lab=vin}
@@ -39,5 +39,5 @@ L=64.98u
 model=ppolyf_u_3k
 spiceprefix=""
 m=1}
-C {symbols/cap_mim_2f0fF.sym} 320 -310 0 0 {name=XCT W=4.423u L=4.423u model=cap_mim_2f0_m4m5_noshield spiceprefix="" m=1}
+C {symbols/cap_mim_2f0fF.sym} 320 -310 0 0 {name=XCT W=5u L=5u model=cap_mim_2f0_m4m5_noshield spiceprefix="" m=1}
 C {devices/title.sym} 0 140 0 0 {name=l99 author="ASIC R&D - mixed_signal/midrail_ref - midref_div"}

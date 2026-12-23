@@ -1,0 +1,250 @@
+#!/usr/bin/env python3
+"""Build bias_gen layout headlessly: GDS, KLayout renders, LVS reference,
+finger-by-finger & 2D centroid check, and swapped-pin negative control.
+
+    python3 build.py            # GDS, renders, LVS ref, checks
+    python3 build.py --control  # copy GDS with icmp0 <-> iramp swapped
+"""
+
+import os
+import re
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ANALOG_LAYOUT = os.path.dirname(HERE)
+MS = os.path.dirname(ANALOG_LAYOUT)
+BG_SPICE = os.path.join(MS, "bias_gen", "bias_gen.spice")
+OUT = os.path.join(HERE, "build")
+ASSETS = os.path.join(HERE, "assets")
+
+sys.path.insert(0, HERE)
+
+import gdsfactory as gf  # noqa: E402
+import gf180mcu  # noqa: E402
+import bias_gen_layout as bgl  # noqa: E402
+
+
+def render(gds: str, png: str, hide: str = "", width: int = 2000, height: int = 1250) -> int:
+    env = dict(os.environ, QT_QPA_PLATFORM="offscreen")
+    cmd = ["klayout", "-z", "-rd", f"input={gds}", "-rd", f"out={png}",
+           "-rd", f"width={width}", "-rd", f"height={height}"]
+    if hide:
+        cmd += ["-rd", f"hide={hide}"]
+    cmd += ["-r", os.path.join(ANALOG_LAYOUT, "klayout", "render.rb")]
+    r = subprocess.run(cmd, cwd=HERE, env=env, text=True,
+                       stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    log_name = os.path.splitext(os.path.basename(png))[0]
+    with open(os.path.join(OUT, f"render-{log_name}.log"), "w") as fo:
+        fo.write(r.stdout)
+    return os.path.getsize(png) if os.path.exists(png) else 0
+
+
+def parse_bias_gen_spice(path: str):
+    """Parse bias_gen.spice into ports, MOS, resistors, and MIM caps."""
+    ports, mos, res, caps = None, [], [], []
+    inside = False
+    for raw in open(path):
+        s = raw.strip()
+        if not s or s.startswith("*"):
+            continue
+        t = s.split()
+        if t[0].lower() == ".subckt" and t[1] == "bias_gen":
+            ports, inside = t[2:], True
+            continue
+        if inside and t[0].lower() == ".ends":
+            break
+        if not inside:
+            continue
+        kv = {k.lower(): v for k, v in (tok.split("=", 1) for tok in t if "=" in tok)}
+        model = [tok for tok in t[1:] if "=" not in tok][-1]
+        if model in ("nfet_03v3", "pfet_03v3"):
+            mos.append(dict(
+                name=t[0], d=t[1], g=t[2], s=t[3], b=t[4], model=model,
+                L=float(kv["l"].rstrip("u")),
+                W=float(kv["w"].rstrip("u")),
+                nf=int(kv["nf"]),
+                m=int(kv.get("m", "1")),
+            ))
+        elif model == "ppolyf_u":
+            res.append(dict(
+                name=t[0], a=t[1], b=t[2], bulk=t[3], model=model,
+                W=float(kv["r_width"].rstrip("u")),
+                L=float(kv["r_length"].rstrip("u")),
+            ))
+        elif model == "cap_mim_2f0_m4m5_noshield":
+            caps.append(dict(
+                name=t[0], a=t[1], b=t[2], model=model,
+                W=float(kv["c_width"].rstrip("u")),
+                L=float(kv["c_length"].rstrip("u")),
+            ))
+        else:
+            raise SystemExit(f"unexpected device in {path}: {s}")
+    if ports is None:
+        raise SystemExit(f"no .subckt bias_gen in {path}")
+    return ports, mos, res, caps
+
+
+def write_lvs_reference(path: str):
+    """Generate KLayout LVS reference netlist from bias_gen.spice + layout dummies,
+    and verify every drawn finger, resistor, and MIM against bias_gen.spice.
+
+    Note: gf180mcuD KLayout LVS extracts MIM option B 2.0 fF/um^2 devices as
+    `cap_mim_2f0fF` (matching rule_decks/mimcap_extraction.lvs).
+    """
+    ports, mos, res, caps = parse_bias_gen_spice(BG_SPICE)
+    if tuple(ports) != tuple(bgl.PORTS):
+        raise SystemExit(f"bias_gen ports {ports} != layout {bgl.PORTS}")
+
+    by_name = {d["name"]: d for d in mos}
+    drawn = {}
+    bad = []
+    for _row, dev, g, nl, nr, L, W in bgl.fingers():
+        if dev == bgl.DUM:
+            continue
+        if dev not in by_name:
+            bad.append(f"{dev}:not-in-netlist")
+            continue
+        ref = by_name[dev]
+        if g != ref["g"] or {nl, nr} != {ref["d"], ref["s"]} or abs(L - ref["L"]) > 1e-9:
+            bad.append(f"{dev}:terminals({nl},{g},{nr})")
+        drawn.setdefault(dev, []).append(W)
+
+    for name, ref in by_name.items():
+        tot_w_ref = round(ref["W"] * ref["m"], 6)
+        tot_nf_ref = ref["nf"] * ref["m"]
+        wsum = round(sum(drawn.get(name, [])), 6)
+        if abs(wsum - tot_w_ref) > 1e-9:
+            bad.append(f"{name}:W{wsum}!={tot_w_ref}")
+        if len(drawn.get(name, [])) != tot_nf_ref:
+            bad.append(f"{name}:fingers{len(drawn.get(name, []))}!={tot_nf_ref}")
+
+    dums = bgl.dummies()
+    dum_res = [r for r in bgl.RESISTORS if r[0].startswith("XRDUM")]
+
+    with open(path, "w") as fo:
+        fo.write("* LVS reference for analog_layout/bias_gen/bias_gen_layout.py (bias_gen).\n"
+                 "* GENERATED by build.py from mixed_signal/bias_gen/bias_gen.spice -- do not edit.\n"
+                 "* Real devices verbatim (W_tot = W * m, nf_tot = nf * m for --combine);\n"
+                 "* cap_mim_2f0_m4m5_noshield mapped to KLayout's cap_mim_2f0fF;\n"
+                 "* XDUM* / XRDUM*: layout dummy fingers and dummy resistor strips (off / tied).\n"
+                 f".subckt bias_gen {' '.join(ports)}\n")
+        for d in mos:
+            # Write one combined line per device (W_tot, nf_tot) -- matches --combine in KLayout LVS
+            # Or expand m identical copies (each L, W, nf) so it matches bias_gen.spice 1:1
+            if d["m"] == 1:
+                fo.write(f"{d['name']} {d['d']} {d['g']} {d['s']} {d['b']} {d['model']} "
+                         f"L={d['L']:g}u W={d['W']:g}u nf={d['nf']}\n")
+            else:
+                for k in range(d["m"]):
+                    fo.write(f"{d['name']}_{k} {d['d']} {d['g']} {d['s']} {d['b']} {d['model']} "
+                             f"L={d['L']:g}u W={d['W']:g}u nf={d['nf']}\n")
+        for i, (d, g, s, b, m, L, W) in enumerate(dums):
+            fo.write(f"XDUM{i} {d} {g} {s} {b} {m} L={L:g}u W={W:g}u nf=1\n")
+        for r in res:
+            rl_grid = round(round(r["L"] / 0.005) * 0.005, 4)
+            assert abs(rl_grid - r["L"]) <= 0.0025 + 1e-9
+            fo.write(f"{r['name']} {r['a']} {r['b']} {r['bulk']} {r['model']} "
+                     f"r_width={r['W']:g}u r_length={rl_grid:g}u\n")
+        for rname, na, nb_, blk in dum_res:
+            fo.write(f"{rname} {na} {nb_} {blk} ppolyf_u r_width={bgl.RES_W:g}u r_length={bgl.RES_L:g}u\n")
+        for cap in caps:
+            # KLayout gf180_xschem_klayout_spice_convert.py turns leading X -> C only for cap_nmos,
+            # so write C<name> directly with 5 nm grid-snapped W/L and model cap_mim_2f0fF.
+            cw_grid = round(round(cap["W"] / 0.005) * 0.005, 4)
+            cl_grid = round(round(cap["L"] / 0.005) * 0.005, 4)
+            assert abs(cw_grid - cap["W"]) <= 0.0025 + 1e-9
+            assert abs(cl_grid - cap["L"]) <= 0.0025 + 1e-9
+            cname = "C" + cap["name"][1:] if cap["name"].startswith("X") else cap["name"]
+            fo.write(f"{cname} {cap['a']} {cap['b']} cap_mim_2f0fF W={cw_grid:g}u L={cl_grid:g}u\n")
+        fo.write(".ends bias_gen\n")
+
+    print(f"bias_gen_ref_mos = {len(mos)}")
+    print(f"bias_gen_ref_dummies_mos = {len(dums)}")
+    print(f"bias_gen_ref_res = {len(res)}")
+    print(f"bias_gen_ref_dummies_res = {len(dum_res)}")
+    print(f"bias_gen_ref_mims = {len(caps)}")
+    print(f"bias_gen_finger_mismatches = {len(bad)}")
+    print(f"bias_gen_finger_detail = {','.join(bad) or 'none'}")
+    return len(bad)
+
+
+def swapped_pins_control(gds: str, out: str, a: str = "icmp0", b: str = "ivref") -> int:
+    """Swap two distinct output pin labels (icmp0 <-> ivref) as a negative control.
+    Geometry is unchanged (same DRC), but LVS and pin_names must reject it."""
+    import klayout.db as kdb
+    layout = kdb.Layout()
+    layout.read(gds)
+    top = layout.top_cell()
+    swapped = 0
+    for li in layout.layer_indexes():
+        for sh in top.shapes(li).each():
+            if sh.is_text() and sh.text_string in (a, b):
+                t = sh.text
+                t.string = b if sh.text_string == a else a
+                sh.text = t
+                swapped += 1
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    layout.write(out)
+    return swapped
+
+
+def _labels(c):
+    layout = c.kcl.layout
+    for li in layout.layer_indexes():
+        for sh in c.kdb_cell.shapes(li).each():
+            if sh.is_text():
+                yield sh.text_string
+
+
+def main():
+    if sys.argv[1:2] == ["--control"]:
+        gds = os.path.join(OUT, "gds", "bias_gen.gds")
+        out = os.path.join(OUT, "control", "bias_gen.gds")
+        n = swapped_pins_control(gds, out, "icmp0", "ivref")
+        print(f"bias_gen_ctl_swapped_labels = {n}")
+        return
+
+    gf180mcu.PDK.activate()
+    for d in (os.path.join(OUT, "gds"), os.path.join(OUT, "render"), ASSETS):
+        os.makedirs(d, exist_ok=True)
+
+    c = bgl.bias_gen()
+    gds = os.path.join(OUT, "gds", "bias_gen.gds")
+    c.write_gds(gds)
+
+    labels = sorted(set(_labels(c)))
+    print(f"# gdsfactory {gf.__version__}, gf180mcu {gf180mcu.__version__}")
+    print(f"bias_gen_fingers_real = {c.info['fingers_real']}")
+    print(f"bias_gen_fingers_dummy = {c.info['fingers_dummy']}")
+    print(f"bias_gen_fingers_total = {c.info['fingers_total']}")
+    print(f"bias_gen_sd_contacts_per_col = {c.info['sd_contacts_per_col']}")
+    print(f"bias_gen_tap_contacts = {c.info['tap_contacts']}")
+    print(f"bias_gen_cuts = {c.info['cuts']}")
+    print(f"bias_gen_centroid_worst_um = {c.info['centroid_worst_um']:.4f}")
+    print(f"bias_gen_pins = {sum(1 for p in bgl.PORTS if p in labels)}")
+    print(f"bias_gen_pins_expected = {len(bgl.PORTS)}")
+    print(f"bias_gen_pin_names = {','.join(p for p in bgl.PORTS if p in labels)}")
+    print(f"bias_gen_net_labels = {','.join(n for n in labels if n not in bgl.PORTS) or 'none'}")
+    print(f"bias_gen_width_um = {c.dxsize:.3f}")
+    print(f"bias_gen_height_um = {c.dysize:.3f}")
+    print(f"bias_gen_area_um2 = {c.dxsize * c.dysize:.1f}")
+    print(f"bias_gen_gds_bytes = {os.path.getsize(gds)}")
+
+    # Render 1: full layout with n-well (21/0) hidden so wiring & MIMs are clear
+    png_full = os.path.join(ASSETS, "bias_gen.png")
+    b1 = render(gds, png_full, hide="21/0")
+    print(f"bias_gen_render_full_bytes = {b1}")
+
+    # Render 2: MIM + Metal4/5 + Via4 hidden so 2D common-centroid devices & M1..M3 routing are visible
+    png_nomim = os.path.join(ASSETS, "bias_gen_nomim.png")
+    b2 = render(gds, png_nomim, hide="21/0,46/0,46/10,41/0,81/0,81/10,75/0,117/5,117/10")
+    print(f"bias_gen_render_nomim_bytes = {b2}")
+
+    bad = write_lvs_reference(os.path.join(OUT, "bias_gen_lvs.spice"))
+    if bad:
+        raise SystemExit(f"finger check failed with {bad} mismatches")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,6 +1,6 @@
 #!/bin/sh
 # Run one command inside the pinned IIC-OSIC-TOOLS container with this block
-# as the working directory (as comparator_bkp/comparator_10dev/container.sh).
+# as the working directory (as ../comparator_bkp/comparator_12dev/container.sh).
 #
 #   ./container.sh 'python3 derive.py'
 set -eu

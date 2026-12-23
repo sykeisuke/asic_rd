@@ -1,0 +1,36 @@
+* TB_AC -- small signal of comparator_d (skewed-inverter comparator + XREFP) at its
+* static trip (inp = VTRIP, inn = VREF = VDD/2): AC inp -> outa and dout, and
+* the noise at outa. sim.py refers outa's integrated noise to the input
+* through the DC gain to outa (the comparator's own band).
+* TEMPLATE: sim.py replaces DUT CORNER VDD TEMP IB VTRIP.
+.include /foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice @CORNER@
+.include @DUT@
+
+.param VDD=@VDD@
+.temp @TEMP@
+.param IB=@IB@
+
+.options reltol=1e-6 gmin=1e-15
+
+VDD_SOURCE vdd 0 {VDD}
+IBIAS ibias 0 {IB}
+VINP inp 0 DC @VTRIP@ AC 1
+VINN inn 0 {VDD/2}
+CLOAD dout 0 10f
+XDUT inp inn ibias dout vdd 0 comparator_d
+
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=9
+ac dec 20 1k 10G
+wrdata ac.csv vm(xdut.outa) vp(xdut.outa) vm(dout)
+noise v(xdut.outa) VINP dec 20 1k 10G 1
+setplot noise1
+wrdata noise_spec.csv onoise_spectrum inoise_spectrum
+setplot noise2
+wrdata noise_tot.csv onoise_total inoise_total
+quit
+.endc
+.end

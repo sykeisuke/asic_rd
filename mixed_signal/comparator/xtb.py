@@ -17,7 +17,7 @@ For each tb_<name>.sch (tran, dc, nz, mc):
      (`sw` at 40.5 LSB, noise, Monte Carlo) within: trip 50 uV, delays
      0.1 ns, pedestal 0.002 count, dout high 10 mV at TR, plate at TR 1 mV,
      edge / power 2 %, gain / pole / noise 1 %, MC nominal 0.1 mV and
-     spread 20 % (the same tolerances as comparator_bkp/comparator_10dev/xtb.py; the MC draws
+     spread 20 % (the same tolerances as ../comparator_bkp/comparator_12dev/xtb.py; the MC draws
      are expected to match exactly when the device order matches);
   4. as drawn (with the S/D geometry): REPORTED against the bench.
 

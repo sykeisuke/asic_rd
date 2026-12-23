@@ -1,0 +1,47 @@
+REPORT: gates of SPEC.md; tolerances: typical 1.5 % [A], PVT 1.0 % about the mean [A], mismatch 3 sigma 2.0 % [A]; the slow sum must stay inside the ramp's 2.0 % allocation (ramp_simple R3, ADR 0025)
+PASS: R1 [A] current vs C_UNIT x V_REF x F_CLK at typical (%): |nom_i_err_pct| = 0.9349 <= 1.5
+REPORT: R1 the current delivered (uA) nom_i_out_ua = 0.5503
+REPORT: R1 C_UNIT x V_REF x F_CLK (uA) nom_i_ideal_ua = 0.5452
+PASS: R1 [A] the regulated node vs V_REF (mV): |nom_va_err_mv| = 0.718 <= 2
+PASS: R2 [A] tracking: current error change at the MIM corners (%): op_mim_track_err_pct = 0.1673 <= 1
+PASS: R3 [C] output resistance at the ramp node over its span (0.420..2.156 V, ADR 0025; Gohm): op_rout_gohm = 124 >= 2
+PASS: R8 [A] headroom of every loop and pass device with the ramp at its top, typical + ss/85/3.0, ff/85/3.0, ff/0/3.6 (mV): op_hr_top_min_mv = 112.6 >= 0
+REPORT: R3 ramp bow from r_out (LSB, ramp_simple R6) op_bow_est_lsb = 0.0008141
+PASS: R4 [C] 20 MHz ripple at the ramp node (LSB): op_ripple_ramp_lsb = 0.006285 <= 0.05
+REPORT: R4 output current ripple (nA p-p) nom_i_out_pp_na = 23.9
+REPORT: node a ripple (mV p-p) nom_va_pp_mv = 74.67
+PASS: R7 [U] settled within 1 % from a cold supply, typical (us): nom_t_start_us = 24.3 <= 60
+PASS: R8 [A] headroom V_DS - Vdsat of every loop and pass device, typical (mV): nom_hr_min_mv = 311.1 >= 0
+PASS: R9 [A] current per clock duty, 45..55 % (% per %): op_duty_sens_pct_per_pct = 0.1551 <= 0.2
+PASS: R10 [A] ratiometric: current error change at AVDD 3.0 / 3.6 V (%): op_vdd_dev_pct = 0.01483 <= 0.5
+PASS: R12 [A] power AVDD + DVDD incl. the bias diode and the phase generator (uW): op_p_total_uw = 50.2 <= 80
+REPORT: R12 AVDD (uW) nom_p_avdd_uw = 24.18
+REPORT: R12 DVDD, the phase generator at 20 MHz (uW) nom_p_dvdd_uw = 26.02
+PASS: R6 [A] loop phase margin (deg): loophi_pm_deg = 67.01 >= 60
+PASS: R6 [A] loop phase margin (deg): loopff_pm_deg = 62.26 >= 60
+PASS: R6 [A] loop phase margin (deg): loopss_pm_deg = 71.16 >= 60
+PASS: R6 [A] loop phase margin (deg): loop_pm_deg = 67.01 >= 60
+REPORT: R6 loop unity frequency (kHz) loopss_f_unity_khz = 129
+REPORT: R6 loop unity frequency (kHz) loophi_f_unity_khz = 170.4
+REPORT: R6 loop unity frequency (kHz) loop_f_unity_khz = 170.4
+REPORT: R6 loop unity frequency (kHz) loopff_f_unity_khz = 224
+REPORT: R6 loop gain at DC (dB) loop_loop_dc_db = 65.7
+REPORT: R6 loop gain at DC (dB) loopss_loop_dc_db = 78.61
+REPORT: R6 loop gain at DC (dB) loopff_loop_dc_db = 48.93
+REPORT: R6 loop gain at DC (dB) loophi_loop_dc_db = 65.7
+PASS: R5 [C] current noise through the ramp's 13.8 us kernel at code 255 (LSB): noise_noise_code255_lsb = 0.02178 <= 0.11
+REPORT: R5 share below 1 kHz (LSB) noise_noise_code255_below1khz_lsb = 0.008643
+REPORT: R5 output current noise at 1 kHz (pA/rtHz) noise_noise_i_1khz_pa_rthz = 0.2372
+REPORT: R5 the same at the ramp top (LSB) noisehi_noise_code255_lsb = 0.02178
+PASS: R2/R7/R8 [A] PVT: 45 of 45 cells (5 corners x 3 T x 3 AVDD) pass current within 1.0 % of the mean, headroom >= 0, start <= 60 us
+REPORT: R2 PVT current error spread (%) pvt_i_err_spread_pct = 0.425
+REPORT: R2 PVT current error mean (%) pvt_i_err_mean_pct = 0.9193
+REPORT: R8 PVT headroom min (mV) pvt_hr_min_mv = 112.6
+REPORT: R7 PVT start max (us) pvt_t_start_max_us = 28.12
+PASS: R7 [U] every mismatch draw settled within the limit, before its 65-70 us window (us): mc_t_start_max_us = 49.35 <= 60
+PASS: R13 [A] mismatch: 3 sigma of the current (%): mc_i_3sigma_pct = 1.433 <= 2
+REPORT: R13 sigma (%) mc_i_sigma_pct = 0.4776
+REPORT: R13 sigma of the loop's part, the OTA offset (%) mc_loop_err_sigma = 0.3438
+REPORT: R13 sigma of the pass mirror's part (%) mc_mirror_err_sigma = 0.2856
+REPORT: R13 sigma of the switched capacitor's part (%) mc_sc_err_sigma = 0.01227
+PASS: R3 (ramp) [A] slowest current: mismatch 3 sigma + PVT below the mean + a 2 % clock duty error, inside the ramp's 2.0 % allocation (ADR 0025, %): slow_total_pct = 1.956 <= 2

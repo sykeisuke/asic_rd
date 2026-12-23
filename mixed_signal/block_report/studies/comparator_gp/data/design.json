@@ -1,0 +1,325 @@
+{
+ "gp_opt": {
+  "l_in": 0.3,
+  "l_ld": 0.36,
+  "l_b": 0.28,
+  "objective": 1.543455816707346,
+  "g_in": 15.10049817943701,
+  "g_ld": 5.583099899836231,
+  "g_b": 7.568425874170491,
+  "I_b": 8.581611371494254e-06,
+  "I_st": 5.289128345340441e-06,
+  "W_in": 1.2162880449654628e-05,
+  "W_ld": 5.000000001006593e-07,
+  "W_tail": 4.1631366226888225e-06,
+  "W_st": 1.210763278416527e-06,
+  "power": 7.409275859148553e-05,
+  "area": 30.64624385902651,
+  "delay": 1.114955301324473e-08,
+  "fall": 5.999999998602107e-09,
+  "noise": 0.0001609942508933209,
+  "sigma_lsb": 1.999999999909858,
+  "active": "W_pair;W_tail;W_starve;W_load_band;fall;sigma;headroom_1p77x_3v0;W_load_min",
+  "condensations": 6
+ },
+ "pick": {
+  "l_in": 0.3,
+  "l_ld": 0.36,
+  "l_b": 0.28,
+  "w_fp": 1e-06,
+  "w_fn": 5e-07,
+  "nf_in": 12,
+  "nf_ld": 1,
+  "nf_tail": 5,
+  "nf_st": 2,
+  "i_f": 3.59756635990823e-06,
+  "mode": "keep_i_tail"
+ },
+ "table": {
+  "power": 8.683490144999999e-05,
+  "area": 31.680000000000003,
+  "gate_area": 10.6,
+  "delay_dyn": 1.2837228129196467e-08,
+  "t_fall": 3.4285584618958394e-09,
+  "noise_v": 0.00015798917960189104,
+  "sigma_in_lsb": 1.9898857115802056,
+  "pedestal_lsb": 2.0102165764540296,
+  "window_counts": 7.979873711194646,
+  "k_dead": 0.0,
+  "headroom": 0.7367869178416484,
+  "gain_ota": 42.52873076719867,
+  "gain_st": 31.61943654850454,
+  "gain_oi": 31.740827317491576,
+  "alpha": 0.7689652530024998,
+  "gmid_in": 14.66827696884812,
+  "gmid_ld": 5.358394433552471,
+  "gmid_b": 8.27108306337922,
+  "gmid_n1": 6.147104105053325,
+  "id_branch": 9.264876e-06,
+  "i_st": 7.7838545e-06,
+  "i_tail": 1.8529752e-05,
+  "mirror_err": 0.030127044020540117,
+  "tau": 5.300971542439504e-09,
+  "f_p": 30023730.898704723,
+  "gp_delay_at_pick": 1.0119433905578412e-08,
+  "gp_fall_at_pick": 5.686831714924156e-09,
+  "delay_cal": 1.251906512731648e-08,
+  "fall_cal": 6.0832319093329325e-09
+ },
+ "spice": {
+  "pass_": true,
+  "why": "pass",
+  "delay": 1.062e-08,
+  "fall": 5.4175e-09,
+  "spread": 2.9999999999967843e-13,
+  "noise": 0.000176134,
+  "vtrip": 1.650983,
+  "p_avg": 6.455909e-05,
+  "p_trip": 0.0002472379,
+  "ota_gain": 38.6324,
+  "ota_pole": 32597400.0,
+  "op": {
+   "i_xinp": 8.604257e-06,
+   "i_xloadm": 8.563003e-06,
+   "i_xtail": 1.716726e-05,
+   "i_xbst": 7.302609e-06,
+   "i_xrefp": 3.597569e-06,
+   "gmid_xinp": 15.1939,
+   "gmid_xloadm": 5.523212,
+   "gmid_xtail": 8.131076,
+   "gmid_xbst": 8.016324,
+   "gmid_xrefp": 8.127876,
+   "p_trip": 0.0002472379
+  }
+ },
+ "f003_spice": {
+  "pass_": true,
+  "why": "pass",
+  "delay": 1.05894e-08,
+  "fall": 5.322e-09,
+  "spread": 4.000000000001227e-13,
+  "noise": 0.000167831,
+  "vtrip": 1.649611,
+  "p_avg": 6.569795e-05,
+  "p_trip": 0.0002491496,
+  "ota_gain": 44.5239,
+  "ota_pole": 22337300.0,
+  "op": {
+   "i_xinp": 8.437159e-06,
+   "i_xloadm": 8.455391e-06,
+   "i_xtail": 1.689255e-05,
+   "i_xbst": 9.822913e-06,
+   "i_xrefp": 1.930769e-06,
+   "gmid_xinp": 14.93649,
+   "gmid_xloadm": 5.576183,
+   "gmid_xtail": 12.09957,
+   "gmid_xbst": 10.60553,
+   "gmid_xrefp": 10.75447,
+   "p_trip": 0.0002491496
+  }
+ },
+ "f003_model": {
+  "power": 9.6873282e-05,
+  "area": 39.36,
+  "delay": 1.0253690600615417e-08,
+  "fall": 5.077668797391889e-09,
+  "noise": 2.502471450056609e-08,
+  "sigma2": 7.820305249700911e-05,
+  "inv_alpha": 1.3109538299938246,
+  "tau": 5.858394710820971e-09,
+  "u_st": 9.665610965804387e-09,
+  "f_in": 2.4493545764321646e-10,
+  "f_out": 1.4064403599356518e-10,
+  "gain_inv": 2.2142024206920047e-05,
+  "J_n1": 19.251520000000003,
+  "headroom": 1.1175897211484225,
+  "headroom_hi": 1.2129294782710174,
+  "objective": 1.9999998141902877
+ },
+ "gp_net": {
+  "XINP": {
+   "L_um": 0.3,
+   "W_um": 12.0,
+   "nf": 12
+  },
+  "XINN": {
+   "L_um": 0.3,
+   "W_um": 12.0,
+   "nf": 12
+  },
+  "XLOADD": {
+   "L_um": 0.36,
+   "W_um": 0.5,
+   "nf": 1
+  },
+  "XLOADM": {
+   "L_um": 0.36,
+   "W_um": 0.5,
+   "nf": 1
+  },
+  "XTAIL": {
+   "L_um": 0.28,
+   "W_um": 5.0,
+   "nf": 5
+  },
+  "XBST": {
+   "L_um": 0.28,
+   "W_um": 2.0,
+   "nf": 2
+  },
+  "XBUF1": {
+   "L_um": 0.36,
+   "W_um": 0.5,
+   "nf": 1
+  },
+  "XBUF2": {
+   "L_um": 0.36,
+   "W_um": 1.0,
+   "nf": 1
+  },
+  "XBUF3": {
+   "L_um": 0.36,
+   "W_um": 0.5,
+   "nf": 1
+  },
+  "XBUF4": {
+   "L_um": 0.36,
+   "W_um": 1.0,
+   "nf": 1
+  }
+ },
+ "f003_net": {
+  "XINP": {
+   "L_um": 0.32,
+   "W_um": 12.0,
+   "nf": 12
+  },
+  "XINN": {
+   "L_um": 0.32,
+   "W_um": 12.0,
+   "nf": 12
+  },
+  "XLOADD": {
+   "L_um": 0.36,
+   "W_um": 0.5,
+   "nf": 1
+  },
+  "XLOADM": {
+   "L_um": 0.36,
+   "W_um": 0.5,
+   "nf": 1
+  },
+  "XTAIL": {
+   "L_um": 0.28,
+   "W_um": 11.0,
+   "nf": 11
+  },
+  "XBST": {
+   "L_um": 0.28,
+   "W_um": 5.0,
+   "nf": 5
+  },
+  "XBUF1": {
+   "L_um": 0.36,
+   "W_um": 0.5,
+   "nf": 1
+  },
+  "XBUF2": {
+   "L_um": 0.36,
+   "W_um": 1.0,
+   "nf": 1
+  },
+  "XBUF3": {
+   "L_um": 0.36,
+   "W_um": 0.5,
+   "nf": 1
+  },
+  "XBUF4": {
+   "L_um": 0.36,
+   "W_um": 1.0,
+   "nf": 1
+  }
+ },
+ "devices": [
+  {
+   "name": "XINP",
+   "d": "left",
+   "g": "inp",
+   "s": "tail",
+   "model": "pfet_03v3",
+   "role": "pair"
+  },
+  {
+   "name": "XINN",
+   "d": "outa",
+   "g": "inn",
+   "s": "tail",
+   "model": "pfet_03v3",
+   "role": "pair"
+  },
+  {
+   "name": "XLOADD",
+   "d": "left",
+   "g": "left",
+   "s": "vss",
+   "model": "nfet_03v3",
+   "role": "load_diode"
+  },
+  {
+   "name": "XLOADM",
+   "d": "outa",
+   "g": "left",
+   "s": "vss",
+   "model": "nfet_03v3",
+   "role": "load_mirror"
+  },
+  {
+   "name": "XTAIL",
+   "d": "tail",
+   "g": "pbias",
+   "s": "vdd",
+   "model": "pfet_03v3",
+   "role": "tail"
+  },
+  {
+   "name": "XBST",
+   "d": "bst",
+   "g": "pbias",
+   "s": "vdd",
+   "model": "pfet_03v3",
+   "role": "starve_source"
+  },
+  {
+   "name": "XBUF1",
+   "d": "outb",
+   "g": "outa",
+   "s": "vss",
+   "model": "nfet_03v3",
+   "role": "starved_inverter_n"
+  },
+  {
+   "name": "XBUF2",
+   "d": "outb",
+   "g": "outa",
+   "s": "bst",
+   "model": "pfet_03v3",
+   "role": "starved_inverter_p"
+  },
+  {
+   "name": "XBUF3",
+   "d": "dout",
+   "g": "outb",
+   "s": "vss",
+   "model": "nfet_03v3",
+   "role": "output_inverter_n"
+  },
+  {
+   "name": "XBUF4",
+   "d": "dout",
+   "g": "outb",
+   "s": "vdd",
+   "model": "pfet_03v3",
+   "role": "output_inverter_p"
+  }
+ ]
+}

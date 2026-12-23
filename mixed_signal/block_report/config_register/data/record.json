@@ -1,0 +1,53 @@
+{
+ "run": "runs/config-register/20261222T010749Z",
+ "pass": true,
+ "n_checks": 20,
+ "n_pass": 20,
+ "checks": [
+  "PASS: iverilog -g2012 -Wall clean (2 benches)",
+  "PASS: no reset pulse, CFG_EN = 0: default word 0x0000000000ffca00 held through every clock, data bit and load of the bench",
+  "PASS: config_register chain ID 0xA5, default 0x0000000000ffca00, 98 patterns through 96 flops, 64 single-bit loads, CFG_EN preset, reset",
+  "PASS: default (CFG_EN = 0) conversion codes=16,20,27,200 frame=0xc81b1410, CONNECT 10 clocks",
+  "PASS: CONNECT_CYCLES = 10 equals asic_digital_top on 11 outputs over 282 clocks (0 differences); 2 gives the same codes",
+  "PASS: SER_PAT frame=0xa5c33c5a with no conversion",
+  "PASS: CMP_SRC = 1111 codes follow ext_compare at counts 0,1,16,128,254; held high gives 255 x4 with timeout 1111",
+  "PASS: CMP_SRC one cell at a time: that cell reads 100 in its own byte, the others 16,20,27,200",
+  "PASS: example, no crossing in any cell: frame 255 x4 timeout 1111; same state with CMP_SRC = 1111 reads 100 x4 from ext_compare",
+  "PASS: example, cell 2 never crosses: codes=16,20,255,200 timeout=0100; with CMP_SRC = 0100 codes=16,20,100,200 no timeout",
+  "PASS: CNT_STOP = 100 ramp 101 clocks, codes=50,60,255,255 timeout=1100; status word 0x64d618a5",
+  "PASS: CONNECT_CYCLES 1,20,63 give 1,20,63 clocks from acquire to ramp release (0 gives 1); codes unchanged",
+  "PASS: DRAIN_CYCLES = 7 gives 7 clocks of DRAIN; codes=16,20,27,255",
+  "PASS: ACQ_FORCE / RST_FORCE drive acquire and ramp_reset; forced ramp release refused while acquire = 0",
+  "PASS: DMON codes 0-15: clk/16 = 800 ns, q[3:0], mon_in[3:0], FSM, counter, capture, ramp_reset (1302 samples, 0 differences)",
+  "PASS: analog select lines follow their bits; all 0 with CFG_EN = 0",
+  "PASS: CFG_EN = 0 over a non-default word and RST_N both return codes=16,20,27,200 with CONNECT 10",
+  "PASS: config register with the Wilkinson ADC digital top (all test sets)",
+  "PASS: adc_digital_top_cfg maps to gf180mcu_as_sc_mcu7t3v3",
+  "PASS: 9 waveform figures written to assets/"
+ ],
+ "synth_cells": 1183,
+ "synth_flops": 315,
+ "equal_clocks": 282,
+ "status_example": "0x64d618a5",
+ "default_word": "0x0000_0000_00FF_CA00",
+ "chip": {
+  "glue": "chip_integration/src/chip_core.sv",
+  "macro_pins": 19,
+  "macro_stub_pins": 7,
+  "macro_size_um": [
+   260,
+   198
+  ],
+  "pads_in_used": 4,
+  "pads_out": 14,
+  "pads_select_stub": 4,
+  "pads_idle": 26,
+  "connect_cycles_today": 10,
+  "connect_cycles_needed": 10,
+  "flops_today": 108,
+  "util_today_pct": 37.0,
+  "flops_bench": 152
+ },
+ "chain_patterns": 98,
+ "dmon_samples": 1302
+}

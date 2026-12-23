@@ -1,12 +1,13 @@
 #!/bin/sh
-# comparator: the cell comparator (mixed_signal/comparator) -- the sized core
-# comparator_core (10 devices) plus one output inverter (derive.py), used with
-# the floating plate on inp and VREF on inn; dout falls at the decision.
-# Typical delay / polarity / noise / MC, offset signal-independence and the bias
-# requirement, side by side with the core in its sizing hookup (plate on inn).
+# comparator: the cell comparator (mixed_signal/comparator) -- the PMOS 5T OTA
+# + three plain skewed inverters (11 devices, size.py; ADR 0033), the floating
+# plate on inp and VREF on inn; dout falls at the decision. Sizing record
+# re-selected, typical delay / polarity / noise / MC, offset signal-independence
+# and the bias requirement, side by side with the previous 12-device comparator
+# (frozen copy in ref/, variant `base`).
 #
 #   ./scripts/sim.sh comparator
-#   ./scripts/sim.sh comparator PHASES='derive verify'
+#   ./scripts/sim.sh comparator PHASES='size verify'
 set -eu
 
 . "$(dirname -- "$0")/eda-common.sh"

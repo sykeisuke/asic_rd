@@ -1,0 +1,22 @@
+{
+ "image PDK": "open_pdks f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7",
+ "newpdk": "open_pdks 792ef67037d74c8c51811eab3ce23cf793491296",
+ "old fox_sub": ".model fox_sub c + cox=8.85e-05",
+ "new fox_sub": ".model fox_sub c cj=8.85e-05",
+ "ngspice": "** ngspice-46 : Circuit level simulation program",
+ "cox_cj:c_cox_F": 8.85e-15,
+ "cox_cj:c_cj_F": 8.85e-15,
+ "cox_cj:c_nomodelcoef_F": 0.0,
+ "res_old:r_ppolyf_u_3k_1x20_ohm": 63278.8,
+ "res_old:r_ppolyf_u_3k_1x64.98_ohm": 204125.0,
+ "res_old:r_ppolyf_u_1x10.73_ohm": 4083.57,
+ "res_old:csub_ppolyf_u_3k_1x20_F": 8.52945e-16,
+ "res_old:csub_ppolyf_u_3k_1x64.98_F": 2.7535e-15,
+ "res_old:csub_ppolyf_u_1x10.73_F": 4.50687e-16,
+ "res_new:r_ppolyf_u_3k_1x20_ohm": 63278.8,
+ "res_new:r_ppolyf_u_3k_1x64.98_ohm": 204125.0,
+ "res_new:r_ppolyf_u_1x10.73_ohm": 4083.57,
+ "res_new:csub_ppolyf_u_3k_1x20_F": 8.52945e-16,
+ "res_new:csub_ppolyf_u_3k_1x64.98_F": 2.7535e-15,
+ "res_new:csub_ppolyf_u_1x10.73_F": 4.50687e-16
+}

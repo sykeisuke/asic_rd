@@ -516,96 +516,110 @@ def gen_lines(rc, vdd_node, out0, out_names=None, mim=None):
     return "\n".join(lines)
 
 
-def cmp_module():
+def cmp_bench():
+    """../comparator/bench.py (read by path, never modified): today's comparator benches."""
     sys.path.insert(0, os.path.abspath(CMP_BLOCK))
-    os.environ["DUT_GEOM"] = "1"            # the drawn S/D geometry (bias_req.py's geom case)
-    import size as S3                        # read by path, never modified
-    return S3
+    import bench as CB
+    return CB
 
 
 # The comparator under test is the macro's: ../comparator/comparator.spice's `comparator`
-# (12 devices), plate on inp, the reference VREF on inn; dout falls at the decision as before.
-# size.py's bench templates carry its 10-device core with the plate on inn; their one
-# hookup line is replaced (copied into work/cmp_tpl, ../comparator is never written).
-CMP_HOOK = {"tb_sel_dc.spice": ("XDC vref vdc doutdc clk vdd 0 nbias pbias comparator_core",
-                                "XDC vdc vref doutdc clk vdd 0 nbias pbias comparator"),
-            "tb_sel.spice": ("XDUT vref top dout clk vdd 0 nbias pbias comparator_core",
-                             "XDUT top vref dout clk vdd 0 nbias pbias comparator")}
+# (ADR 0033, 11 devices; bench.py's variant "sw"), plate on inp, the reference VREF on inn;
+# dout falls at the decision. Its own decks tb_dc.spice (static trip) and tb_tran.spice
+# (charge path) are filled by bench.run_deck from ../comparator and written into this
+# block's work/ only; the hookup lines come from bench.hook, the grid from bench.grid
+# (ADR 0025: LSB 6.701613 mV x VDD / 3.3, VR_LO 7/55 VDD).
+CMP_VAR = "sw"
+CMP_LEVELS = (("c4", 4.5), ("plat", 40.5))       # bench.LEVELS[:2], the levels of data/bias_req.csv
 
 
 def cmp_netlist():
     """../comparator/comparator.spice's `comparator` with the S/D geometry the PDK symbols draw."""
-    sys.path.insert(0, os.path.abspath(CMP_BLOCK))
-    import bench as CB                       # ../comparator/bench.py: subckt_text, add_geom
+    CB = cmp_bench()
     t = CB.subckt_text(CB.SW_SRC)
     return "\n".join(CB.add_geom(ln) if ln.startswith("X") else ln for ln in t.splitlines()) + "\n"
 
 
-def cmp_decks():
-    """{template: path} of size.py's tb_sel_dc / tb_sel with the macro's comparator hookup."""
-    d = rundir("cmp_tpl")
-    out = {}
-    for name, (a, b) in CMP_HOOK.items():
-        t = open(os.path.join(CMP_BLOCK, name)).read()
-        if t.count(a) != 1:
-            raise SystemExit(f"FAIL: ../comparator/{name}: hookup line {a!r} not found once")
-        out[name] = os.path.join(d, name)
-        open(out[name], "w").write(t.replace(a, b))
-    return out
+def cmp_subs(CB, d, c, t, rc, v, cmp_net):
+    """bench.cell_subs of one cell with the bench's ideal bias current at ZERO: pbias (the
+    bench's one-finger diode XREFP, bench.REFP) is pulled by this generator's icmp0 instead.
+    The generator and the other consumers' diodes go into the included DUT files."""
+    subs = CB.cell_subs((c, t, v))
+    subs.update(IREF="0", EDGE=CB.VARIANTS[CMP_VAR]["edge"])
+    for name, mim in (("dut_dc.spice", bg.mimcorner(c)), ("dut_tr.spice", None)):   # tb_dc loads no MIM models
+        with open(os.path.join(d, name), "w") as h:
+            h.write(cmp_net + "\n" + gen_lines(rc, "vddb", "pbias", mim=mim) + "\n")
+    return subs
+
+
+def cmp_trip(CB, d, subs, timeout=300):
+    """Static trip (tb_dc.spice): the plate pin swept through VREF."""
+    return CB.grab(CB.run_deck(d, "tb_dc.spice", dict(subs, DUT=os.path.join(d, "dut_dc.spice"),
+                                                      XDC=CB.hook(CMP_VAR, "vdc", "vref", "doutdc", "XDC")),
+                               timeout), "vtrip")
+
+
+def cmp_tran(CB, d, dut_dir, subs, cell, k, vtrip, timeout=600):
+    """Charge path (tb_tran.spice) at level k LSB: {key: value} of bench.TRAN_KEYS."""
+    lsb, vrlo = CB.grid(cell)
+    fall = CB.VARIANTS[CMP_VAR]["edge"] == "fall"
+    c = dict(subs, DUT=os.path.join(dut_dir, "dut_tr.spice"), VIN="%.9g" % (vrlo + k * lsb), VRLO="%.9g" % vrlo,
+             LSB="%.9g" % lsb, TSTOP="%.6g" % (400e-9 + k * CB.TCOUNT + 400e-9), VTRIP="%.6f" % vtrip,
+             LVLA="hi90" if fall else "lo10", LVLB="lo10" if fall else "hi90",
+             XDUT=CB.hook(CMP_VAR, "plate", "vref", "dout", "XDUT"), MISMATCH="", WRDATA="")
+    blk = CB.run_deck(d, "tb_tran.spice", c, timeout)
+    return {key: CB.grab(blk, key) for key in CB.TRAN_KEYS}
 
 
 def phase_cmp():
-    S3 = cmp_module()
-    sel = json.load(open(os.path.join(CMP_BLOCK, "data", "sizing.json")))
-    s = {k: sel[k] for k in S3.VARS}
-    for k in ("nf_in", "nf_ld", "nf_tail", "nf_st"):
-        s[k] = int(s[k])
-    levels = (("c4", 4.5), ("plat", 40.5))
-    cmp_net, decks = cmp_netlist(), cmp_decks()
+    CB = cmp_bench()
+    levels = CMP_LEVELS
+    cmp_net = cmp_netlist()
 
     def one(j):
         c, t, rc, v = j
         d = rundir("cmp", f"{c}_{t:g}_{rc}_{v:g}")
-        subs = S3.common_subs(s, d, 0.0, (c, t, v))
-        subs["IREF"] = "0"
-        # the generator goes into the included DUT file, not into @REFP@: the templates name
-        # @REFP@ in a header comment, where a multi-line value would leak out as live cards
-        for name, mim in (("dut_dc.spice", bg.mimcorner(c)), ("dut_tr.spice", None)):   # tb_sel_dc loads no MIM models
-            with open(os.path.join(d, name), "w") as h:
-                h.write(cmp_net + "\n" + gen_lines(rc, "vddb", "pbias", mim=mim) + "\n")
-        subs["DUT"] = os.path.join(d, "dut_dc.spice")
-        vtrip = S3.grab(S3.run_deck(d, decks["tb_sel_dc.spice"], subs, 180), "vtrip")
+        subs = cmp_subs(CB, d, c, t, rc, v, cmp_net)
+        vtrip = cmp_trip(CB, d, subs)
         if not np.isfinite(vtrip) and (c, t, rc, v) == ("typical", 27.0, "res_typical", 3.3):
-            p = os.path.join(d, "tb_sel_dc.out")
+            p = os.path.join(d, "tb_dc.out")
             txt = open(p, errors="replace").read() if os.path.exists(p) else ""
             print(f"REPORT: cmp typical DC bench gave no trip; ngspice: {bg.first_error(txt)}")
-        subs["DUT"] = os.path.join(d, "dut_tr.spice")
         out = {}
         for lt, k in levels:
             if not np.isfinite(vtrip):
                 out[lt] = dict(delay_dyn=np.nan, fall=np.nan, p_avg=np.nan, armed=np.nan)
                 continue
             dd = rundir("cmp", f"{c}_{t:g}_{rc}_{v:g}", lt)
-            sub2 = dict(subs, DUT=subs["DUT"], VIN="%.9g" % (S3.VR_LO + k * S3.LSB),
-                        TSTOP="%.6g" % (400e-9 + k * S3.TCOUNT + 400e-9), VTRIP="%.6f" % vtrip)
-            blk = S3.run_deck(dd, decks["tb_sel.spice"], sub2, 600)
-            out[lt] = {key: S3.grab(blk, key) for key in ("delay_dyn", "fall", "p_avg", "armed")}
+            r = cmp_tran(CB, dd, d, subs, (c, t, v), k, vtrip)
+            out[lt] = dict(delay_dyn=r["delay_dyn"], fall=r["edge"], p_avg=r["p_avg"], armed=r["armed"])
+        out["vtrip"] = vtrip
         return j, out
     jobs = [(c, t, rc, v) for c, t, rc in CELLS for v in bg.VDDS]
     res = pmap(one, jobs)
-    worst, bad, rows = (0.0, None), [], []
+    worst, bad, rows = (0.0, None, ""), [], []
     for j, out in res:
         dl = max(out["c4"]["delay_dyn"], out["plat"]["delay_dyn"])
         rows.append((*j, out["c4"]["delay_dyn"], out["plat"]["delay_dyn"], out["plat"]["fall"], out["plat"]["p_avg"]))
-        if not (np.isfinite(dl) and dl <= S3.DELAY_MAX):
+        if not (np.isfinite(dl) and dl <= CB.DELAY_MAX):
             bad.append(tag(j[0], j[1], j[2], j[3]) + (f" {dl * 1e9:.2f} ns" if np.isfinite(dl) else " no crossing"))
         if np.isfinite(dl) and dl > worst[0]:
-            worst = (dl, j)
+            worst = (dl, j, "4.5" if out["c4"]["delay_dyn"] >= out["plat"]["delay_dyn"] else "40.5")
     verdict(not bad, f"cmp: comparator (drawn S/D geometry) on this generator: delay from the static trip <= "
-            f"{S3.DELAY_MAX * 1e9:.1f} ns at 4.5 and 40.5 LSB at {len(res) - len(bad)} of {len(res)} cells; worst "
-            f"{worst[0] * 1e9:.2f} ns" + (f" at {tag(*worst[1])}" if worst[1] else "")
+            f"{CB.DELAY_MAX * 1e9:.1f} ns at 4.5 and 40.5 LSB at {len(res) - len(bad)} of {len(res)} cells; worst "
+            f"{worst[0] * 1e9:.2f} ns" + (f" at {tag(*worst[1])}, {worst[2]} LSB" if worst[1] else "")
             + (f"; failing: {', '.join(bad[:6])}" if bad else ""))
     print(f"cmp_delay_worst_ns = {worst[0] * 1e9:.3f}")
+    # polarity and the static trip, reported: dout high at the ramp release (it falls at the decision)
+    arm = np.array([out[lt]["armed"] / j[3] for j, out in res for lt, _ in levels])
+    vt = np.array([out["vtrip"] - j[3] / 2 for j, out in res])
+    print(f"cmp_armed_min_over_vdd = {np.nanmin(arm) if np.any(np.isfinite(arm)) else np.nan:.4f}")
+    print(f"cmp_cells_no_trip = {int(np.sum(~np.isfinite(vt)))}")
+    print(f"REPORT: cmp polarity: dout at the ramp release >= {np.nanmin(arm) if np.any(np.isfinite(arm)) else np.nan:.3f} "
+          f"x VDD at every measured cell and level (dout falls at the decision; {int(np.sum(~np.isfinite(arm)))} of "
+          f"{arm.size} not measured); static trip - VDD/2 on this generator "
+          f"{np.nanmin(vt) * 1e3 if np.any(np.isfinite(vt)) else np.nan:+.2f}..{np.nanmax(vt) * 1e3 if np.any(np.isfinite(vt)) else np.nan:+.2f} mV "
+          f"({int(np.sum(~np.isfinite(vt)))} of {vt.size} cells without a trip)")
     P = np.array([r[7] for r in rows])
     F = np.array([r[6] for r in rows])
     print(f"cmp_power_max_uw = {np.nanmax(P) * 1e6:.2f}")
@@ -649,6 +663,8 @@ meas tran t0 when v(dout0)=$&half fall=1 td=400n
 meas tran pbx max v(pb0) from=400n to={tstop:g}
 meas tran pbn min v(pb0) from=400n to={tstop:g}
 echo "XT $&t0 $&pbx $&pbn"
+meas tran t1 when v(dout1)=$&half fall=1 td=400n
+echo "XA $&t1"
 quit
 .endc
 .end
@@ -656,11 +672,6 @@ quit
 
 
 def phase_xtalk():
-    S3 = cmp_module()
-    sel = json.load(open(os.path.join(CMP_BLOCK, "data", "sizing.json")))
-    s = {k: sel[k] for k in S3.VARS}
-    for k in ("nf_in", "nf_ld", "nf_tail", "nf_st"):
-        s[k] = int(s[k])
     d0 = rundir("xtalk")
     dut = os.path.join(d0, "cmp_dut.spice")
     open(dut, "w").write(cmp_netlist())
@@ -695,7 +706,8 @@ def phase_xtalk():
                              gen=GEN, vdd=v, diodes=diodes, cells=cells(case), tstop=400e-9 + (lvl + 4) * 50e-9)
         out = bg.run(rundir("xtalk", f"{c}_{t:g}_{v:g}_{case}"), txt, timeout=1800)
         m = re.search(r"^XT (\S+) (\S+) (\S+)", out, re.M)
-        return j, [float(x) for x in m.groups()] if m else [np.nan] * 3
+        a = re.search(r"^XA (%s)\s*$" % r"[-+]?\d+\.?\d*(?:[eE][-+]?\d+)?", out, re.M)   # aggressor 1's decision (none when quiet)
+        return j, ([float(x) for x in m.groups()] if m else [np.nan] * 3) + [float(a.group(1)) if a else np.nan]
     res = {j: r for j, r in pmap(one, jobs)}
     worst = 0.0
     ok = True
@@ -705,7 +717,7 @@ def phase_xtalk():
         ok &= np.isfinite(sh) and abs(sh) <= XTALK_MAX_LSB
         worst = max(worst, abs(sh)) if np.isfinite(sh) else np.inf
         print(f"REPORT: crosstalk at {c}/{t:g} C/{v:g} V/{rc}: victim decision moves {sh:+.4f} LSB when three aggressors "
-              f"decide 1 LSB earlier (victim dout falls at {ta * 1e9:.4f} ns vs {tq * 1e9:.4f} ns quiet); victim local pbias excursion {1e3 * (res[(c, t, v, rc, 'a')][1] - res[(c, t, v, rc, 'q')][1]):+.3f} mV")
+              f"decide 1 LSB earlier (victim dout falls at {ta * 1e9:.4f} ns vs {tq * 1e9:.4f} ns quiet; aggressor 1 falls {(ta - res[(c, t, v, rc, 'a')][3]) * 1e9:.2f} ns before the victim, and {'not at all' if not np.isfinite(res[(c, t, v, rc, 'q')][3]) else 'ALSO'} in the quiet case); victim local pbias excursion {1e3 * (res[(c, t, v, rc, 'a')][1] - res[(c, t, v, rc, 'q')][1]):+.3f} mV")
     print(f"xtalk_worst_lsb = {worst:.4f}")
     verdict(ok, f"xtalk: three aggressors deciding 1 LSB before the victim move it by <= {XTALK_MAX_LSB} LSB at three "
             f"corners: worst {worst:.4f} LSB (shared-pbias bias_gen: -0.165 LSB recorded)")

@@ -493,7 +493,7 @@ text {font-family: Sans-Serif;}
 <text fill="#222222"  xml:space="preserve" font-size="5.35044" style="font-family:Monospace;" transform="translate(351.052, 605.917)" >.control</text>
 <text fill="#222222"  xml:space="preserve" font-size="5.35044" style="font-family:Monospace;" transform="translate(351.052, 612.054)" >set filetype=binary</text>
 <text fill="#222222"  xml:space="preserve" font-size="5.35044" style="font-family:Monospace;" transform="translate(351.052, 618.191)" >tran 0.1n $&amp;cs_tstop</text>
-<text fill="#222222"  xml:space="preserve" font-size="5.35044" style="font-family:Monospace;" transform="translate(351.052, 624.328)" >write tb_cell_tn.raw v(q) v(clk) v(vramp) v(xc.dout) v(xc.bot) v(xc.xcmp.outa) v(xc.xcmp.outb) v(xc.xcmp.bst) v(xc.xcmp.tail) v(xc.xff.xff.a_853_68#) v(xc.xff.xff.a_1315_24#) i(vvrlo)</text>
+<text fill="#222222"  xml:space="preserve" font-size="5.35044" style="font-family:Monospace;" transform="translate(351.052, 624.328)" >write tb_cell_tn.raw v(q) v(clk) v(vramp) v(xc.dout) v(xc.bot) v(xc.xcmp.outa) v(xc.xcmp.outb) v(xc.xcmp.outc) v(xc.xcmp.tail) v(xc.xff.xff.a_853_68#) v(xc.xff.xff.a_1315_24#) i(vvrlo)</text>
 <text fill="#222222"  xml:space="preserve" font-size="5.35044" style="font-family:Monospace;" transform="translate(351.052, 630.465)" >quit</text>
 <text fill="#222222"  xml:space="preserve" font-size="5.35044" style="font-family:Monospace;" transform="translate(351.052, 636.602)" >.endc</text>
 <path class="l1" d="M44.0881 265.578L44.0881 279.297"/>

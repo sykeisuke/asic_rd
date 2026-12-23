@@ -121,6 +121,6 @@ C {devices/code_shown.sym} 1000 -150 0 0 {name=CTL only_toplevel=false value=".i
 .control
 set filetype=binary
 tran 0.1n $&cs_tstop
-write tb_cell_tn.raw v(q) v(clk) v(vramp) v(xc.dout) v(xc.bot) v(xc.xcmp.outa) v(xc.xcmp.outb) v(xc.xcmp.bst) v(xc.xcmp.tail) v(xc.xff.xff.a_853_68#) v(xc.xff.xff.a_1315_24#) i(vvrlo)
+write tb_cell_tn.raw v(q) v(clk) v(vramp) v(xc.dout) v(xc.bot) v(xc.xcmp.outa) v(xc.xcmp.outb) v(xc.xcmp.outc) v(xc.xcmp.tail) v(xc.xff.xff.a_853_68#) v(xc.xff.xff.a_1315_24#) i(vvrlo)
 quit
 .endc"}

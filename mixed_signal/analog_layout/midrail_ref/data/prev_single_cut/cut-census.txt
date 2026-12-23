@@ -1,0 +1,337 @@
+midref_outline_um = 0.000,0.000,50.800,23.400
+midref_pin out layer=42/10 at=21.100,0.300 rect=20.600,0.000,21.600,0.600
+midref_pin ib layer=42/10 at=41.200,0.300 rect=41.010,0.000,41.390,0.600
+midref_pin vin layer=42/10 at=22.400,11.800 rect=none
+midref_pin pb layer=42/10 at=42.400,12.600 rect=none
+midref_pin a layer=42/10 at=47.400,12.600 rect=none
+midref_pin b layer=42/10 at=36.200,12.600 rect=none
+midref_pin p layer=42/10 at=43.400,17.200 rect=none
+midref_pin n layer=42/10 at=44.000,7.600 rect=none
+midref_pin vss layer=46/10 at=1.200,11.800 rect=0.600,0.200,1.800,23.000
+midref_pin vdd layer=46/10 at=49.600,17.100 rect=49.000,0.200,50.200,23.000
+midref_census_contact_gate = connections 117: 1 cut 117, 2 cuts 0, more 0 (cuts 117)
+midref_census_contact_res_head = connections 20: 1 cut 0, 2 cuts 20, more 0 (cuts 40)
+midref_census_contact_sd = connections 126: 1 cut 71, 2 cuts 0, more 55 (cuts 291)
+midref_census_contact_tap = connections 6: 1 cut 0, 2 cuts 0, more 6 (cuts 429)
+midref_census_via1 = connections 111: 1 cut 104, 2 cuts 0, more 7 (cuts 142)
+midref_census_via2 = connections 30: 1 cut 22, 2 cuts 3, more 5 (cuts 48)
+midref_census_via3 = connections 8: 1 cut 0, 2 cuts 1, more 7 (cuts 32)
+midref_census_via4 = connections 5: 1 cut 0, 2 cuts 0, more 5 (cuts 44)
+midref_census_via4_mim_top = connections 2: 1 cut 0, 2 cuts 0, more 2 (cuts 246)
+midref_single_cut_connections = 243
+midref_single_sd_contact_connections = 71
+midref_single_sd_by_net = a:16,b:2,ib:2,n:28,out:16,pb:2,vss:5
+REPORT: single cut layer=Contact(gate) x=42.270 y=13.855 net=vdd reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=45.220 y=13.855 net=vdd reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=46.980 y=13.855 net=vdd reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=36.250 y=16.845 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=37.110 y=16.845 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=37.970 y=16.845 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=38.830 y=16.845 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=39.690 y=16.845 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=40.550 y=16.845 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=41.410 y=16.845 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=46.100 y=16.845 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=45.670 y=17.555 net=pb reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=46.530 y=17.555 net=pb reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=36.250 y=20.545 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=37.110 y=20.545 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=37.970 y=20.545 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=38.830 y=20.545 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=39.690 y=20.545 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=40.550 y=20.545 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=41.410 y=20.545 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=42.270 y=20.545 net=vdd reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=44.810 y=20.545 net=vdd reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=47.390 y=20.545 net=vdd reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=31.950 y=13.855 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=32.810 y=13.855 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=25.070 y=17.555 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=25.930 y=17.555 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=26.790 y=17.555 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=27.650 y=17.555 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=28.510 y=17.555 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=29.370 y=17.555 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=30.230 y=17.555 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=31.090 y=17.555 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=31.950 y=17.555 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=32.810 y=17.555 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=24.210 y=13.855 net=vdd reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=25.070 y=13.855 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=24.210 y=20.545 net=vdd reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=33.670 y=20.545 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=34.530 y=20.545 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=35.390 y=20.545 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=25.930 y=13.855 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=33.670 y=16.845 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=34.530 y=16.845 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=35.390 y=16.845 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=26.790 y=13.855 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=27.650 y=13.855 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=28.510 y=13.855 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=29.370 y=13.855 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=30.230 y=13.855 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=31.090 y=13.855 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=31.950 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=32.810 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=33.670 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=34.530 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=35.390 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=24.210 y=6.945 net=vss reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=35.410 y=8.805 net=vss reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=24.210 y=2.055 net=vss reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=25.070 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=25.930 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=26.790 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=27.650 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=28.510 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=29.370 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=30.230 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=31.090 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=31.950 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=32.810 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=33.670 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=34.530 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=35.390 y=2.055 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=25.070 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=25.930 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=26.790 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=27.650 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=28.510 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=29.370 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=30.230 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=31.090 y=4.855 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=37.110 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=37.970 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=38.830 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=39.690 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=40.550 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=41.410 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=42.270 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=43.130 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=43.990 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=44.850 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=45.710 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=46.570 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=47.430 y=6.945 net=vss reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=47.430 y=2.055 net=vss reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=37.130 y=8.805 net=vss reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=39.810 y=8.805 net=vss reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=42.390 y=8.805 net=vss reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=45.220 y=8.805 net=vss reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=46.980 y=8.805 net=vss reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=36.270 y=10.295 net=ib reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=40.670 y=10.295 net=ib reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=41.530 y=10.295 net=ib reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=46.100 y=10.295 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=36.250 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=37.110 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=37.970 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=38.830 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=39.690 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=40.550 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=41.410 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=42.270 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=43.130 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=43.990 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=44.850 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=45.710 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=46.570 y=4.145 net=out reason=NOT DOUBLED
+REPORT: single cut layer=Contact(gate) x=36.250 y=6.945 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Contact(S/D) x=35.820 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=35.820 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=35.840 y=9.550 net=b reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=24.640 y=3.100 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=34.985 y=9.550 net=b reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=25.500 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=26.360 y=3.100 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=27.220 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=28.080 y=3.100 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=28.940 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=29.800 y=3.100 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=30.660 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=31.520 y=3.100 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=32.380 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=33.240 y=3.100 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=34.100 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=34.960 y=3.100 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=23.785 y=3.100 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=23.780 y=5.900 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=24.640 y=5.900 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=25.500 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=26.360 y=5.900 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=27.220 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=28.080 y=5.900 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=28.940 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=29.800 y=5.900 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=30.660 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=31.520 y=5.900 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=32.380 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=33.240 y=5.900 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=34.100 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=34.960 y=5.900 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=40.120 y=5.900 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=40.980 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=41.840 y=5.900 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=42.700 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=43.560 y=5.900 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=44.420 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=45.280 y=5.900 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=46.140 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=47.000 y=5.900 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=47.855 y=5.900 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=37.540 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=38.400 y=3.100 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=36.700 y=9.550 net=vss reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=37.560 y=9.550 net=vss reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=39.385 y=9.550 net=pb reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=40.240 y=9.550 net=pb reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=41.100 y=9.550 net=vss reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=41.960 y=9.550 net=ib reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=42.820 y=9.550 net=ib reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=44.785 y=9.550 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=45.660 y=9.550 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=46.540 y=9.550 net=vss reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=47.420 y=9.550 net=vss reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=39.260 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=40.120 y=3.100 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=40.980 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=41.840 y=3.100 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=42.700 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=43.560 y=3.100 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=44.420 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=45.280 y=3.100 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=46.140 y=3.100 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=47.000 y=3.100 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=47.860 y=3.100 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=36.680 y=3.100 net=out reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=36.680 y=5.900 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=37.540 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=38.400 y=5.900 net=a reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Contact(S/D) x=39.260 y=5.900 net=n reason=S/D of a 0.50 um finger: two contacts need 0.83 um of COMP (allowed exception; the net's parallel fingers are the redundancy)
+REPORT: single cut layer=Via1 x=25.500 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=25.500 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=25.500 y=14.950 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=28.940 y=14.950 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=30.660 y=14.950 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=32.380 y=14.950 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=26.360 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=28.080 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=29.800 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=31.520 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=33.240 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=34.960 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=36.680 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=38.400 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=40.120 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=41.840 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=42.700 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=44.780 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=45.660 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=45.800 y=16.850 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=44.380 y=17.550 net=pb reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=27.220 y=14.950 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=26.360 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=28.080 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=29.800 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=31.520 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=33.240 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=34.960 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=36.680 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=38.400 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=40.120 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=41.840 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=42.700 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=46.960 y=19.050 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=47.820 y=19.050 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=34.100 y=19.450 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=35.820 y=19.450 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=37.540 y=19.450 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=39.260 y=19.450 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=40.980 y=19.450 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=33.670 y=20.550 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=23.780 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=24.640 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=24.640 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=25.070 y=13.850 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=6.330 y=20.595 net=- reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=10.570 y=20.595 net=- reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=12.330 y=20.595 net=- reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=16.570 y=20.595 net=- reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=23.780 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=25.070 y=2.050 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=23.780 y=2.750 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=24.640 y=2.750 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=6.200 y=3.450 net=vdd reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=10.830 y=3.450 net=- reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=13.570 y=3.450 net=- reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=16.830 y=3.450 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=26.360 y=2.750 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=28.080 y=2.750 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=29.800 y=2.750 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=31.520 y=2.750 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=27.220 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=28.940 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=30.660 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=32.380 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=34.100 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=35.820 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=37.540 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=39.260 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=40.980 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=42.700 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=44.420 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=46.140 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=33.240 y=2.750 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=27.220 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=28.940 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=30.660 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=32.380 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=34.100 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=35.820 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=37.540 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=39.260 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=40.980 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=42.700 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=44.420 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=46.140 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=36.680 y=6.250 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=38.400 y=6.250 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=40.120 y=6.250 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=41.840 y=6.250 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=43.560 y=6.250 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=45.280 y=6.250 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=47.000 y=6.250 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=47.860 y=6.250 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=34.960 y=2.750 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=36.250 y=6.950 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=34.980 y=9.550 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=35.840 y=9.550 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=39.380 y=9.550 net=pb reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=40.240 y=9.550 net=pb reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=44.780 y=9.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=45.660 y=9.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=41.200 y=10.300 net=ib reason=NOT DOUBLED
+REPORT: single cut layer=Via1 x=47.400 y=10.300 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=22.400 y=2.050 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=47.400 y=2.750 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=22.400 y=3.450 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=44.000 y=3.450 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=44.000 y=5.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=47.400 y=6.250 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=22.400 y=6.950 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=36.200 y=9.550 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=42.400 y=9.550 net=pb reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=44.000 y=9.550 net=n reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=41.200 y=10.300 net=ib reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=47.400 y=10.300 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=22.400 y=13.850 net=vin reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=36.200 y=14.950 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=45.800 y=14.950 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=43.400 y=15.750 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=45.800 y=16.850 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=42.400 y=17.550 net=pb reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=43.400 y=18.650 net=p reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=47.400 y=19.050 net=a reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=36.200 y=19.450 net=b reason=NOT DOUBLED
+REPORT: single cut layer=Via2 x=22.400 y=20.550 net=vin reason=NOT DOUBLED

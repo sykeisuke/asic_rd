@@ -1,0 +1,112 @@
+[
+ {
+  "step": "1",
+  "what": "opt12 ported, columns aligned",
+  "layout_run": "runs/comparator-layout/20261130T055741Z",
+  "layout_pass": true,
+  "area_um2": 562.3,
+  "drc": 0,
+  "pex_run": "runs/comparator-pex/20261130T083548Z",
+  "delay_ns": 8.11653,
+  "kick_mv": 1.14356,
+  "c_outa_ff": 6.341,
+  "c_inp_outa_ff": 0.222,
+  "c_outa_outb_ff": 0.172,
+  "c_outb_outc_ff": 0.497
+ },
+ {
+  "step": "2a",
+  "what": "rows packed",
+  "layout_run": "runs/comparator-layout/20261130T084014Z",
+  "layout_pass": false,
+  "area_um2": 533.4,
+  "drc": 1,
+  "fail": [
+   "FAIL: comparator_sk has 1 KLayout DRC violations: M2.2a:1"
+  ]
+ },
+ {
+  "step": "2b",
+  "what": "left column one pitch from inn",
+  "layout_run": "runs/comparator-layout/20261130T084344Z",
+  "layout_pass": true,
+  "area_um2": 533.4,
+  "drc": 0,
+  "pex_run": "runs/comparator-pex/20261130T084509Z",
+  "delay_ns": 7.89948,
+  "kick_mv": 2.2027,
+  "c_outa_ff": 6.784,
+  "c_inp_outa_ff": 0.355,
+  "c_outa_outb_ff": 0.066,
+  "c_outb_outc_ff": 0.656
+ },
+ {
+  "step": "3",
+  "what": "outb / outc shield",
+  "layout_run": "runs/comparator-layout/20261130T084856Z",
+  "layout_pass": true,
+  "area_um2": 533.4,
+  "drc": 0,
+  "pex_run": "runs/comparator-pex/20261130T085014Z",
+  "delay_ns": 7.78401,
+  "kick_mv": 2.20366,
+  "c_outa_ff": 6.785,
+  "c_inp_outa_ff": 0.355,
+  "c_outa_outb_ff": 0.066,
+  "c_outb_outc_ff": 0.196
+ },
+ {
+  "step": "4",
+  "what": "PB straps: inp next to diffusion",
+  "layout_run": "runs/comparator-layout/20261130T085244Z",
+  "layout_pass": true,
+  "area_um2": 533.4,
+  "drc": 0,
+  "pex_run": "runs/comparator-pex/20261130T085407Z",
+  "delay_ns": 7.73351,
+  "kick_mv": 1.21352,
+  "c_outa_ff": 6.325,
+  "c_inp_outa_ff": 0.25,
+  "c_outa_outb_ff": 0.061,
+  "c_outb_outc_ff": 0.196
+ },
+ {
+  "step": "5a",
+  "what": "inverter gaps 0.5 / 0.5",
+  "layout_run": "runs/comparator-layout/20261130T085653Z",
+  "layout_pass": false,
+  "area_um2": null,
+  "drc": null,
+  "fail": []
+ },
+ {
+  "step": "5b",
+  "what": "inverter gaps 0.7 / 0.5",
+  "layout_run": "runs/comparator-layout/20261130T085758Z",
+  "layout_pass": true,
+  "area_um2": 521.7,
+  "drc": 0,
+  "pex_run": "runs/comparator-pex/20261130T085919Z",
+  "delay_ns": 7.73865,
+  "kick_mv": 1.20319,
+  "c_outa_ff": 6.279,
+  "c_inp_outa_ff": 0.25,
+  "c_outa_outb_ff": 0.062,
+  "c_outb_outc_ff": 0.196
+ },
+ {
+  "step": "final",
+  "what": "two cuts per connection",
+  "layout_run": "runs/comparator-layout/20261217T050124Z",
+  "layout_pass": true,
+  "area_um2": 521.7,
+  "drc": 0,
+  "pex_run": "runs/comparator-pex/20261217T050211Z",
+  "delay_ns": 8.09466,
+  "kick_mv": 1.29491,
+  "c_outa_ff": 7.163,
+  "c_inp_outa_ff": 0.266,
+  "c_outa_outb_ff": 0.082,
+  "c_outb_outc_ff": 0.239
+ }
+]

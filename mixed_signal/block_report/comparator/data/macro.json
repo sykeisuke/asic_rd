@@ -1,0 +1,984 @@
+{
+ "run_ctnx": "runs/cell-trannoise-pex-mars/20261222T063422Z",
+ "ctnx_pass": true,
+ "noise_ext_c16_groups": {
+  "ramp": 0.005,
+  "cmp": 0.0288,
+  "ff": 0.0014,
+  "sw": 0.0492
+ },
+ "noise_ext_c16_total": 0.0547,
+ "noise_ext_c16_se": 0.0032,
+ "noise_ext_c240_total": 0.0574,
+ "noise_ext_c240_se": 0.0058,
+ "run": "runs/analog-top/20261217T014027Z",
+ "run_pvt": "runs/analog-top-pvt/20261130T083549Z",
+ "run_ctn": "runs/cell-trannoise/20261130T083549Z",
+ "pass_": true,
+ "n_pass": 90,
+ "n_fail": 0,
+ "codes": [
+  16,
+  79,
+  158,
+  237
+ ],
+ "codes_ideal": [
+  16,
+  80,
+  160,
+  240
+ ],
+ "codes_prev": [
+  17,
+  80,
+  159,
+  238
+ ],
+ "cmp_delay_raw": [
+  -1.78507e-08,
+  -1.78602e-08,
+  -1.78952e-08,
+  -1.78827e-08
+ ],
+ "p_ramp_total_uw": 777.3,
+ "p_ramp_avdd_uw": 717.0,
+ "p_ramp_cells_uw": 388.9,
+ "p_track_avdd_uw": 1068.5,
+ "p_track_cells_uw": 740.4,
+ "pvt": [
+  {
+   "corner": "typical",
+   "temp": "0",
+   "vdd": "3",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 2.754,
+   "cmp_delay_min_ns": -15.56,
+   "cmp_delay_max_ns": -15.35
+  },
+  {
+   "corner": "typical",
+   "temp": "0",
+   "vdd": "3.3",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 3.038,
+   "cmp_delay_min_ns": -9.59,
+   "cmp_delay_max_ns": -9.52
+  },
+  {
+   "corner": "typical",
+   "temp": "0",
+   "vdd": "3.6",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 3.321,
+   "cmp_delay_min_ns": -5.14,
+   "cmp_delay_max_ns": -4.98
+  },
+  {
+   "corner": "typical",
+   "temp": "27",
+   "vdd": "3",
+   "codes": [
+    16,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 2.755,
+   "cmp_delay_min_ns": -24.71,
+   "cmp_delay_max_ns": -24.65
+  },
+  {
+   "corner": "typical",
+   "temp": "27",
+   "vdd": "3.3",
+   "codes": [
+    16,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 3.038,
+   "cmp_delay_min_ns": -17.94,
+   "cmp_delay_max_ns": -17.85
+  },
+  {
+   "corner": "typical",
+   "temp": "27",
+   "vdd": "3.6",
+   "codes": [
+    17,
+    80,
+    158,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "plate_max_v": 3.321,
+   "cmp_delay_min_ns": -12.87,
+   "cmp_delay_max_ns": -12.85
+  },
+  {
+   "corner": "typical",
+   "temp": "85",
+   "vdd": "3",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 2.756,
+   "cmp_delay_min_ns": -49.79,
+   "cmp_delay_max_ns": -49.64
+  },
+  {
+   "corner": "typical",
+   "temp": "85",
+   "vdd": "3.3",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 3.04,
+   "cmp_delay_min_ns": -40.5,
+   "cmp_delay_max_ns": -40.35
+  },
+  {
+   "corner": "typical",
+   "temp": "85",
+   "vdd": "3.6",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 3.323,
+   "cmp_delay_min_ns": -33.5,
+   "cmp_delay_max_ns": -33.36
+  },
+  {
+   "corner": "ss",
+   "temp": "0",
+   "vdd": "3",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 2.765,
+   "cmp_delay_min_ns": -11.85,
+   "cmp_delay_max_ns": -11.81
+  },
+  {
+   "corner": "ss",
+   "temp": "0",
+   "vdd": "3.3",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 3.049,
+   "cmp_delay_min_ns": -6.1,
+   "cmp_delay_max_ns": -6.07
+  },
+  {
+   "corner": "ss",
+   "temp": "0",
+   "vdd": "3.6",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 3.333,
+   "cmp_delay_min_ns": -1.7,
+   "cmp_delay_max_ns": -1.68
+  },
+  {
+   "corner": "ss",
+   "temp": "27",
+   "vdd": "3",
+   "codes": [
+    16,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 2.765,
+   "cmp_delay_min_ns": -19.57,
+   "cmp_delay_max_ns": -19.46
+  },
+  {
+   "corner": "ss",
+   "temp": "27",
+   "vdd": "3.3",
+   "codes": [
+    16,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 3.049,
+   "cmp_delay_min_ns": -13.33,
+   "cmp_delay_max_ns": -13.27
+  },
+  {
+   "corner": "ss",
+   "temp": "27",
+   "vdd": "3.6",
+   "codes": [
+    16,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 3.333,
+   "cmp_delay_min_ns": -8.32,
+   "cmp_delay_max_ns": -8.28
+  },
+  {
+   "corner": "ss",
+   "temp": "85",
+   "vdd": "3",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 2.767,
+   "cmp_delay_min_ns": -40.26,
+   "cmp_delay_max_ns": -40.11
+  },
+  {
+   "corner": "ss",
+   "temp": "85",
+   "vdd": "3.3",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 3.051,
+   "cmp_delay_min_ns": -31.75,
+   "cmp_delay_max_ns": -31.63
+  },
+  {
+   "corner": "ss",
+   "temp": "85",
+   "vdd": "3.6",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 3.335,
+   "cmp_delay_min_ns": -25.21,
+   "cmp_delay_max_ns": -25.12
+  },
+  {
+   "corner": "ff",
+   "temp": "0",
+   "vdd": "3",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 2.741,
+   "cmp_delay_min_ns": -23.53,
+   "cmp_delay_max_ns": -23.3
+  },
+  {
+   "corner": "ff",
+   "temp": "0",
+   "vdd": "3.3",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 3.023,
+   "cmp_delay_min_ns": -17.23,
+   "cmp_delay_max_ns": -17.11
+  },
+  {
+   "corner": "ff",
+   "temp": "0",
+   "vdd": "3.6",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 3.306,
+   "cmp_delay_min_ns": -12.91,
+   "cmp_delay_max_ns": -12.79
+  },
+  {
+   "corner": "ff",
+   "temp": "27",
+   "vdd": "3",
+   "codes": [
+    16,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 2.742,
+   "cmp_delay_min_ns": -35.42,
+   "cmp_delay_max_ns": -35.29
+  },
+  {
+   "corner": "ff",
+   "temp": "27",
+   "vdd": "3.3",
+   "codes": [
+    17,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 3.024,
+   "cmp_delay_min_ns": -28.13,
+   "cmp_delay_max_ns": -27.96
+  },
+  {
+   "corner": "ff",
+   "temp": "27",
+   "vdd": "3.6",
+   "codes": [
+    17,
+    80,
+    158,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "plate_max_v": 3.307,
+   "cmp_delay_min_ns": -22.85,
+   "cmp_delay_max_ns": -22.79
+  },
+  {
+   "corner": "ff",
+   "temp": "85",
+   "vdd": "3",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 2.745,
+   "cmp_delay_min_ns": -69.04,
+   "cmp_delay_max_ns": -68.81
+  },
+  {
+   "corner": "ff",
+   "temp": "85",
+   "vdd": "3.3",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 3.028,
+   "cmp_delay_min_ns": -58.5,
+   "cmp_delay_max_ns": -58.27
+  },
+  {
+   "corner": "ff",
+   "temp": "85",
+   "vdd": "3.6",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 3.311,
+   "cmp_delay_min_ns": -50.94,
+   "cmp_delay_max_ns": -50.82
+  },
+  {
+   "corner": "sf",
+   "temp": "0",
+   "vdd": "3",
+   "codes": [
+    17,
+    80,
+    158,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "plate_max_v": 2.765,
+   "cmp_delay_min_ns": -16.65,
+   "cmp_delay_max_ns": -16.47
+  },
+  {
+   "corner": "sf",
+   "temp": "0",
+   "vdd": "3.3",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 3.049,
+   "cmp_delay_min_ns": -10.5,
+   "cmp_delay_max_ns": -10.41
+  },
+  {
+   "corner": "sf",
+   "temp": "0",
+   "vdd": "3.6",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 3.333,
+   "cmp_delay_min_ns": -5.81,
+   "cmp_delay_max_ns": -5.77
+  },
+  {
+   "corner": "sf",
+   "temp": "27",
+   "vdd": "3",
+   "codes": [
+    16,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 2.765,
+   "cmp_delay_min_ns": -26.34,
+   "cmp_delay_max_ns": -26.18
+  },
+  {
+   "corner": "sf",
+   "temp": "27",
+   "vdd": "3.3",
+   "codes": [
+    16,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 3.049,
+   "cmp_delay_min_ns": -19.15,
+   "cmp_delay_max_ns": -19.13
+  },
+  {
+   "corner": "sf",
+   "temp": "27",
+   "vdd": "3.6",
+   "codes": [
+    17,
+    80,
+    158,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "plate_max_v": 3.333,
+   "cmp_delay_min_ns": -14.1,
+   "cmp_delay_max_ns": -14.05
+  },
+  {
+   "corner": "sf",
+   "temp": "85",
+   "vdd": "3",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 2.767,
+   "cmp_delay_min_ns": -52.22,
+   "cmp_delay_max_ns": -52.07
+  },
+  {
+   "corner": "sf",
+   "temp": "85",
+   "vdd": "3.3",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 3.051,
+   "cmp_delay_min_ns": -42.7,
+   "cmp_delay_max_ns": -42.58
+  },
+  {
+   "corner": "sf",
+   "temp": "85",
+   "vdd": "3.6",
+   "codes": [
+    15,
+    79,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    0,
+    -1,
+    -1
+   ],
+   "plate_max_v": 3.335,
+   "cmp_delay_min_ns": -35.71,
+   "cmp_delay_max_ns": -35.64
+  },
+  {
+   "corner": "fs",
+   "temp": "0",
+   "vdd": "3",
+   "codes": [
+    17,
+    80,
+    159,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "plate_max_v": 2.743,
+   "cmp_delay_min_ns": -15.29,
+   "cmp_delay_max_ns": -15.17
+  },
+  {
+   "corner": "fs",
+   "temp": "0",
+   "vdd": "3.3",
+   "codes": [
+    17,
+    80,
+    159,
+    238
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "plate_max_v": 3.026,
+   "cmp_delay_min_ns": -9.7,
+   "cmp_delay_max_ns": -9.56
+  },
+  {
+   "corner": "fs",
+   "temp": "0",
+   "vdd": "3.6",
+   "codes": [
+    17,
+    80,
+    159,
+    238
+   ],
+   "dcode": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "plate_max_v": 3.308,
+   "cmp_delay_min_ns": -5.31,
+   "cmp_delay_max_ns": -5.16
+  },
+  {
+   "corner": "fs",
+   "temp": "27",
+   "vdd": "3",
+   "codes": [
+    16,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 2.744,
+   "cmp_delay_min_ns": -24.49,
+   "cmp_delay_max_ns": -24.42
+  },
+  {
+   "corner": "fs",
+   "temp": "27",
+   "vdd": "3.3",
+   "codes": [
+    16,
+    79,
+    158,
+    237
+   ],
+   "dcode": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "plate_max_v": 3.026,
+   "cmp_delay_min_ns": -17.96,
+   "cmp_delay_max_ns": -17.82
+  },
+  {
+   "corner": "fs",
+   "temp": "27",
+   "vdd": "3.6",
+   "codes": [
+    17,
+    80,
+    158,
+    237
+   ],
+   "dcode": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "plate_max_v": 3.309,
+   "cmp_delay_min_ns": -12.89,
+   "cmp_delay_max_ns": -12.86
+  },
+  {
+   "corner": "fs",
+   "temp": "85",
+   "vdd": "3",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 2.745,
+   "cmp_delay_min_ns": -49.8,
+   "cmp_delay_max_ns": -49.6
+  },
+  {
+   "corner": "fs",
+   "temp": "85",
+   "vdd": "3.3",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 3.028,
+   "cmp_delay_min_ns": -40.54,
+   "cmp_delay_max_ns": -40.33
+  },
+  {
+   "corner": "fs",
+   "temp": "85",
+   "vdd": "3.6",
+   "codes": [
+    15,
+    78,
+    157,
+    236
+   ],
+   "dcode": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "plate_max_v": 3.31,
+   "cmp_delay_min_ns": -33.38,
+   "cmp_delay_max_ns": -33.23
+  }
+ ],
+ "pvt_checks": [
+  "PASS: pvt complete: 45 of 45 cells simulated and measured",
+  "PASS: pvt functional: every check-func gate passes at every cell (45 cells)",
+  "PASS: pvt decision: four q falls exactly once and codes rising in cell order at every cell",
+  "PASS: pvt transfer: max residual of the trip-count line 0.0638 LSB <= 0.5 (worst ff_0_3.0)",
+  "PASS: pvt plate: spread of the input-referred error over the four cells 0.1393 LSB <= 0.25 (worst ss_85_3.0)",
+  "PASS: pvt armed: smallest margin of a bottom plate below V_REF at TR 78.34 mV > 0 (worst ss_85_3.0)",
+  "PASS: pvt sequencer: smallest S2 -> S0 / S0 -> S1 gap 1.47 x the cell's four-inverter delay >= 1 (worst sf_85_3.0); smallest gap 0.193 ns (ff_0_3.6); 10/90 clearance in the functional gate (ADR 0031)",
+  "FAIL: pvt overvoltage: highest bottom plate 3.335 V <= 3.3 V (at sf_85_3.6): typical_0_3.6 bottom plate 3.32104 V; typical_27_3.6 bottom plate 3.3214 V; typical_85_3.6 bottom plate 3.32347 V; ss_0_3.6 bottom plate 3.33307 V; ss_27_3.6 bottom plate 3.33344 V; ss_85_3.6 bottom plate 3.33468 V (+9 more)",
+  "FAIL: pvt.sh"
+ ],
+ "noise_c16_groups": {
+  "ramp": 0.0049,
+  "cmp": 0.0304,
+  "ff": 0.0018,
+  "sw": 0.0485
+ },
+ "noise_c16_total": 0.0552,
+ "noise_c16_se": 0.0032,
+ "noise_c240_total": 0.0495,
+ "noise_c240_se": 0.005,
+ "ctn_pass": false,
+ "ctn_fails": [
+  "FAIL: VACASK run work/g_cmp_c240/s3 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s1 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s2 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s3 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s0 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: c240: no runs with ramp alone noisy",
+  "FAIL: c240: no group breakdown",
+  "FAIL: reltol: c240 sigma at 2e-7 / 1e-6 x1.411 (tol 0.308)",
+  "FAIL: cell_trannoise: 2 of 28 checks failed"
+ ]
+}

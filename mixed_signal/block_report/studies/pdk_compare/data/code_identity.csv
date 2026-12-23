@@ -1,0 +1,11 @@
+block,files_differing,what
+comparator,1,Only in new:comparator: pex
+latch,3,Only in new:latch: bench_pvt.py | Only in new:latch: check-pvt.awk | Files old:latch/run.sh and new:latch/run.sh differ
+sample_seq,36,Files old:sample_seq/CLAUDE.md and new:sample_seq/CLAUDE.md differ | Only in new:sample_seq: DESIGN.md | Files old:sample_seq/README.md and new:sample_seq/README.md differ | Files old:sample_seq/SPEC.md and new:sample_seq/SPEC.md differ | Files old:sample_seq/bench.py and new:sample_seq/bench.py differ | Files old:sample_seq/check-seq.awk and new:sample_seq/check-seq.awk differ | Files old:sample_seq/check_sch.py and new:sample_seq/check_sch.py differ | Only in old:sample_seq: gf180mcu_as_sc_mcu7t3v3__and2_2.sym
+bias_gen,0,
+midrail_ref,0,
+vrlo_ref,0,
+ramp_simple,0,
+ic_source,0,
+Analog_top,11,Files old:Analog_top/analog_top.spice and new:Analog_top/analog_top.spice differ | Only in new:Analog_top: check-pvt.awk | Files old:Analog_top/check-schematic.awk and new:Analog_top/check-schematic.awk differ | Files old:Analog_top/check_equiv.py and new:Analog_top/check_equiv.py differ | Files old:Analog_top/func_reduce.py and new:Analog_top/func_reduce.py differ | Only in new:Analog_top: pvt.sh | Only in new:Analog_top: pvt_bench.py | Only in new:Analog_top: pvt_cell.sh
+cell_trannoise,7,Files old:cell_trannoise/ct.sh and new:cell_trannoise/ct.sh differ | Files old:cell_trannoise/ct_align.py and new:cell_trannoise/ct_align.py differ | Files old:cell_trannoise/ct_bench.py and new:cell_trannoise/ct_bench.py differ | Files old:cell_trannoise/ct_models.py and new:cell_trannoise/ct_models.py differ | Files old:cell_trannoise/ct_netlist.py and new:cell_trannoise/ct_netlist.py differ | Files old:cell_trannoise/ct_reduce.py and new:cell_trannoise/ct_reduce.py differ | Only in new:cell_trannoise: pex

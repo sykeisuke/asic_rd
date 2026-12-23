@@ -1,6 +1,6 @@
 #!/bin/sh
 # The xschem views of comparator, generated and proven in one command
-# (the shape of comparator_bkp/comparator_10dev/schematic.sh):
+# (copied from ../comparator_bkp/comparator_12dev/schematic.sh):
 #
 #   ./scripts/sim.sh comparator-schematic      (the one entry point; writes metrics.json)
 #

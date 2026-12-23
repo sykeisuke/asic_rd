@@ -1,0 +1,130 @@
+pex_gds_sha256 = 5c24c88b702f1e9f
+──────────────────────────── Command line arguments ────────────────────────────
+extract.py                                                                      
+───────────────────────────────── Input Layout ─────────────────────────────────
+[09:36:15] INFO     LVSDB input file passed, bypassing LVS       kpex_cli.py:407
+──────────────────────────────── Prepare LVSDB ─────────────────────────────────
+[09:36:16] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'comp'                                            
+[09:36:16] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'nwell'                                           
+[09:36:16] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'contact'                                         
+[09:36:16] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via1'                                            
+[09:36:16] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via4'                                            
+─────────────────────── Non-empty layers in LVS database ───────────────────────
+───────────────────────────── kpex/2.5D PEX Engine ─────────────────────────────
+[09:36:16] WARNING  Can't find GDS pair for layer M1-Poly       tech_info.py:261
+[09:36:16] WARNING  Can't find GDS pair for layer Via1_con      tech_info.py:261
+[09:36:16] WARNING  Can't find GDS pair for layer Via2_con      tech_info.py:261
+[09:36:16] WARNING  Can't find GDS pair for layer Via3_con      tech_info.py:261
+[09:36:16] WARNING  Can't find GDS pair for layer Via4_ncap     tech_info.py:261
+─────────────────── kpex/2.5D extracted netlist (CSV format) ───────────────────
+──────────────────────────── Extracted netlist CSV ─────────────────────────────
+────────────────── kpex/2.5D extracted netlist (SPICE format) ──────────────────
+──────────────────────────── Command line arguments ────────────────────────────
+───────────────────────────────── Input Layout ─────────────────────────────────
+──────────────────────────────── Prepare LVSDB ─────────────────────────────────
+[09:36:40] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'comp'                                            
+[09:36:40] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'nwell'                                           
+[09:36:40] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'contact'                                         
+[09:36:40] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via1'                                            
+[09:36:40] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via4'                                            
+─────────────────────── Non-empty layers in LVS database ───────────────────────
+───────────────────────────── kpex/2.5D PEX Engine ─────────────────────────────
+[09:36:40] WARNING  Can't find GDS pair for layer M1-Poly       tech_info.py:261
+[09:36:40] WARNING  Can't find GDS pair for layer Via1_con      tech_info.py:261
+[09:36:40] WARNING  Can't find GDS pair for layer Via2_con      tech_info.py:261
+[09:36:40] WARNING  Can't find GDS pair for layer Via3_con      tech_info.py:261
+[09:36:40] WARNING  Can't find GDS pair for layer Via4_ncap     tech_info.py:261
+─────────────────── kpex/2.5D extracted netlist (CSV format) ───────────────────
+──────────────────────────── Extracted netlist CSV ─────────────────────────────
+────────────────── kpex/2.5D extracted netlist (SPICE format) ──────────────────
+pex_kpex_5lm_lvs = match
+pex_mim_m4m5_overlap_a_avss_ff = 3.1960
+pex_mim_m4m5_overlap_avss_ct_ff = 0.7470
+pex_mim_m4m5_overlap_avss_vg_ff = 68.1160
+pex_mim_m4m5_overlap_avss_vref_ff = 6.6680
+pex_magic_dnwell_isolated = 1
+pex_magic_mims_extracted = 92
+pex_digital_mos_klayout = 36
+pex_digital_mos_magic = 36
+pex_mos_std_area_dev_pct = 0.0000
+pex_mos_dog_area_dev_pct = 0.0000
+pex_dog_XSA_k_vs_m = ad:0.1656/0.1656p as:0.1008/0.1008p pd:1.680/1.680u ps:0.960/0.960u
+pex_dog_XSG_k_vs_m = ad:0.1008/0.1008p as:0.1656/0.1656p pd:0.960/0.960u ps:1.680/1.680u
+pex_dog_XSU1_k_vs_m = ad:0.0912/0.0912p as:0.1560/0.1560p pd:0.960/0.960u ps:1.680/1.680u
+pex_dog_XSU2_k_vs_m = ad:0.1560/0.1560p as:0.0912/0.0912p pd:1.680/1.680u ps:0.960/0.960u
+pex_unmapped_magic_pairs = 18 (sum=2.310 fF)
+pex_unmapped_kpex_pairs = 18 (sum=2.216 fF)
+pex_mos_analog_count = 28 (total 258 active + 52 dummy fingers)
+pex_res_active_count = 49 (+ 7 dummies)
+pex_cap_pairs_magic = 440
+pex_cap_pairs_kpex = 358
+pex_rdiv_total_c_magic_ff = 19.94
+pex_rdiv_total_c_kpex_ff = 10.82
+pex_rdeg_total_c_magic_ff = 14.27
+pex_rdeg_total_c_kpex_ff = 10.38
+pex_c_ct_ff = magic:1.577 kpex:1.478 kpex_poly:2.230
+pex_c_a_ff = magic:33.810 kpex:22.906 kpex_poly:48.232
+pex_c_vref_ff = magic:35.238 kpex:23.309 kpex_poly:52.283
+pex_c_vg_ff = magic:97.630 kpex:94.972 kpex_poly:187.811
+pex_c_iout_ff = magic:4.523 kpex:4.632 kpex_poly:4.790
+pex_c_ibias_ff = magic:15.246 kpex:11.592 kpex_poly:20.765
+pex_c_s1_ff = magic:17.758 kpex:17.273 kpex_poly:18.336
+pex_c_s2_ff = magic:18.272 kpex:17.645 kpex_poly:18.702
+pex_c_d1_ff = magic:16.012 kpex:15.665 kpex_poly:16.517
+pex_c_d2_ff = magic:16.453 kpex:16.476 kpex_poly:17.354
+pex_c_fh1_ff = magic:23.617 kpex:23.925 kpex_poly:25.855
+pex_c_fh2_ff = magic:24.556 kpex:24.723 kpex_poly:26.649
+pex_c_dl_ff = magic:14.713 kpex:11.523 kpex_poly:18.211
+pex_c_ts_ff = magic:24.764 kpex:24.715 kpex_poly:26.936
+pex_c_nb_ff = magic:82.718 kpex:45.602 kpex_poly:133.324
+pex_c_vcasp_ff = magic:28.413 kpex:26.006 kpex_poly:33.523
+pex_c_vcasn_ff = magic:8.222 kpex:8.031 kpex_poly:9.473
+pex_c_sl1_ff = magic:3.418 kpex:3.518 kpex_poly:3.756
+pex_c_sl2_ff = magic:2.864 kpex:2.856 kpex_poly:3.062
+pex_c_su_ff = magic:0.537 kpex:0.372 kpex_poly:0.616
+pex_c_ncm_ff = magic:2.713 kpex:2.735 kpex_poly:3.767
+pex_c_pcm_ff = magic:4.498 kpex:3.871 kpex_poly:5.836
+pex_c_clk_ff = magic:3.890 kpex:2.862 kpex_poly:5.165
+pex_c_clkb_ff = magic:2.213 kpex:1.726 kpex_poly:2.902
+pex_c_p1_ff = magic:3.650 kpex:3.016 kpex_poly:4.279
+pex_c_p1b_ff = magic:2.138 kpex:1.584 kpex_poly:2.813
+pex_c_phi1_ff = magic:5.510 kpex:4.936 kpex_poly:6.386
+pex_c_p2_ff = magic:3.629 kpex:3.016 kpex_poly:4.278
+pex_c_p2b_ff = magic:2.140 kpex:1.589 kpex_poly:2.819
+pex_c_phi2_ff = magic:5.260 kpex:4.645 kpex_poly:6.099
+pex_cc_avss_ct_ff = magic:1.1710 kpex:1.1599
+pex_cc_ct_phi1_ff = magic:0.0581 kpex:0.0439
+pex_cc_ct_phi2_ff = magic:0.0370 kpex:0.0241
+pex_cc_a_ct_ff = magic:0.3109 kpex:0.2498
+pex_cc_a_vref_ff = magic:1.3888 kpex:0.3970
+pex_cc_a_avss_ff = magic:5.2456 kpex:8.0513
+pex_cc_avss_vref_ff = magic:9.1167 kpex:12.4146
+pex_cc_avss_vg_ff = magic:60.4902 kpex:75.4407
+pex_cc_avss_iout_ff = magic:1.4572 kpex:2.1678
+pex_cc_avss_dvss_ff = magic:3.1660 kpex:4.2500
+pex_cc_avdd_dvdd_ff = magic:0.0000 kpex:0.0000
+pex_cc_avss_clk_ff = magic:0.5310 kpex:0.7709
+pex_cc_a_phi1_ff = magic:0.1387 kpex:0.1330
+pex_cc_a_phi2_ff = magic:0.1068 kpex:0.1053
+pex_rc_r_ct_bound_ohm = 80.4 (tau_ct = 4.51 ps << 25 ns half-period)
+pex_rc_r_vref_bound_ohm = 35.7 (0.0142 % of 252 kohm R_vref)
+pex_rc_r_vg_bound_ohm = 47.0 (tau_vg = 0.202 ns << 1 / (2*pi*295 kHz) = 540 ns)
+pex_rc_r_s12_bound_ohm = 33.6 (0.0066 % of 506 kohm R_deg)
+pex_rc_r_sup_bound_ohm = 12.71 (15 uA DC IR = 190.7 uV)
+pex_magic_rc_total_resistors = 231
+pex_magic_rc_signal_nets_split = none
+pex_magic_rc_avdd = count:81 min:1.20 max:61.3 ohm
+pex_magic_rc_avss = count:134 min:0.01 max:9873.0 ohm
+pex_magic_rc_dvdd = count:15 min:1.47 max:334.9 ohm
+pex_magic_rc_dvss = count:1 min:2.90 max:2.9 ohm
+Wrote /foss/designs/mixed_signal/analog_layout/ic_source/data/pex_summary.json and /foss/designs/mixed_signal/analog_layout/ic_source/build/ic_source_pex.spice

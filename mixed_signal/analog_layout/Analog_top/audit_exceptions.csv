@@ -1,0 +1,5 @@
+id,what,reason
+narrow_sd_contact,single contact that is the only link of a source / drain narrower than 0.83 um,two contacts need 2 x 0.22 + 0.25 + 2 x 0.07 = 0.83 um of COMP; the 0.22 to 0.5 um fingers cannot take a second one (finger width is a sizing decision)
+library_cell_internal,single cut inside a gf180mcu_as_sc_mcu7t3v3 standard cell (atop_dig and the ic_source clock cells),library layout; frozen and not ours to change
+router_noncritical,single router via in atop_dig on a net outside audit_critical_nets.csv,the router has no redundant-via step; only the nets of the critical table are gated
+dummy_or_tap_only,single cut that isolates only dummy devices or a tap,a dummy has source = drain and no current path; the tap has other contacts on the same well or ring

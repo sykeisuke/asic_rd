@@ -1,0 +1,1077 @@
+{
+  "layout": {
+    "width_um": 50.8,
+    "height_um": 23.4,
+    "area_um2": 1188.7,
+    "fingers_real": 99,
+    "fingers_dummy": 18,
+    "fingers_total": 117,
+    "resistors_real": 8,
+    "resistors_dummy": 2,
+    "tap_contacts": 429,
+    "centroid_worst_um": 0.0,
+    "drc_violations": 0,
+    "density_rules": [
+      "DCF.1b",
+      "M1.4",
+      "M2.4",
+      "M3.4",
+      "M4.4",
+      "M5.4",
+      "MT.3"
+    ],
+    "lvs": "match",
+    "names_devices": 29,
+    "ctl_lvs": "mismatch",
+    "ctl_unmatched": 6,
+    "ctl_short": 8,
+    "xct_legalized_um": "n/a"
+  },
+  "pex_extraction": {
+    "gds_sha256": "ab864a0a7a0f23ad",
+    "kpex_5lm_lvs": "match",
+    "mim_m4m5_dedup_ff": {
+      "out_vss": 4.829,
+      "vin_vss": 0.772
+    },
+    "mos_real": 11,
+    "mos_dummies": 13,
+    "mos_fingers_total": 117,
+    "res_real": 8,
+    "res_dummies": 2,
+    "klayout_vs_magic_sd_max_dev": 0.0,
+    "stray_nets": [],
+    "total_wiring_c_magic_ff": 152.146,
+    "total_wiring_c_kpex_ff": 106.432,
+    "rdiv_distributed_c_magic_ff": 5.858,
+    "rdiv_distributed_c_kpex_ff": 4.182,
+    "by_net_magic_ff": {
+      "out": 43.8613,
+      "vin": 34.7147,
+      "a": 18.8414,
+      "b": 14.3272,
+      "p": 21.9854,
+      "n": 17.4485,
+      "pb": 4.0183,
+      "ib": 4.6396
+    },
+    "by_net_kpex_ff": {
+      "out": 34.8024,
+      "vin": 22.855,
+      "a": 18.5499,
+      "b": 14.0502,
+      "p": 22.0938,
+      "n": 17.2203,
+      "pb": 3.8128,
+      "ib": 4.0468
+    },
+    "by_net_kpex_poly_ff": {
+      "out": 55.1896,
+      "vin": 42.5836,
+      "a": 19.4861,
+      "b": 15.1803,
+      "p": 23.309,
+      "n": 18.2128,
+      "pb": 4.865,
+      "ib": 4.968
+    },
+    "key_pairs": {
+      "out_vss": {
+        "magic_ff": 11.8584,
+        "kpex_ff": 10.095
+      },
+      "out_vdd": {
+        "magic_ff": 4.82,
+        "kpex_ff": 0.4737
+      },
+      "vin_vss": {
+        "magic_ff": 14.0041,
+        "kpex_ff": 9.6346
+      },
+      "vdd_vin": {
+        "magic_ff": 6.345,
+        "kpex_ff": 2.6233
+      },
+      "out_vin": {
+        "magic_ff": 3.2882,
+        "kpex_ff": 2.4054
+      },
+      "a_out": {
+        "magic_ff": 8.9744,
+        "kpex_ff": 8.7523
+      },
+      "b_out": {
+        "magic_ff": 1.3166,
+        "kpex_ff": 1.1815
+      },
+      "n_out": {
+        "magic_ff": 3.5104,
+        "kpex_ff": 2.8703
+      },
+      "out_p": {
+        "magic_ff": 9.6079,
+        "kpex_ff": 8.7632
+      },
+      "a_n": {
+        "magic_ff": 4.2937,
+        "kpex_ff": 4.259
+      },
+      "b_p": {
+        "magic_ff": 7.8905,
+        "kpex_ff": 7.6374
+      },
+      "a_vin": {
+        "magic_ff": 0.8277,
+        "kpex_ff": 0.2522
+      },
+      "b_vin": {
+        "magic_ff": 2.1195,
+        "kpex_ff": 1.4768
+      },
+      "a_vss": {
+        "magic_ff": 2.8451,
+        "kpex_ff": 3.6492
+      },
+      "b_vdd": {
+        "magic_ff": 1.0589,
+        "kpex_ff": 0.4076
+      },
+      "n_vss": {
+        "magic_ff": 2.9564,
+        "kpex_ff": 4.2006
+      },
+      "p_vdd": {
+        "magic_ff": 1.6967,
+        "kpex_ff": 0.8905
+      },
+      "pb_vdd": {
+        "magic_ff": 1.1515,
+        "kpex_ff": 0.4996
+      },
+      "ib_vss": {
+        "magic_ff": 3.1753,
+        "kpex_ff": 2.6627
+      }
+    },
+    "kpex_rdb_kind_ff": {
+      "out": {
+        "overlap": 7.304,
+        "fringe": 9.128,
+        "sidewall": 23.201
+      },
+      "vin": {
+        "overlap": 1.864,
+        "fringe": 7.055,
+        "sidewall": 14.62
+      },
+      "a": {
+        "overlap": 0.951,
+        "fringe": 4.114,
+        "sidewall": 13.421
+      },
+      "b": {
+        "overlap": 1.299,
+        "fringe": 3.714,
+        "sidewall": 8.871
+      },
+      "p": {
+        "overlap": 1.744,
+        "fringe": 4.276,
+        "sidewall": 15.999
+      },
+      "n": {
+        "overlap": 1.076,
+        "fringe": 3.572,
+        "sidewall": 12.606
+      },
+      "pb": {
+        "overlap": 0.262,
+        "fringe": 1.336,
+        "sidewall": 2.138
+      },
+      "ib": {
+        "overlap": 0.225,
+        "fringe": 1.166,
+        "sidewall": 2.615
+      }
+    },
+    "mos_geometry": {
+      "XMBN": {
+        "model": "nfet_03v3",
+        "L_um": 0.34,
+        "W_um": 0.5,
+        "nf": 1,
+        "ad_p": 0.1994,
+        "as_p": 0.1994,
+        "pd_u": 1.39,
+        "ps_u": 1.39,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XMBN2": {
+        "model": "nfet_03v3",
+        "L_um": 0.34,
+        "W_um": 0.5,
+        "nf": 1,
+        "ad_p": 0.1994,
+        "as_p": 0.1994,
+        "pd_u": 1.39,
+        "ps_u": 1.39,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XMBP": {
+        "model": "pfet_03v3",
+        "L_um": 0.34,
+        "W_um": 2.0,
+        "nf": 1,
+        "ad_p": 0.52,
+        "as_p": 0.52,
+        "pd_u": 2.52,
+        "ps_u": 2.52,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XMIT": {
+        "model": "pfet_03v3",
+        "L_um": 0.34,
+        "W_um": 2.0,
+        "nf": 1,
+        "ad_p": 0.52,
+        "as_p": 0.52,
+        "pd_u": 2.52,
+        "ps_u": 2.52,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XMIB": {
+        "model": "nfet_03v3",
+        "L_um": 0.34,
+        "W_um": 0.5,
+        "nf": 1,
+        "ad_p": 0.1994,
+        "as_p": 0.1994,
+        "pd_u": 1.39,
+        "ps_u": 1.39,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM3": {
+        "model": "pfet_03v3",
+        "L_um": 0.36,
+        "W_um": 2.0,
+        "nf": 1,
+        "ad_p": 0.52,
+        "as_p": 0.52,
+        "pd_u": 2.52,
+        "ps_u": 2.52,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM1": {
+        "model": "pfet_03v3",
+        "L_um": 0.34,
+        "W_um": 40.0,
+        "nf": 20,
+        "ad_p": 10.4,
+        "as_p": 10.4,
+        "pd_u": 50.4,
+        "ps_u": 50.4,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM2": {
+        "model": "pfet_03v3",
+        "L_um": 0.34,
+        "W_um": 40.0,
+        "nf": 20,
+        "ad_p": 10.4,
+        "as_p": 10.4,
+        "pd_u": 50.4,
+        "ps_u": 50.4,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM6": {
+        "model": "nfet_03v3",
+        "L_um": 0.36,
+        "W_um": 0.5,
+        "nf": 1,
+        "ad_p": 0.1994,
+        "as_p": 0.1994,
+        "pd_u": 1.39,
+        "ps_u": 1.39,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM4": {
+        "model": "nfet_03v3",
+        "L_um": 0.34,
+        "W_um": 13.0,
+        "nf": 26,
+        "ad_p": 3.38,
+        "as_p": 3.38,
+        "pd_u": 26.52,
+        "ps_u": 26.52,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM5": {
+        "model": "nfet_03v3",
+        "L_um": 0.34,
+        "W_um": 13.0,
+        "nf": 26,
+        "ad_p": 3.38,
+        "as_p": 3.38,
+        "pd_u": 26.52,
+        "ps_u": 26.52,
+        "magic_sd_diff_pct": 0.0
+      }
+    },
+    "rc_geometric_bound": {
+      "r_out_kick_ohm": 13.13,
+      "ir_kick_0p2ma_mv": 2.627,
+      "r_vin_ohm": 50.68,
+      "r_vin_pct": 0.04969,
+      "r_fvf_ohm": 90.77,
+      "tau_a_ps": 1.71,
+      "tau_b_ps": 1.3,
+      "tau_p_ps": 1.996,
+      "tau_n_ps": 1.584,
+      "r_sup_ohm": 9.26,
+      "ir_sup_80ua_uv": 740.4
+    },
+    "rc_magic_extresist": {
+      "signal_nets_split": [],
+      "by_net": {
+        "vdd": {
+          "count": 34,
+          "min_ohm": 0.962,
+          "max_ohm": 251.49,
+          "sum_ohm": 2307.85
+        },
+        "vss": {
+          "count": 77,
+          "min_ohm": 0.019,
+          "max_ohm": 104037.0,
+          "sum_ohm": 113461.0
+        }
+      }
+    }
+  },
+  "pre": {
+    "target": "pre",
+    "netlist": "midrail_ref/midref.spice",
+    "op": {
+      "n_pvt": 45,
+      "n_total": 51,
+      "err_typ_mv": -3.9809,
+      "err_worst_mv": -8.5838,
+      "err_worst_cell": "fs/85C/3.6V",
+      "isup_typ_ua": 78.8654,
+      "power_typ_uw": 260.256,
+      "isup_max_ua": 87.2168,
+      "headroom": {
+        "followers": {
+          "min_v": 0.07077,
+          "worst_cell": "ff/85C/3.6V/1x"
+        },
+        "ib_sources": {
+          "min_v": 1.03252,
+          "worst_cell": "typical/27C/3V/1.77x"
+        },
+        "diodes": {
+          "min_v": 0.59147,
+          "worst_cell": "ff/85C/3V/1x"
+        }
+      },
+      "shunt_min_v": -0.13524,
+      "shunt_worst_cell": "typical/27C/3V/1.77x",
+      "typ_vp_v": 2.64889,
+      "typ_vn_v": 0.78542,
+      "typ_tap_err_mv": -0.0
+    },
+    "opdev": {
+      "devices": {
+        "xmbn": {
+          "id_ua": 12.3557,
+          "gmid": 4.555,
+          "vds_v": 0.9999,
+          "vdsat_v": 0.3171
+        },
+        "xmbn2": {
+          "id_ua": 13.9624,
+          "gmid": 4.339,
+          "vds_v": 2.211,
+          "vdsat_v": 0.3248
+        },
+        "xmbp": {
+          "id_ua": 13.965,
+          "gmid": 5.158,
+          "vds_v": 1.089,
+          "vdsat_v": 0.3279
+        },
+        "xmit": {
+          "id_ua": 14.9898,
+          "gmid": 5.083,
+          "vds_v": 1.9883,
+          "vdsat_v": 0.3321
+        },
+        "xmib": {
+          "id_ua": 13.6854,
+          "gmid": 4.379,
+          "vds_v": 1.9868,
+          "vdsat_v": 0.3234
+        },
+        "xm3": {
+          "id_ua": 29.4717,
+          "gmid": 3.073,
+          "vds_v": 0.6511,
+          "vdsat_v": 0.4975
+        },
+        "xm1": {
+          "id_ua": 13.6859,
+          "gmid": 17.274,
+          "vds_v": 0.6621,
+          "vdsat_v": 0.097
+        },
+        "xm2": {
+          "id_ua": 15.7858,
+          "gmid": 16.81,
+          "vds_v": 1.0029,
+          "vdsat_v": 0.1008
+        },
+        "xm6": {
+          "id_ua": 30.7756,
+          "gmid": 2.324,
+          "vds_v": 0.7854,
+          "vdsat_v": 0.5088
+        },
+        "xm4": {
+          "id_ua": 14.9898,
+          "gmid": 16.356,
+          "vds_v": 0.5262,
+          "vdsat_v": 0.0903
+        },
+        "xm5": {
+          "id_ua": 15.7858,
+          "gmid": 16.177,
+          "vds_v": 0.8606,
+          "vdsat_v": 0.0904
+        }
+      },
+      "r_xrt_kohm": 204.125,
+      "r_xrb_kohm": 204.125,
+      "c_xcd_ff": 283.572,
+      "c_xct_ff": 54.518,
+      "vout_v": 1.64602,
+      "vtap_v": 1.65,
+      "isup_ua": 78.8654,
+      "dummy_groups": 0,
+      "dummy_max_pa": null
+    },
+    "kick": {
+      "nok": 47,
+      "n_total": 47,
+      "ts_worst_ns": 15.084,
+      "ts_worst_cell": "ss/85C/3V/1x/c2",
+      "rr_worst_mv": 0.00071,
+      "pk_worst_mv": 198.492,
+      "typ_c1": {
+        "pk_mv": 194.415,
+        "ts_ns": 9.954,
+        "rr_mv": 0.00012,
+        "q_fc": -89.81,
+        "tap_pk_mv": 38.859
+      },
+      "typ_c2": {
+        "pk_mv": 173.184,
+        "ts_ns": 10.016,
+        "rr_mv": 0.00042,
+        "q_fc": 80.71,
+        "tap_pk_mv": 40.341
+      }
+    },
+    "noise": {
+      "typical_27_3p3": {
+        "nz_out_uv": 154.36246,
+        "nz_tap_out_uv": 41.93554,
+        "nz_lsb": 0.0365,
+        "nz_two_lsb": 0.03827
+      },
+      "ss_85_3": {
+        "nz_out_uv": 152.46418,
+        "nz_tap_out_uv": 38.18685,
+        "nz_lsb": 0.0367,
+        "nz_two_lsb": 0.03863
+      },
+      "ff_0_3p6": {
+        "nz_out_uv": 158.09777,
+        "nz_tap_out_uv": 47.70195,
+        "nz_lsb": 0.03698,
+        "nz_two_lsb": 0.03855
+      }
+    },
+    "cmp": {
+      "v0_v": 1.646019,
+      "td_buf_ns": 2137.464,
+      "td_ideal_ns": 2137.32,
+      "dt_lsb": 0.00288,
+      "pkpre_uv": 15.51,
+      "pkall_uv": 3941.22,
+      "holds": {
+        "c1": {
+          "shift_lsb": 2e-05,
+          "pk_mv": 188.691,
+          "doutmin_v": 3.3
+        },
+        "c2": {
+          "shift_lsb": 2e-05,
+          "pk_mv": 167.618,
+          "doutmin_v": 3.3
+        },
+        "lo_c1": {
+          "shift_lsb": 1.8e-05,
+          "pk_mv": 188.18,
+          "doutmin_v": 3.3
+        },
+        "lo_c2": {
+          "shift_lsb": 2.2e-05,
+          "pk_mv": 167.567,
+          "doutmin_v": -0.0164
+        }
+      }
+    },
+    "mc": {
+      "n_draws": 200,
+      "repro": true,
+      "nom_err_mv": -3.9809,
+      "mean_mv": -4.3056,
+      "sigma_mv": 4.2549,
+      "abs_mean_3sig_mv": 17.07,
+      "sigma_v2pair_lsb": 1.3495,
+      "worst_abs_mv": 17.168
+    },
+    "mchr": {
+      "ff": {
+        "n_draws": 200,
+        "nom_hr_mv": 70.773,
+        "nom_err_mv": -7.1924,
+        "hr_min_mv": -12.041,
+        "hr_sigma_mv": 36.815,
+        "triode_draws": 3,
+        "mean_mv": -7.7052,
+        "sigma_mv": 4.2128,
+        "abs_mean_3sig_mv": 20.344,
+        "worst_abs_mv": 20.033
+      },
+      "ss": {
+        "n_draws": 200,
+        "nom_hr_mv": 789.398,
+        "nom_err_mv": -1.8625,
+        "hr_min_mv": 688.997,
+        "hr_sigma_mv": 41.59,
+        "triode_draws": 0,
+        "mean_mv": -2.1848,
+        "sigma_mv": 4.1654,
+        "abs_mean_3sig_mv": 14.681,
+        "worst_abs_mv": 14.84
+      }
+    },
+    "checks_pass": 20,
+    "checks_fail": 0,
+    "checks": [
+      {
+        "verdict": "PASS",
+        "text": "op: 45 of 45 PVT cells solved (+ 6 bias-span)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "op headroom followers M1/M4: worst +0.0708 V at ff/85C/3.6V/1x (>= 0)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "op headroom IB sources XMIB/XMIT: worst +1.0325 V at typical/27C/3V/1.77x (>= 0)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "op headroom output diodes M2/M5: worst +0.5915 V at ff/85C/3V/1x (>= 0)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "op VDD/2 error: worst -8.584 mV at fs/85C/3.6V (bound 50 mV)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "opdev: 11 MOS, 2 res, 2 MIM read at bench bias"
+      },
+      {
+        "verdict": "PASS",
+        "text": "kick: 47/47 cells pass both S2 cases; worst t_s=15.08 ns (ss/85C/3V/1x/c2, <=250), rr=0.0007 mV (<=2.93)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "noise typical/27C/3.3V: 0.03650 LSB (<= 0.080), out=154.36 uV, div=41.94 uV"
+      },
+      {
+        "verdict": "PASS",
+        "text": "noise ss/85C/3V: 0.03670 LSB (<= 0.080), out=152.46 uV, div=38.19 uV"
+      },
+      {
+        "verdict": "PASS",
+        "text": "noise ff/0C/3.6V: 0.03698 LSB (<= 0.080), out=158.10 uV, div=47.70 uV"
+      },
+      {
+        "verdict": "PASS",
+        "text": "cmp trip shift: +0.00288 LSB (td=2137.46 vs 2137.32 ns, <= 0.05)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "cmp node pre-trip 200 ns: 15.51 uV (<= 1465 uV; conv 3941.2 uV)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "cmp hold mid_33p6: shift +0.00002 / +0.00002 LSB (<= 0.25)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "cmp hold low_2: shift +0.00002 / +0.00002 LSB (<= 0.25)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mc: 200/200 draws solved"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mc: reproducible across 2 runs with identical seeds"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mc: mismatch variation active (sigma > 0)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mc typ: sigma=4.255 mV, mean=-4.306 mV, |mean|+3sig=17.07 mV (<=50)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mchr ff/85C/3.6V: |mean|+3sig=20.34 mV (<=50); triode=3/200, hr_min=-0.0120 V"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mchr ss/0C/3V: |mean|+3sig=14.68 mV (<=50); triode=0/200, hr_min=+0.6890 V"
+      }
+    ]
+  },
+  "pex": {
+    "target": "pex",
+    "netlist": "analog_layout/midrail_ref/build/midref_pex.spice",
+    "op": {
+      "n_pvt": 45,
+      "n_total": 51,
+      "err_typ_mv": -3.9765,
+      "err_worst_mv": -8.5788,
+      "err_worst_cell": "fs/85C/3.6V",
+      "isup_typ_ua": 78.7845,
+      "power_typ_uw": 259.989,
+      "isup_max_ua": 87.1193,
+      "headroom": {
+        "followers": {
+          "min_v": 0.07097,
+          "worst_cell": "ff/85C/3.6V/1x"
+        },
+        "ib_sources": {
+          "min_v": 1.03206,
+          "worst_cell": "typical/27C/3V/1.77x"
+        },
+        "diodes": {
+          "min_v": 0.59146,
+          "worst_cell": "ff/85C/3V/1x"
+        }
+      },
+      "shunt_min_v": -0.13532,
+      "shunt_worst_cell": "typical/27C/3V/1.77x",
+      "typ_vp_v": 2.64889,
+      "typ_vn_v": 0.78543,
+      "typ_tap_err_mv": -0.0
+    },
+    "opdev": {
+      "devices": {
+        "xmbn": {
+          "id_ua": 12.3557,
+          "gmid": 4.555,
+          "vds_v": 0.9999,
+          "vdsat_v": 0.3171
+        },
+        "xmbn2": {
+          "id_ua": 13.9616,
+          "gmid": 4.339,
+          "vds_v": 2.2108,
+          "vdsat_v": 0.3248
+        },
+        "xmbp": {
+          "id_ua": 13.9642,
+          "gmid": 5.158,
+          "vds_v": 1.089,
+          "vdsat_v": 0.3279
+        },
+        "xmit": {
+          "id_ua": 14.9886,
+          "gmid": 5.083,
+          "vds_v": 1.9881,
+          "vdsat_v": 0.3321
+        },
+        "xmib": {
+          "id_ua": 13.6847,
+          "gmid": 4.379,
+          "vds_v": 1.9866,
+          "vdsat_v": 0.3234
+        },
+        "xm3": {
+          "id_ua": 29.4695,
+          "gmid": 3.073,
+          "vds_v": 0.6511,
+          "vdsat_v": 0.4975
+        },
+        "xm1": {
+          "id_ua": 13.6858,
+          "gmid": 17.274,
+          "vds_v": 0.6621,
+          "vdsat_v": 0.097
+        },
+        "xm2": {
+          "id_ua": 15.7844,
+          "gmid": 16.81,
+          "vds_v": 1.0029,
+          "vdsat_v": 0.1008
+        },
+        "xm6": {
+          "id_ua": 30.7729,
+          "gmid": 2.324,
+          "vds_v": 0.7851,
+          "vdsat_v": 0.5088
+        },
+        "xm4": {
+          "id_ua": 14.9887,
+          "gmid": 16.356,
+          "vds_v": 0.5264,
+          "vdsat_v": 0.0903
+        },
+        "xm5": {
+          "id_ua": 15.7846,
+          "gmid": 16.178,
+          "vds_v": 0.8606,
+          "vdsat_v": 0.0904
+        }
+      },
+      "r_xrt_kohm": 206.083,
+      "r_xrb_kohm": 206.083,
+      "c_xcd_ff": 283.572,
+      "c_xct_ff": 54.518,
+      "vout_v": 1.64602,
+      "vtap_v": 1.65,
+      "isup_ua": 78.7845,
+      "dummy_groups": 13,
+      "dummy_max_pa": 0.0
+    },
+    "kick": {
+      "nok": 47,
+      "n_total": 47,
+      "ts_worst_ns": 16.81,
+      "ts_worst_cell": "ss/85C/3V/1x/c2",
+      "rr_worst_mv": 0.0005,
+      "pk_worst_mv": 176.004,
+      "typ_c1": {
+        "pk_mv": 172.863,
+        "ts_ns": 10.41,
+        "rr_mv": 8e-05,
+        "q_fc": -89.8,
+        "tap_pk_mv": 32.873
+      },
+      "typ_c2": {
+        "pk_mv": 153.462,
+        "ts_ns": 10.218,
+        "rr_mv": 0.00036,
+        "q_fc": 80.61,
+        "tap_pk_mv": 33.104
+      }
+    },
+    "noise": {
+      "typical_27_3p3": {
+        "nz_out_uv": 142.56989,
+        "nz_tap_out_uv": 36.44864,
+        "nz_lsb": 0.0341,
+        "nz_two_lsb": 0.03599
+      },
+      "ss_85_3": {
+        "nz_out_uv": 142.82881,
+        "nz_tap_out_uv": 33.87115,
+        "nz_lsb": 0.03482,
+        "nz_two_lsb": 0.03685
+      },
+      "ff_0_3p6": {
+        "nz_out_uv": 143.35803,
+        "nz_tap_out_uv": 40.10895,
+        "nz_lsb": 0.03388,
+        "nz_two_lsb": 0.0356
+      }
+    },
+    "cmp": {
+      "v0_v": 1.646022,
+      "td_buf_ns": 2137.464,
+      "td_ideal_ns": 2137.32,
+      "dt_lsb": 0.00288,
+      "pkpre_uv": 15.471,
+      "pkall_uv": 3719.23,
+      "holds": {
+        "c1": {
+          "shift_lsb": 2e-05,
+          "pk_mv": 168.535,
+          "doutmin_v": 3.3
+        },
+        "c2": {
+          "shift_lsb": 2e-05,
+          "pk_mv": 148.903,
+          "doutmin_v": 3.3
+        },
+        "lo_c1": {
+          "shift_lsb": 1.6e-05,
+          "pk_mv": 168.056,
+          "doutmin_v": 3.3
+        },
+        "lo_c2": {
+          "shift_lsb": 1.6e-05,
+          "pk_mv": 148.735,
+          "doutmin_v": -0.0195
+        }
+      }
+    },
+    "mc": {
+      "n_draws": 200,
+      "repro": true,
+      "nom_err_mv": -3.9765,
+      "mean_mv": -4.3025,
+      "sigma_mv": 4.2543,
+      "abs_mean_3sig_mv": 17.066,
+      "sigma_v2pair_lsb": 1.3493,
+      "worst_abs_mv": 17.163
+    },
+    "mchr": {
+      "ff": {
+        "n_draws": 200,
+        "nom_hr_mv": 70.972,
+        "nom_err_mv": -7.1857,
+        "hr_min_mv": -11.9,
+        "hr_sigma_mv": 36.816,
+        "triode_draws": 3,
+        "mean_mv": -7.6978,
+        "sigma_mv": 4.2122,
+        "abs_mean_3sig_mv": 20.334,
+        "worst_abs_mv": 20.027
+      },
+      "ss": {
+        "n_draws": 200,
+        "nom_hr_mv": 789.606,
+        "nom_err_mv": -1.86,
+        "hr_min_mv": 689.181,
+        "hr_sigma_mv": 41.604,
+        "triode_draws": 0,
+        "mean_mv": -2.1821,
+        "sigma_mv": 4.1648,
+        "abs_mean_3sig_mv": 14.676,
+        "worst_abs_mv": 14.835
+      }
+    },
+    "checks_pass": 21,
+    "checks_fail": 0,
+    "checks": [
+      {
+        "verdict": "PASS",
+        "text": "op: 45 of 45 PVT cells solved (+ 6 bias-span)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "op headroom followers M1/M4: worst +0.0710 V at ff/85C/3.6V/1x (>= 0)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "op headroom IB sources XMIB/XMIT: worst +1.0321 V at typical/27C/3V/1.77x (>= 0)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "op headroom output diodes M2/M5: worst +0.5915 V at ff/85C/3V/1x (>= 0)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "op VDD/2 error: worst -8.579 mV at fs/85C/3.6V (bound 50 mV)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "opdev: 11 MOS, 2 res, 2 MIM read at bench bias"
+      },
+      {
+        "verdict": "PASS",
+        "text": "dummy-off leakage (13 groups, 18 fingers): max 0.0000 pA (< 1.0 pA)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "kick: 47/47 cells pass both S2 cases; worst t_s=16.81 ns (ss/85C/3V/1x/c2, <=250), rr=0.0005 mV (<=2.93)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "noise typical/27C/3.3V: 0.03410 LSB (<= 0.080), out=142.57 uV, div=36.45 uV"
+      },
+      {
+        "verdict": "PASS",
+        "text": "noise ss/85C/3V: 0.03482 LSB (<= 0.080), out=142.83 uV, div=33.87 uV"
+      },
+      {
+        "verdict": "PASS",
+        "text": "noise ff/0C/3.6V: 0.03388 LSB (<= 0.080), out=143.36 uV, div=40.11 uV"
+      },
+      {
+        "verdict": "PASS",
+        "text": "cmp trip shift: +0.00288 LSB (td=2137.46 vs 2137.32 ns, <= 0.05)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "cmp node pre-trip 200 ns: 15.47 uV (<= 1465 uV; conv 3719.2 uV)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "cmp hold mid_33p6: shift +0.00002 / +0.00002 LSB (<= 0.25)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "cmp hold low_2: shift +0.00002 / +0.00002 LSB (<= 0.25)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mc: 200/200 draws solved"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mc: reproducible across 2 runs with identical seeds"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mc: mismatch variation active (sigma > 0)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mc typ: sigma=4.254 mV, mean=-4.303 mV, |mean|+3sig=17.07 mV (<=50)"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mchr ff/85C/3.6V: |mean|+3sig=20.33 mV (<=50); triode=3/200, hr_min=-0.0119 V"
+      },
+      {
+        "verdict": "PASS",
+        "text": "mchr ss/0C/3V: |mean|+3sig=14.68 mV (<=50); triode=0/200, hr_min=+0.6892 V"
+      }
+    ]
+  },
+  "ablation": {
+    "stages": [
+      {
+        "stage": "pre",
+        "label": "1. Pre-layout (schematic)",
+        "err_typ_mv": -3.9809,
+        "power_uw": 260.256,
+        "hr_ff85_mv": 70.773,
+        "kick_typ_pk_mv": 194.415,
+        "kick_typ_ts_ns": 10.016,
+        "kick_ss85_ts_ns": 15.084,
+        "noise_typ_lsb": 0.0365,
+        "noise_out_uv": 154.36,
+        "noise_div_uv": 41.94,
+        "cmp_dt_lsb": 0.00288,
+        "cmp_pkpre_uv": 15.51
+      },
+      {
+        "stage": "passives",
+        "label": "2. +4-strip folded R",
+        "err_typ_mv": -3.9809,
+        "power_uw": 260.002,
+        "hr_ff85_mv": 70.773,
+        "kick_typ_pk_mv": 194.467,
+        "kick_typ_ts_ns": 10.203,
+        "kick_ss85_ts_ns": 15.236,
+        "noise_typ_lsb": 0.0366,
+        "noise_out_uv": 154.74,
+        "noise_div_uv": 43.11,
+        "cmp_dt_lsb": 0.00288,
+        "cmp_pkpre_uv": 15.51
+      },
+      {
+        "stage": "drawn_sd",
+        "label": "3. +Drawn MOS S/D (CPEX=0)",
+        "err_typ_mv": -3.9764,
+        "power_uw": 259.989,
+        "hr_ff85_mv": 70.972,
+        "kick_typ_pk_mv": 187.168,
+        "kick_typ_ts_ns": 10.387,
+        "kick_ss85_ts_ns": 15.605,
+        "noise_typ_lsb": 0.03569,
+        "noise_out_uv": 150.39,
+        "noise_div_uv": 41.45,
+        "cmp_dt_lsb": 0.00288,
+        "cmp_pkpre_uv": 15.44
+      },
+      {
+        "stage": "dummies",
+        "label": "4. +18 Hard-Off Dummies (CPEX=0)",
+        "err_typ_mv": -3.9765,
+        "power_uw": 259.989,
+        "hr_ff85_mv": 70.972,
+        "kick_typ_pk_mv": 185.86,
+        "kick_typ_ts_ns": 10.555,
+        "kick_ss85_ts_ns": 15.698,
+        "noise_typ_lsb": 0.0354,
+        "noise_out_uv": 148.99,
+        "noise_div_uv": 41.3,
+        "cmp_dt_lsb": 0.00288,
+        "cmp_pkpre_uv": 15.44
+      },
+      {
+        "stage": "pex_magic",
+        "label": "5. PEX Magic CC (primary)",
+        "err_typ_mv": -3.9765,
+        "power_uw": 259.989,
+        "hr_ff85_mv": 70.972,
+        "kick_typ_pk_mv": 172.863,
+        "kick_typ_ts_ns": 10.41,
+        "kick_ss85_ts_ns": 16.81,
+        "noise_typ_lsb": 0.0341,
+        "noise_out_uv": 142.57,
+        "noise_div_uv": 36.45,
+        "cmp_dt_lsb": 0.00288,
+        "cmp_pkpre_uv": 15.47
+      },
+      {
+        "stage": "pex_kpex",
+        "label": "6. PEX kpex 2.5D CC (cross-check)",
+        "err_typ_mv": -3.9765,
+        "power_uw": 259.989,
+        "hr_ff85_mv": 70.972,
+        "kick_typ_pk_mv": 175.411,
+        "kick_typ_ts_ns": 10.262,
+        "kick_ss85_ts_ns": 16.438,
+        "noise_typ_lsb": 0.0346,
+        "noise_out_uv": 144.85,
+        "noise_div_uv": 37.71,
+        "cmp_dt_lsb": 0.00288,
+        "cmp_pkpre_uv": 15.46
+      }
+    ],
+    "real_bias_pex": {
+      "i_bias_ua": 11.1677,
+      "err_typ_mv": -4.2833,
+      "power_uw": 240.05,
+      "hr_typ_mv": 400.285,
+      "kick_c1_pk_mv": 173.78,
+      "kick_c1_ts_ns": 10.92,
+      "kick_c2_pk_mv": 154.246,
+      "kick_c2_ts_ns": 10.727
+    }
+  },
+  "mc_corr": {
+    "typ_r": 1.0,
+    "typ_delta_mean_mv": 0.00301,
+    "typ_delta_std_mv": 0.00261,
+    "mchr_ff_err_r": 1.0,
+    "mchr_ff_hr_r": 1.0,
+    "mchr_ss_err_r": 1.0,
+    "mchr_ss_hr_r": 1.0
+  }
+}

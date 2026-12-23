@@ -1,0 +1,43 @@
+net,connects,metal_um_by_layer,min_width_um,cuts_by_layer
+acq,pin acq | atop_dig.acq,Metal2:10.2,0.28,
+avdd,sw0.vdd | cmp0.vdd | sw1.vdd | cmp1.vdd | sw2.vdd | cmp2.vdd | sw3.vdd | cmp3.vdd | midref.vdd | ic_source.avdd | bias_gen_s.vdd | vrlo_ref.avdd | pin avdd,Metal3:502.0 Metal4:740.6 Metal5:400.6,1.20,Via3:140 Via4:314
+avss,sw0.vss | cmp0.vss | sw1.vss | cmp1.vss | sw2.vss | cmp2.vss | sw3.vss | cmp3.vss | midref.vss | ramp_simple.vss (west) | ramp_simple.vss (east) | ic_source.avss | bias_gen_s.vss | vrlo_ref.avss | pin avss | atop_dig.avss (guard ring, 4 ties),Metal1:4.8 Metal2:209.0 Metal3:1186.8 Metal4:969.1 Metal5:403.0,0.40,Via1:8 Via2:50 Via3:260 Via4:304
+bot_0,sw0.bot | cmp0.inp,Metal3:12.3,0.38,
+bot_1,sw1.bot | cmp1.inp,Metal3:12.3,0.38,
+bot_2,sw2.bot | cmp2.inp,Metal3:12.3,0.38,
+bot_3,sw3.bot | cmp3.inp,Metal3:12.3,0.38,
+cnt_clk,pin cnt_clk | atop_dig.clk | ic_source.clk,Metal2:10.2 Metal3:49.0 Metal4:177.5,0.28,Via2:2 Via3:6
+dout_0,cmp0.dout | atop_dig.d0,Metal3:9.4,0.38,
+dout_1,cmp1.dout | atop_dig.d1,Metal3:9.4,0.38,
+dout_2,cmp2.dout | atop_dig.d2,Metal3:9.4,0.38,
+dout_3,cmp3.dout | atop_dig.d3,Metal3:9.4,0.38,
+dvdd,atop_dig.dvdd (4 straps) | pin dvdd | ic_source.dvdd,Metal4:202.7 Metal5:325.2,0.80,Via4:90
+dvss,atop_dig.dvss (4 straps) | pin dvss | ic_source.dvss,Metal3:5.8 Metal4:188.4 Metal5:330.0,0.80,Via3:12 Via4:90
+ivref,bias_gen_s.ivref | midref.ib,Metal2:102.1 Metal3:38.4,0.44,Via2:4
+ivrlo,bias_gen_s.ivrlo | vrlo_ref.ib,Metal2:115.8 Metal3:100.2,0.44,Via2:8
+pbias0,cmp0.ibias | bias_gen_s.icmp0,Metal2:74.4 Metal3:130.6,0.44,Via2:8
+pbias1,cmp1.ibias | bias_gen_s.icmp1,Metal2:73.5 Metal3:93.3,0.44,Via2:8
+pbias2,cmp2.ibias | bias_gen_s.icmp2,Metal2:72.6 Metal3:56.0,0.44,Via2:8
+pbias3,cmp3.ibias | bias_gen_s.icmp3,Metal2:71.7 Metal3:73.2,0.44,Via2:8
+pbias_r,bias_gen_s.iramp | ic_source.ibias,Metal2:17.8 Metal3:143.0,0.44,Via2:4
+q0,pin q0 | atop_dig.q0,Metal2:10.2,0.28,
+q1,pin q1 | atop_dig.q1,Metal2:10.2,0.28,
+q2,pin q2 | atop_dig.q2,Metal2:10.2,0.28,
+q3,pin q3 | atop_dig.q3,Metal2:10.2,0.28,
+ramp_rst,pin ramp_rst | ramp_simple.rst,Metal2:38.2 Metal3:30.2 Metal4:38.5 Metal5:12.9,0.44,Via2:2 Via3:4 Via4:4
+s0_0,atop_dig.s0_0 | sw0.s0,Metal2:8.7 Metal3:22.0,0.44,Via2:6
+s0_1,atop_dig.s0_1 | sw1.s0,Metal2:8.7 Metal3:22.0,0.44,Via2:6
+s0_2,atop_dig.s0_2 | sw2.s0,Metal2:8.7 Metal3:22.0,0.44,Via2:6
+s0_3,atop_dig.s0_3 | sw3.s0,Metal2:8.7 Metal3:22.0,0.44,Via2:6
+s1_0,atop_dig.s1_0 | sw0.s1,Metal2:8.7 Metal3:27.4,0.44,Via2:6
+s1_1,atop_dig.s1_1 | sw1.s1,Metal2:8.7 Metal3:27.4,0.44,Via2:6
+s1_2,atop_dig.s1_2 | sw2.s1,Metal2:8.7 Metal3:27.4,0.44,Via2:6
+s1_3,atop_dig.s1_3 | sw3.s1,Metal2:8.7 Metal3:27.4,0.44,Via2:6
+s2_0,atop_dig.s2_0 | sw0.s2,Metal2:8.7 Metal3:15.4,0.44,Via2:6
+s2_1,atop_dig.s2_1 | sw1.s2,Metal2:8.7 Metal3:15.3,0.44,Via2:6
+s2_2,atop_dig.s2_2 | sw2.s2,Metal2:8.7 Metal3:15.4,0.44,Via2:6
+s2_3,atop_dig.s2_3 | sw3.s2,Metal2:8.7 Metal3:15.4,0.44,Via2:6
+vin,sw0.vfe | sw1.vfe | sw2.vfe | sw3.vfe | pin vin,Metal2:128.3 Metal3:145.8,0.44,Via2:38
+vramp,sw0.vramp | sw1.vramp | sw2.vramp | sw3.vramp | ramp_simple.vramp | ic_source.iout,Metal2:137.5 Metal3:283.0,0.44,Via2:42
+vref,sw0.vref | cmp0.inn | sw1.vref | cmp1.inn | sw2.vref | cmp2.inn | sw3.vref | cmp3.inn | midref.out,Metal2:98.9 Metal3:218.2,0.44,Via2:116
+vrlo,vrlo_ref.vrlo | ramp_simple.vrlo,Metal2:32.0 Metal3:18.5,0.44,Via2:6

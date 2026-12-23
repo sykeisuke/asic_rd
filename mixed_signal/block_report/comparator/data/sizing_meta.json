@@ -1,0 +1,32 @@
+{
+ "area_inv_um2": 2.0376,
+ "b_cells": [
+  "typical_27_3p3",
+  "ss_85_3"
+ ],
+ "b_tie_s": 1e-10,
+ "delay_worst_s": 8.327e-09,
+ "i_f": 1.93077e-06,
+ "i_load_a": 8.446144e-06,
+ "inv1": "n3_p0.22",
+ "inv2": "p2_n0.22",
+ "inv3": "n3_p0.22",
+ "keep": 4,
+ "l_inv_um": 0.36,
+ "ota": "../comparator_bkp/comparator_12dev core f003 (pair 12x1 L0.32, loads 1x0.5 L0.36, tail 11x1 L0.28)",
+ "target_inv1_inv3_v": 0.9428807,
+ "target_inv2_v": 2.454955,
+ "trip_err_max_inv1_v": 0.10502,
+ "trip_err_max_inv2_v": 0.748268,
+ "trip_err_max_inv3_v": 0.10502,
+ "trip_tol_v": 0.06,
+ "trip_typ_inv1_v": 0.954988,
+ "trip_typ_inv2_v": 1.8648,
+ "trip_typ_inv3_v": 0.954988,
+ "vdsat_load_v": 0.2766368,
+ "vth_load_v": 0.6570333,
+ "wf_n_um": 0.5,
+ "wf_p_um": 1.0,
+ "n_combos": 128,
+ "source": "mixed_signal/comparator/size.py, data/stage_a.csv, data/stage_b.csv, data/sizing.json"
+}

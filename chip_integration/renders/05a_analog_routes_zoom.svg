@@ -83,8 +83,8 @@
 <rect x="11055.66" y="4595.84" width="1167.61" height="1167.61" fill="#5f6368" fill-opacity="1.0" stroke="#5f6368" stroke-width="0.4"/>
 <rect x="823.45" y="-2390.08" width="16.45" height="1151.16" fill="#202124" fill-opacity="1.0" stroke="#5f6368" stroke-width="0.4"/>
 <rect x="1086.57" y="-2390.08" width="16.45" height="1151.16" fill="#202124" fill-opacity="1.0" stroke="#5f6368" stroke-width="0.4"/>
-<rect x="995.27" y="1119.13" width="753.85" height="418.04" fill="#e8f0fe" fill-opacity="1.0" stroke="#1967d2" stroke-width="2"/>
-<rect x="995.27" y="1636.52" width="961.55" height="1020.49" fill="#e6f4ea" fill-opacity="1.0" stroke="#137333" stroke-width="2"/>
+<rect x="995.27" y="885.93" width="855.15" height="651.23" fill="#e8f0fe" fill-opacity="1.0" stroke="#1967d2" stroke-width="2"/>
+<rect x="995.27" y="1810.55" width="787.53" height="846.47" fill="#e6f4ea" fill-opacity="1.0" stroke="#137333" stroke-width="2"/>
 <rect x="11384.56" y="-2357.19" width="805.82" height="805.82" fill="#dadce0" fill-opacity="1.0" stroke="#5f6368" stroke-width="1"/>
 <rect x="-46.17" y="5567.75" width="643.01" height="195.70" fill="#dadce0" fill-opacity="1.0" stroke="#5f6368" stroke-width="1"/>
 <rect x="-538.21" y="5293.77" width="469.68" height="469.68" fill="#dadce0" fill-opacity="1.0" stroke="#5f6368" stroke-width="1"/>
@@ -116,7 +116,7 @@
 <text x="619.0" y="67.0" font-size="12" text-anchor="start" fill="#e8710a" font-weight="normal">analog[0].pad (bi_a)</text>
 <text x="619.0" y="530.8" font-size="12" text-anchor="start" fill="#e8710a" font-weight="normal">analog[1].pad (bi_a)</text>
 <text x="619.0" y="994.6" font-size="12" text-anchor="start" fill="#e8710a" font-weight="normal">analog[2].pad (bi_a)</text>
-<text x="1015.0" y="1145.4" font-size="13" text-anchor="start" fill="#1967d2" font-weight="normal">analog top (west edge)</text>
+<text x="1015.0" y="912.2" font-size="13" text-anchor="start" fill="#1967d2" font-weight="normal">analog top (west edge)</text>
 </g>
 <rect x="16" y="1541.5454545454543" width="13" height="13" fill="#e8710a"/><text x="34" y="1552.5454545454543" font-size="12">analog (bi_a / asig_5p0)</text>
 <rect x="212" y="1541.5454545454543" width="13" height="13" fill="#a50e0e"/><text x="230" y="1552.5454545454543" font-size="12">AVDD (re-typed vdd)</text>

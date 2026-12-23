@@ -1,0 +1,130 @@
+{
+ "spec": {
+  "vdd": 3.3,
+  "vcm": 1.65,
+  "vdd_min": 3.0,
+  "lsb": 0.005859375,
+  "slope": 117187.5,
+  "delay_max": 1.25e-08,
+  "fall_max": 6e-09,
+  "noise_max": 0.0012,
+  "sigma_cap_lsb": 2.0,
+  "margin": 0.2,
+  "c_s": 5.452e-14,
+  "c_top_extra": 1.63e-15,
+  "c_load": 1e-14,
+  "c_wa": 5e-15,
+  "c_wb": 2e-15,
+  "kt": 4.141947e-21,
+  "f_lo": 1000.0,
+  "f_hi": 1000000000.0,
+  "sd_shared": 0.52,
+  "sd_end": 0.44,
+  "mm": {
+   "pfet": {
+    "par_vth": 0.00666,
+    "par_k": 0.002833
+   },
+   "nfet": {
+    "par_vth": 0.007148,
+    "par_k": 0.007008
+   },
+   "par_l": 1.5e-07,
+   "par_w": -1e-07
+  },
+  "par_w": 1e-07,
+  "w_fp": 1e-06,
+  "w_fn": 5e-07,
+  "p_ref": 9.68733e-05,
+  "a_ref": 39.36,
+  "ranges": {
+   "pair": [
+    7.0,
+    21.0
+   ],
+   "load": [
+    4.0,
+    16.0
+   ],
+   "bias": [
+    6.0,
+    18.0
+   ],
+   "jn1": [
+    5.0,
+    50.0
+   ]
+  }
+ },
+ "cd": [
+  0.621652822611995,
+  0.621652822611995,
+  0.3108264113059975,
+  0.3108264113059975
+ ],
+ "cf": [
+  13.823623527649064,
+  13.823623527649064
+ ],
+ "deltas": [
+  0.5,
+  0.15,
+  0.05,
+  0.02,
+  0.01
+ ],
+ "lines": 1637,
+ "n_constraints": 30,
+ "constraint_names": [
+  "W_pair",
+  "W_load",
+  "W_tail",
+  "W_starve",
+  "W_pair_band",
+  "W_load_band",
+  "W_tail_band",
+  "W_starve_band",
+  "dead_zone",
+  "delay",
+  "fall",
+  "noise",
+  "sigma",
+  "gain",
+  "headroom",
+  "headroom_1p77x_3v0",
+  "gmid_pair_lo",
+  "gmid_pair_hi",
+  "gmid_load_lo",
+  "gmid_load_hi",
+  "gmid_bias_lo",
+  "gmid_bias_hi",
+  "J_n1_lo",
+  "J_n1_hi",
+  "W_pair_min",
+  "W_load_min",
+  "W_tail_min",
+  "W_starve_min",
+  "W_pair_max",
+  "W_tail_max"
+ ],
+ "generated": "mixed_signal/comparator_gp/generated/gp_comparator.py",
+ "roles": {
+  "XINP": "pair",
+  "XINN": "pair",
+  "XTAIL": "tail",
+  "XLOADD": "load_diode",
+  "XLOADM": "load_mirror",
+  "XBST": "starve_source",
+  "XBUF1": "starved_inverter_n",
+  "XBUF2": "starved_inverter_p",
+  "XBUF3": "output_inverter_n",
+  "XBUF4": "output_inverter_p"
+ },
+ "conventions": {
+  "one_finger_width_per_flavour": true,
+  "buffer_nmos_equals_load": true,
+  "buffer_pmos_is_2x_buffer_nmos": true,
+  "buffers_identical": true,
+  "pair_matched": true
+ }
+}

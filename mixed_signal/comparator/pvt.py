@@ -1,7 +1,7 @@
-"""PVT and Monte Carlo of comparator in ngspice (the replica of
-comparator_bkp/comparator_10dev/pvt_v3.py for the swapped hookup: the plate on inp, VREF on inn,
-dout falls through the added inverter), with the base comparator in its base
-hookup through the same benches for a side-by-side record.
+"""PVT and Monte Carlo of comparator in ngspice (copied from ../comparator_bkp/comparator_12dev/pvt.py, the
+replica of comparator_bkp/comparator_10dev/pvt_v3.py for the swapped hookup), with the
+12-device comparator (ref/comparator_12dev.spice, variant `base`, also plate on inp) through
+the same benches for a side-by-side record.
 
     ./container.sh 'PHASES="bench mc lin plot" python3 -u pvt.py'   (run-pvt.sh records it)
 
@@ -394,9 +394,9 @@ def phase_plot(sw, bs):
                                            ("fall", 1e9, "dout fall [ns]", 6.0),
                                            ("noise", 1e3, "noise at pins [mV]", 1.2))):
         ax.scatter(x, [r[k] * sc for r in sw], c="#2a78d6", s=16, label="comparator")
-        ax.scatter(x, [r[k] * sc for r in bs], c="#eb6834", s=12, marker="x", label="base")
+        ax.scatter(x, [r[k] * sc for r in bs], c="#eb6834", s=12, marker="x", label="comparator (12 dev)")
         if k == "delay_max":
-            ax.scatter(x, [r["delay_macro"] * sc for r in sw], c="#1baf7a", s=12, marker="^", label="sw at 3.25 uA")
+            ax.scatter(x, [r["delay_macro"] * sc for r in sw], c="#1baf7a", s=12, marker="^", label="comparator at 3.25 uA")
         ax.axhline(gate, c="k", ls="--", lw=1)
         ax.set_xticks(x[::9])
         ax.set_xticklabels([sw[i]["corner"] for i in x[::9]])

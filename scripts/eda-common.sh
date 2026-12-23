@@ -26,14 +26,27 @@ fi
 # (gdsfactory PDK plugin etc.). Populate with: make tools
 EDA_TOOLS_DIR="$PROJECT_ROOT/.eda-tools"
 
-# The image's /foss/pdks carries the pinned gf180mcuD commit but only the fd_*
-# libraries. The frozen gf180mcu_as_sc_mcu7t3v3 / gf180mcu_ocd_io views come
-# from a full Ciel install of the SAME commit, outside the repository and
-# outside the image: `make pdk-libs` (scripts/run-pdk-libs.sh). Blocks that
-# need it mount it read-only at /foss/pdk_libs.
+# The project's PDK is gf180mcuD at PDK_COMMIT, a full Ciel install outside
+# the image: `make pdk` (.eda-tools/pdk, the default) or PDK_LIBS_ROOT (else
+# $HOME/pdks). Blocks mount it read-only at /foss/pdk_libs. The image bakes an
+# older commit (PDK_IMAGE_COMMIT) at /foss/pdks; once PDK_COMMIT is installed,
+# every `docker run` goes through scripts/docker-pdk.sh, which binds it over
+# the image's tree. Before `make pdk` the image's own PDK is used, as in the
+# CI steps that need no 3.3 V library. DOCKER_REAL is the plain docker CLI.
+# Block scripts source this file from their own folder, where PROJECT_ROOT is
+# not the repository root: find the root by its scripts/docker-pdk.sh.
+repo_root=$script_dir
+while [ "$repo_root" != / ] && [ ! -f "$repo_root/scripts/docker-pdk.sh" ]; do
+    repo_root=$(dirname -- "$repo_root")
+done
 if [ -z "${PDK_LIBS_ROOT:-}" ]; then
-    if [ -d "$EDA_TOOLS_DIR/pdk/gf180mcuD" ]; then PDK_LIBS_ROOT="$EDA_TOOLS_DIR/pdk"; else PDK_LIBS_ROOT="$HOME/pdks"; fi
+    if [ -d "$repo_root/.eda-tools/pdk/gf180mcuD" ]; then PDK_LIBS_ROOT="$repo_root/.eda-tools/pdk"; else PDK_LIBS_ROOT="$HOME/pdks"; fi
 fi
 PDK_COMMIT='792ef67037d74c8c51811eab3ce23cf793491296'
+PDK_IMAGE_COMMIT='f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7'
+DOCKER_REAL=$DOCKER_CLI
+if [ -f "$PDK_LIBS_ROOT/ciel/gf180mcu/versions/$PDK_COMMIT/gf180mcuD/libs.tech/ngspice/sm141064.ngspice" ]; then
+    DOCKER_CLI="$repo_root/scripts/docker-pdk.sh"
+fi
 
-export PROJECT_ROOT EDA_IMAGE EDA_CONTAINER DOCKER_CLI EDA_TOOLS_DIR PDK_LIBS_ROOT PDK_COMMIT
+export PROJECT_ROOT EDA_IMAGE EDA_CONTAINER DOCKER_CLI DOCKER_REAL EDA_TOOLS_DIR PDK_LIBS_ROOT PDK_COMMIT PDK_IMAGE_COMMIT

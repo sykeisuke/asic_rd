@@ -1,0 +1,127 @@
+window,layer,cell_k_vs_0,xor_area_um2,diff_x1,diff_y1,diff_x2,diff_y2,layer_area_in_window_um2
+cell (atop_sw + comparator_sk outline),COMP,1,0,,,,,98.92
+cell (atop_sw + comparator_sk outline),COMP,2,0,,,,,98.92
+cell (atop_sw + comparator_sk outline),COMP,3,0,,,,,98.92
+cell (atop_sw + comparator_sk outline),Poly2,1,0,,,,,60.64
+cell (atop_sw + comparator_sk outline),Poly2,2,0,,,,,60.64
+cell (atop_sw + comparator_sk outline),Poly2,3,0,,,,,60.64
+cell (atop_sw + comparator_sk outline),Contact,1,0,,,,,21.59
+cell (atop_sw + comparator_sk outline),Contact,2,0,,,,,21.59
+cell (atop_sw + comparator_sk outline),Contact,3,0,,,,,21.59
+cell (atop_sw + comparator_sk outline),Metal1,1,0,,,,,160.35
+cell (atop_sw + comparator_sk outline),Metal1,2,0,,,,,160.35
+cell (atop_sw + comparator_sk outline),Metal1,3,0,,,,,160.35
+cell (atop_sw + comparator_sk outline),Via1,1,0,,,,,12.98
+cell (atop_sw + comparator_sk outline),Via1,2,0,,,,,12.98
+cell (atop_sw + comparator_sk outline),Via1,3,0,,,,,12.98
+cell (atop_sw + comparator_sk outline),Metal2,1,0,,,,,67.24
+cell (atop_sw + comparator_sk outline),Metal2,2,0,,,,,67.24
+cell (atop_sw + comparator_sk outline),Metal2,3,0,,,,,67.24
+cell (atop_sw + comparator_sk outline),Via2,1,0,,,,,7.84
+cell (atop_sw + comparator_sk outline),Via2,2,0,,,,,7.84
+cell (atop_sw + comparator_sk outline),Via2,3,0,,,,,7.84
+cell (atop_sw + comparator_sk outline),Metal3,1,0,,,,,93.25
+cell (atop_sw + comparator_sk outline),Metal3,2,0,,,,,93.25
+cell (atop_sw + comparator_sk outline),Metal3,3,0,,,,,93.25
+cell (atop_sw + comparator_sk outline),Via3,1,0,,,,,2.03
+cell (atop_sw + comparator_sk outline),Via3,2,0,,,,,2.03
+cell (atop_sw + comparator_sk outline),Via3,3,0,,,,,2.03
+cell (atop_sw + comparator_sk outline),Metal4,1,0,,,,,124.57
+cell (atop_sw + comparator_sk outline),Metal4,2,0,,,,,124.57
+cell (atop_sw + comparator_sk outline),Metal4,3,0,,,,,124.57
+cell (atop_sw + comparator_sk outline),Via4,1,0,,,,,3.31
+cell (atop_sw + comparator_sk outline),Via4,2,0,,,,,3.31
+cell (atop_sw + comparator_sk outline),Via4,3,0,,,,,3.31
+cell (atop_sw + comparator_sk outline),Metal5,1,0,,,,,27.33
+cell (atop_sw + comparator_sk outline),Metal5,2,0,,,,,27.33
+cell (atop_sw + comparator_sk outline),Metal5,3,0,,,,,27.33
+cell (atop_sw + comparator_sk outline),FuseTop,1,0,,,,,25.0
+cell (atop_sw + comparator_sk outline),FuseTop,2,0,,,,,25.0
+cell (atop_sw + comparator_sk outline),FuseTop,3,0,,,,,25.0
+cell (atop_sw + comparator_sk outline),Nwell,1,0,,,,,411.0
+cell (atop_sw + comparator_sk outline),Nwell,2,0,,,,,411.0
+cell (atop_sw + comparator_sk outline),Nwell,3,0,,,,,411.0
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",COMP,1,0,,,,,98.92
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",COMP,2,0,,,,,98.92
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",COMP,3,0,,,,,98.92
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Poly2,1,0,,,,,60.64
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Poly2,2,0,,,,,60.64
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Poly2,3,0,,,,,60.64
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Contact,1,0,,,,,21.59
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Contact,2,0,,,,,21.59
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Contact,3,0,,,,,21.59
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal1,1,0,,,,,160.35
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal1,2,0,,,,,160.35
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal1,3,0,,,,,160.35
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via1,1,0,,,,,12.98
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via1,2,0,,,,,12.98
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via1,3,0,,,,,12.98
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal2,1,0,,,,,77.42
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal2,2,0,,,,,77.42
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal2,3,0,,,,,77.42
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via2,1,0,,,,,9.06
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via2,2,0,,,,,9.06
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via2,3,0,,,,,9.06
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal3,1,0,,,,,146.69
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal3,2,0,,,,,146.69
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal3,3,0,,,,,146.69
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via3,1,0,,,,,2.16
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via3,2,0,,,,,2.16
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via3,3,0,,,,,2.16
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal4,1,0,,,,,130.81
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal4,2,0,,,,,130.81
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal4,3,0,,,,,130.81
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via4,1,0,,,,,3.31
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via4,2,0,,,,,3.31
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Via4,3,0,,,,,3.31
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal5,1,0,,,,,27.33
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal5,2,0,,,,,27.33
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Metal5,3,0,,,,,27.33
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",FuseTop,1,0,,,,,25.0
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",FuseTop,2,0,,,,,25.0
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",FuseTop,3,0,,,,,25.0
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Nwell,1,0,,,,,411.0
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Nwell,2,0,,,,,411.0
+"cell + 0.6 um, island top to cell top (cell wiring, s tracks)",Nwell,3,0,,,,,411.0
+"pitch column, cell top to +12 um (bus channel)",COMP,1,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",COMP,2,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",COMP,3,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Poly2,1,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Poly2,2,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Poly2,3,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Contact,1,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Contact,2,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Contact,3,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Metal1,1,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Metal1,2,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Metal1,3,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Via1,1,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Via1,2,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Via1,3,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Metal2,1,47.01,14.78,65.79,54.6,77.79,42.82
+"pitch column, cell top to +12 um (bus channel)",Metal2,2,15.84,14.78,65.79,42.28,77.79,42.82
+"pitch column, cell top to +12 um (bus channel)",Metal2,3,8.64,14.78,65.79,15.5,77.79,42.82
+"pitch column, cell top to +12 um (bus channel)",Via2,1,4.935,14.99,67.53,54.47,77.55,1.35
+"pitch column, cell top to +12 um (bus channel)",Via2,2,1.555,14.99,67.53,41.91,77.55,1.35
+"pitch column, cell top to +12 um (bus channel)",Via2,3,0.203,14.99,76.05,15.25,77.55,1.35
+"pitch column, cell top to +12 um (bus channel)",Metal3,1,124.332,14.78,67.4,55.78,75.2,203.11
+"pitch column, cell top to +12 um (bus channel)",Metal3,2,109.632,14.78,67.4,42.28,75.2,203.11
+"pitch column, cell top to +12 um (bus channel)",Metal3,3,135.411,14.78,71.0,55.78,77.79,203.11
+"pitch column, cell top to +12 um (bus channel)",Via3,1,0.148,14.78,74.77,33.64,75.03,0.33
+"pitch column, cell top to +12 um (bus channel)",Via3,2,0.148,14.78,74.77,51.64,75.03,0.33
+"pitch column, cell top to +12 um (bus channel)",Via3,3,0.013,14.78,74.77,14.83,75.03,0.33
+"pitch column, cell top to +12 um (bus channel)",Metal4,1,24.336,14.78,65.79,33.8,77.79,83.6
+"pitch column, cell top to +12 um (bus channel)",Metal4,2,72.204,14.78,65.79,51.8,77.79,83.6
+"pitch column, cell top to +12 um (bus channel)",Metal4,3,15.948,14.78,65.79,24.6,77.79,83.6
+"pitch column, cell top to +12 um (bus channel)",Via4,1,1.823,14.78,67.59,33.64,77.06,5.41
+"pitch column, cell top to +12 um (bus channel)",Via4,2,5.541,14.78,67.59,51.64,77.06,5.41
+"pitch column, cell top to +12 um (bus channel)",Via4,3,1.147,14.78,67.59,24.44,77.06,5.41
+"pitch column, cell top to +12 um (bus channel)",Metal5,1,0,,,,,356.7
+"pitch column, cell top to +12 um (bus channel)",Metal5,2,0,,,,,356.7
+"pitch column, cell top to +12 um (bus channel)",Metal5,3,0,,,,,356.7
+"pitch column, cell top to +12 um (bus channel)",FuseTop,1,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",FuseTop,2,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",FuseTop,3,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Nwell,1,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Nwell,2,0,,,,,0.0
+"pitch column, cell top to +12 um (bus channel)",Nwell,3,0,,,,,0.0

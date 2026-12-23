@@ -52,13 +52,16 @@ set -uo pipefail
 # S: this block (the scripts). B: where work/, data/, assets/ live, CT_HOME if set
 # (pex/run.sh: one directory per extracted comparator, CT_CMP naming its netlist),
 # else this block. Unset, every deck and cache key is what it was before CT_HOME.
-S=/foss/designs/mixed_signal/cell_trannoise
+# CT_ROOT, CT_VACASK_PY (and CT_PDK_ROOT, CT_STDLIB in the python): where the project,
+# VACASK's python helpers, the PDK and the std-cell SPICE are when this does not run in
+# the container (pex/mars_job.sh). Unset: the container's paths, every deck as before.
+S=${CT_ROOT:-/foss/designs}/mixed_signal/cell_trannoise
 B=${CT_HOME:-$S}
 export S
 mkdir -p "$B"
 cd "$B"
 [ -n "${CT_CMP:-}" ] && echo "REPORT: comparator_d from $CT_CMP (everything else from ../Analog_top/analog_top.spice)"
-export PYTHONPATH="/foss/tools/vacask/lib/vacask/python:${PYTHONPATH:-}"
+export PYTHONPATH="${CT_VACASK_PY:-/foss/tools/vacask/lib/vacask/python}:${PYTHONPATH:-}"
 STEPS=${STEPS:-'models schematic align ngspice kick sim reduce'}
 JOBS=${JOBS:-12}; NSEED=${NSEED:-12}; NREC_LO=${NREC_LO:-48}; NREC_HI=${NREC_HI:-16}
 NSEED_G=${NSEED_G:-4}; NSEED_BAND=${NSEED_BAND:-4}; NSEED_TOL=${NSEED_TOL:-4}

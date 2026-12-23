@@ -1,0 +1,9 @@
+start 20261113T163345Z
+docker /usr/bin/docker
+old tree PDK_COMMIT='f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7'
+old tree has docker-pdk.sh: no
+PDK_LIBS_ROOT /root/pdks SOURCES: open_pdks f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7
+wrapper stopped by the memory-pressure reaper; container pid 1892294 left running; finish_old_ic_source.sh waiting 20261113T173333Z
+wrapper stopped by the memory-pressure reaper; container pid 1892294 left running; finish_old_ic_source.sh waiting 20261113T195746Z
+end 20261113T195746Z exit=0 (container finished; record finalised by finish_old_ic_source.sh)
+run /root/asic_rd_pdk792/runs/ic-source/20261113T163345Z

@@ -1,0 +1,27 @@
+=== ramp_simple Pre vs PEX + Co-PEX Verification (PHASES=ramp pvt adc4 copex sens) ===
+[ramp/pre] 15 PASS, 0 FAIL (2.5s) | level slope=+0.257% (dev=-0.019%), INL=0.0005 LSB, drop_TR=0.2759 LSB, vr255=2.1349 V, islow_vr255=2.1006 V
+[ramp/pex] 12 PASS, 3 FAIL (5.3s) | level slope=-1.282% (dev=-1.558%), INL=0.0024 LSB, drop_TR=0.2765 LSB, vr255=2.1086 V, islow_vr255=2.0748 V
+   FAIL: R1 [D] slope at the design current vs the design slope, real vrlo_ref (%): |nom_slope_dev_pct| = 1.558 <= 0.5
+   FAIL: R1 [D] slope at the design current vs the design slope, pre-roll level (%): |level_slope_dev_pct| = 1.558 <= 0.5
+   FAIL: R3/R4 [D] ... at the source's slowest current, 0.98x (V): islow_vr_255_v = 2.075 >= 2.09992
+[dummy_leakage] typ_27C={'xdum0_pa': 0.0, 'xdum1_pa': 0.0, 'xrst_off_pa': 0.0} | ff_85C={'xdum0_pa': 0.0, 'xdum1_pa': 0.0, 'xrst_off_pa': 0.000217}
+[pvt/pre] 45/45 all-gates (45/45 non-slope) (2.1s) | slope=+0.193..+0.299%, worst INL=0.0006 LSB, worst drop=0.4012 LSB, worst vr255=2.1338 V
+[pvt/pex] 0/45 all-gates (45/45 non-slope) (4.8s) | slope=-1.345..-1.240%, worst INL=0.0025 LSB, worst drop=0.4018 LSB, worst vr255=2.1074 V
+[adc4/ideal] 27/27 ok (126.8s)
+[adc4/pre] 16 PASS, 0 FAIL (144.1s) | gain=-0.0576%, INL=0.1249 LSB, XT_d24=+0.2831 LSB, XC_v20=-0.0521 LSB, showp_code3=236
+[adc4/pex] 16 PASS, 0 FAIL (170.0s) | gain=+1.4971%, INL=0.1227 LSB, XT_d24=+0.2832 LSB, XC_v20=-0.0524 LSB, showp_code3=240
+[copex/ramp/pre_chain] typ: slope=+1.092% (dev=+0.816%), I=0.5497 uA, INL=0.0058 LSB, vr255=2.1502 V | mim_ss=+1.130%, mim_ff=+1.034%
+[copex/ramp/pex_chain_magic] typ: slope=+2.906% (dev=+2.630%), I=0.5683 uA, INL=0.0066 LSB, vr255=2.1813 V | mim_ss=+2.811%, mim_ff=+3.010%
+[copex/ramp/pex_chain_kpex] typ: slope=+2.619% (dev=+2.343%), I=0.5683 uA, INL=0.0066 LSB, vr255=2.1764 V | mim_ss=+2.550%, mim_ff=+2.692%
+[copex/src_pi] 10/10 ok (201.5s)
+[copex/pre_src] 9 PASS, 0 FAIL (951.7s) | gain=-0.8833%, INL=0.1213 LSB, xts_d24=+0.2796 LSB, showp_code3=234, ramp_slope=+0.956%
+[copex/pex_src] 9 PASS, 0 FAIL (1147.6s) | gain=-2.6303%, INL=0.1171 LSB, xts_d24=+0.2730 LSB, showp_code3=230, ramp_slope=+2.770%
+[copex] total elapsed 2878.3s
+[sens] ablation (3.1s):
+   1. Schematic (Pre)               | slope= +0.257% (dev= -0.019%) | INL=0.0005 | drop=0.2759 | vr255=2.1349 V
+   2. + Drawn XRST S/D              | slope= +0.253% (dev= -0.023%) | INL=0.0008 | drop=0.2765 | vr255=2.1349 V
+   3. + Hard-off Dummies            | slope= +0.226% (dev= -0.050%) | INL=0.0025 | drop=0.2765 | vr255=2.1344 V
+   4. + Magic CC PEX (ideal I)      | slope= -1.282% (dev= -1.558%) | INL=0.0024 | drop=0.2765 | vr255=2.1086 V
+   5. + kpex 2.5D CC (ideal I)      | slope= -1.558% (dev= -1.834%) | INL=0.0024 | drop=0.2765 | vr255=2.1039 V
+   6. Full Co-PEX (IC+Ramp+VRLO)    | slope= +2.906% (dev= +2.630%) | INL=0.0066 | drop=0.2894 | vr255=2.1813 V
+=== DONE in 3332.5s ===

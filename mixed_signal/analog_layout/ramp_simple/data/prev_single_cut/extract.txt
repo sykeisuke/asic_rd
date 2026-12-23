@@ -1,0 +1,78 @@
+pex_gds_sha256 = 97cfe36005fb50e7
+──────────────────────────── Command line arguments ────────────────────────────
+extract.py                                                                      
+───────────────────────────────── Input Layout ─────────────────────────────────
+[02:27:06] INFO     LVSDB input file passed, bypassing LVS       kpex_cli.py:407
+──────────────────────────────── Prepare LVSDB ─────────────────────────────────
+[02:27:06] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'comp'                                            
+[02:27:06] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'contact'                                         
+[02:27:06] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via1'                                            
+[02:27:06] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via4'                                            
+─────────────────────── Non-empty layers in LVS database ───────────────────────
+───────────────────────────── kpex/2.5D PEX Engine ─────────────────────────────
+[02:27:06] WARNING  Can't find GDS pair for layer M1-Poly       tech_info.py:261
+[02:27:06] WARNING  Can't find GDS pair for layer Via1_con      tech_info.py:261
+[02:27:06] WARNING  Can't find GDS pair for layer Via2_con      tech_info.py:261
+[02:27:06] WARNING  Can't find GDS pair for layer Via3_con      tech_info.py:261
+[02:27:06] WARNING  Can't find GDS pair for layer Via4_ncap     tech_info.py:261
+─────────────────── kpex/2.5D extracted netlist (CSV format) ───────────────────
+──────────────────────────── Extracted netlist CSV ─────────────────────────────
+────────────────── kpex/2.5D extracted netlist (SPICE format) ──────────────────
+──────────────────────────── Command line arguments ────────────────────────────
+───────────────────────────────── Input Layout ─────────────────────────────────
+──────────────────────────────── Prepare LVSDB ─────────────────────────────────
+[02:27:07] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'comp'                                            
+[02:27:07] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'contact'                                         
+[02:27:07] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via1'                                            
+[02:27:07] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via4'                                            
+─────────────────────── Non-empty layers in LVS database ───────────────────────
+───────────────────────────── kpex/2.5D PEX Engine ─────────────────────────────
+[02:27:07] WARNING  Can't find GDS pair for layer M1-Poly       tech_info.py:261
+[02:27:07] WARNING  Can't find GDS pair for layer Via1_con      tech_info.py:261
+[02:27:07] WARNING  Can't find GDS pair for layer Via2_con      tech_info.py:261
+[02:27:07] WARNING  Can't find GDS pair for layer Via3_con      tech_info.py:261
+[02:27:07] WARNING  Can't find GDS pair for layer Via4_ncap     tech_info.py:261
+─────────────────── kpex/2.5D extracted netlist (CSV format) ───────────────────
+──────────────────────────── Extracted netlist CSV ─────────────────────────────
+────────────────── kpex/2.5D extracted netlist (SPICE format) ──────────────────
+pex_kpex_5lm_lvs = match
+pex_m5_over_m4_area_um2 = total:1459.01 in_fusetop:1394.29 outside_fusetop:64.72
+pex_mim_m4m5_overlap_raw_ff = 57.3460 (dedup_in_fusetop:54.8022, real_bridge_tap_ov:2.5438)
+pex_mos_real = 1
+pex_mos_dummies = 2
+pex_mos_fingers_total = 3
+pex_mims_magic = 73
+pex_mos_w_max_dev = 0.000000
+pex_mos_nf_mismatches = 0
+pex_klayout_vs_magic_sd_area_max_dev = 0.000000
+pex_stray_nets = 0 (none)
+pex_magic_cc_caps_count = 6
+pex_magic_cc_total_ff = 63.240
+pex_kpex_25d_total_ff = 74.715
+pex_c_vramp_per_unit_magic_ff = 0.8493 (73 units, 1.529 % of 4056 fF)
+pex_c_vramp_per_unit_kpex_ff = 1.0076 (73 units, 1.814 % of 4056 fF)
+pex_c_vramp_magic_ff = 62.0021   (kpex: 73.5582, kpex+poly: 73.5732)
+pex_c_rst_magic_ff = 0.4995   (kpex: 0.3650, kpex+poly: 0.6156)
+pex_c_vrlo_magic_ff = 0.9363   (kpex: 0.9603, kpex+poly: 0.9774)
+pex_pair_vramp_vss_ff = magic:61.8446 kpex:73.4225
+pex_pair_rst_vramp_ff = magic:0.0457 kpex:0.0356
+pex_pair_vramp_vrlo_ff = magic:0.1118 kpex:0.1001
+pex_pair_rst_vss_ff = magic:0.4129 kpex:0.2964
+pex_pair_rst_vrlo_ff = magic:0.0408 kpex:0.0330
+pex_pair_vrlo_vss_ff = magic:0.7837 kpex:0.8272
+pex_rc_r_vramp_est_ohm = 39.96 (mesh=0.56, tap=39.40; 0.799 % of ~5 kohm XRST Ron; tau=0.1622 ns)
+pex_rc_r_vrlo_est_ohm = 31.77 (0.55 uA DC IR vramp+vrlo = 39.45 uV)
+pex_rc_r_rst_est_ohm = 48.70 (tau_rst=0.024 ps << 100 ps edge)
+pex_rc_r_vss_est_ohm = 1.69
+pex_magic_rc_total_resistors = 11
+pex_magic_rc_signal_nets_split = none
+pex_magic_rc_vss = count:11 min:0.07 max:53.1 ohm
+Wrote build/ramp_simple_pex.spice and data/pex_summary.json

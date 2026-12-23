@@ -1,0 +1,44 @@
+type,block,x1,y1,x2,y2,shape,contacts,um_of_ring_per_contact,metal1_cover,metal1_closed,net
+ntap,cmp0,30.18,52.45,56.15,65.36,open (bar / L / C),100,0.51,1.0,0,avdd
+ntap,cmp1,71.18,52.45,97.15,65.36,open (bar / L / C),100,0.51,1.0,0,avdd
+ntap,cmp2,112.18,52.45,138.15,65.36,open (bar / L / C),100,0.51,1.0,0,avdd
+ntap,cmp3,153.18,52.45,179.15,65.36,open (bar / L / C),100,0.51,1.0,0,avdd
+ntap,vrlo,215.8,62.2,216.2,84.8,open (bar / L / C),48,0.48,1.0,0,avdd
+ntap,vrlo,224.15,62.2,224.55,84.8,open (bar / L / C),48,0.48,1.0,0,avdd
+ntap,midref,96.2,105.05,121.2,105.45,open (bar / L / C),53,0.48,1.0,0,avdd
+ntap,midref,96.2,113.75,121.2,114.15,open (bar / L / C),53,0.48,1.0,0,avdd
+ntap,ic,25.8,142.0,72.2,142.4,open (bar / L / C),98,0.48,1.0,0,avdd
+ntap,ic,25.8,150.8,72.2,151.2,open (bar / L / C),98,0.48,1.0,0,avdd
+ntap,ic,25.8,158.1,72.2,158.5,open (bar / L / C),98,0.48,1.0,0,avdd
+ntap,bias,151.14,164.3,213.16,164.7,open (bar / L / C),132,0.47,1.0,0,avdd
+ntap,ic,25.8,165.4,72.2,165.8,open (bar / L / C),98,0.48,1.0,0,avdd
+ntap,bias,151.14,175.6,183.54,176.0,open (bar / L / C),69,0.48,1.0,0,avdd
+ntap,bias,151.14,186.9,183.54,187.3,open (bar / L / C),69,0.48,1.0,0,avdd
+ptap,dig,22.75,9.75,198.17,37.53,closed ring,858,0.47,1.0,1,avss
+ptap,sw0,17.48,50.3,27.68,50.7,open (bar / L / C),21,0.5,1.0,0,avss
+ptap,sw1,58.48,50.3,68.68,50.7,open (bar / L / C),21,0.5,1.0,0,avss
+ptap,sw2,99.48,50.3,109.68,50.7,open (bar / L / C),21,0.5,1.0,0,avss
+ptap,sw3,140.48,50.3,150.68,50.7,open (bar / L / C),21,0.5,1.0,0,avss
+ptap,cmp0,30.18,46.7,56.15,51.25,open (bar / L / C),66,0.53,1.0,0,avss
+ptap,cmp1,71.18,46.7,97.15,51.25,open (bar / L / C),66,0.53,1.0,0,avss
+ptap,cmp2,112.18,46.7,138.15,51.25,open (bar / L / C),66,0.53,1.0,0,avss
+ptap,cmp3,153.18,46.7,179.15,51.25,open (bar / L / C),66,0.53,1.0,0,avss
+ptap,vrlo,203.3,12.0,250.9,59.7,closed ring,400,0.47,1.0,1,avss
+ptap,vrlo,203.3,62.2,203.7,84.8,open (bar / L / C),48,0.48,1.0,0,avss
+ptap,vrlo,208.6,62.2,209.0,84.8,open (bar / L / C),48,0.48,1.0,0,avss
+ptap,vrlo,214.1,62.2,214.5,84.8,open (bar / L / C),48,0.48,1.0,0,avss
+ptap,midref,96.2,93.0,121.2,93.4,open (bar / L / C),53,0.48,1.0,0,avss
+ptap,ramp,178.0,93.2,185.4,97.2,closed ring,42,0.5,1.0,1,avss
+ptap,midref,96.2,100.15,121.2,100.55,open (bar / L / C),53,0.48,1.0,0,avss
+ptap,midref,96.2,103.35,121.2,103.75,open (bar / L / C),53,0.48,1.0,0,avss
+ptap,midref,75.6,93.0,93.3,115.4,closed ring,164,0.48,1.0,1,avss
+ptap,ic,25.6,119.4,72.2,119.8,open (bar / L / C),99,0.47,1.0,0,avss
+ptap,ic,25.6,126.7,72.2,127.1,open (bar / L / C),99,0.47,1.0,0,avss
+ptap,ic,25.6,133.0,72.2,133.4,open (bar / L / C),99,0.47,1.0,0,avss
+ptap,bias,136.6,138.1,201.78,138.5,open (bar / L / C),138,0.48,1.0,0,avss
+ptap,ic,25.6,140.3,72.2,140.7,open (bar / L / C),99,0.47,1.0,0,avss
+ptap,bias,136.6,149.4,198.08,149.8,open (bar / L / C),131,0.47,1.0,0,avss
+ptap,bias,202.08,138.14,218.24,152.79,closed ring,126,0.48,1.0,1,avss
+ptap,bias,136.6,160.7,210.32,161.1,open (bar / L / C),157,0.47,1.0,0,avss
+ptap,ic,76.1,119.4,120.8,168.5,closed ring,394,0.47,1.0,1,avss
+ptap,ic,16.02,166.95,41.0,186.9,closed ring,184,0.48,1.0,1,avss

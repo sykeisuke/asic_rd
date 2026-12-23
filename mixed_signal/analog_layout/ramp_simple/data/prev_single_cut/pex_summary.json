@@ -1,0 +1,145 @@
+{
+  "gds_sha256": "97cfe36005fb50e7",
+  "kpex_5lm_lvs": "match",
+  "m5_over_m4_area_um2": {
+    "total": 1459.01,
+    "in_fusetop": 1394.29,
+    "outside_fusetop": 64.72
+  },
+  "mim_m4m5_overlap_raw_ff": 57.346,
+  "mim_m4m5_dedup_in_fusetop_ff": 54.8022,
+  "mim_bridge_tap_overlap_ff": 2.5438,
+  "vramp_vss_rdb_breakdown_ff": {
+    "fringe:metal1_metal2": 0.033,
+    "fringe:metal1_metal3": 0.025,
+    "fringe:metal1_metal5": 0.001,
+    "fringe:metal1_vsubs": 0.056,
+    "fringe:metal2_metal1": 0.07,
+    "fringe:metal2_metal4": 0.019,
+    "fringe:metal2_vsubs": 0.308,
+    "fringe:metal3_metal1": 0.066,
+    "fringe:metal3_metal4": 0.013,
+    "fringe:metal3_vsubs": 0.339,
+    "fringe:metal4_metal1": 0.0,
+    "fringe:metal4_metal2": 0.003,
+    "fringe:metal4_metal5": 0.026,
+    "fringe:metal4_vsubs": 0.073,
+    "fringe:metal5_metal1": 0.108,
+    "fringe:metal5_metal4": 58.736,
+    "fringe:metal5_vsubs": 3.915,
+    "overlap:metal1_metal2": 0.009,
+    "overlap:metal1_metal3": 0.01,
+    "overlap:metal4_metal5": 57.346,
+    "overlap:vsubs_metal1": 0.012,
+    "overlap:vsubs_metal2": 0.022,
+    "overlap:vsubs_metal3": 0.044,
+    "overlap:vsubs_metal5": 0.01,
+    "sidewall:metal1": 0.06,
+    "sidewall:metal4": 0.04,
+    "sidewall:metal5": 6.898
+  },
+  "mos_real": 1,
+  "mos_dummies": 2,
+  "mos_fingers_total": 3,
+  "mims_magic": 73,
+  "klayout_vs_magic_sd_max_dev": 0.0,
+  "stray_nets": [],
+  "total_wiring_c_magic_ff": 63.24,
+  "total_wiring_c_kpex_ff": 74.715,
+  "c_vramp_per_unit_magic_ff": 0.8493,
+  "c_vramp_per_unit_kpex_ff": 1.0076,
+  "by_net_magic_ff": {
+    "vramp": 62.0021,
+    "rst": 0.4995,
+    "vrlo": 0.9363
+  },
+  "by_net_kpex_ff": {
+    "vramp": 73.5582,
+    "rst": 0.365,
+    "vrlo": 0.9603
+  },
+  "by_net_kpex_poly_ff": {
+    "vramp": 73.5732,
+    "rst": 0.6156,
+    "vrlo": 0.9774
+  },
+  "key_pairs": {
+    "vramp_vss": {
+      "magic_ff": 61.8446,
+      "kpex_ff": 73.4225
+    },
+    "rst_vramp": {
+      "magic_ff": 0.0457,
+      "kpex_ff": 0.0356
+    },
+    "vramp_vrlo": {
+      "magic_ff": 0.1118,
+      "kpex_ff": 0.1001
+    },
+    "rst_vss": {
+      "magic_ff": 0.4129,
+      "kpex_ff": 0.2964
+    },
+    "rst_vrlo": {
+      "magic_ff": 0.0408,
+      "kpex_ff": 0.033
+    },
+    "vrlo_vss": {
+      "magic_ff": 0.7837,
+      "kpex_ff": 0.8272
+    }
+  },
+  "kpex_rdb_kind_ff": {
+    "vramp": {
+      "overlap": 57.453,
+      "fringe": 63.799,
+      "sidewall": 7.124
+    },
+    "rst": {
+      "overlap": 0.015,
+      "fringe": 0.242,
+      "sidewall": 0.111
+    },
+    "vrlo": {
+      "overlap": 0.058,
+      "fringe": 0.705,
+      "sidewall": 0.185
+    }
+  },
+  "mos_geometry": {
+    "XRST": {
+      "model": "nfet_03v3",
+      "L_um": 0.28,
+      "W_um": 0.5,
+      "nf": 1,
+      "ad_p": 0.13,
+      "as_p": 0.13,
+      "pd_u": 1.02,
+      "ps_u": 1.02,
+      "magic_sd_diff_pct": 0.0
+    }
+  },
+  "rc_geometric_bound": {
+    "r_vramp_mesh_ohm": 0.56,
+    "r_vramp_tap_ohm": 39.4,
+    "r_vramp_tot_ohm": 39.96,
+    "r_vramp_pct_xrst": 0.7992,
+    "tau_vramp_ns": 0.16224,
+    "r_vrlo_ohm": 31.77,
+    "ir_0p55ua_uv": 39.45,
+    "r_rst_ohm": 48.7,
+    "tau_rst_ps": 0.0243,
+    "r_vss_ohm": 1.69
+  },
+  "rc_magic_extresist": {
+    "signal_nets_split": [],
+    "by_net": {
+      "vss": {
+        "count": 11,
+        "min_ohm": 0.074,
+        "max_ohm": 53.1,
+        "sum_ohm": 132.01
+      }
+    }
+  }
+}

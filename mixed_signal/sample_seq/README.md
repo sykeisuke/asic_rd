@@ -3,7 +3,7 @@
 Date: 2026-11-15. ADR 0031 (gaps of a four-inverter delay, short `inv_2`
 stages; supersedes the 5 ns of ADR 0027), ADR 0029 (structure; supersedes
 ADR 0027's flop pipeline), ADR 0027 (requirements). Requirements `SPEC.md`
-(Q1-Q8, Q2b). Target `./scripts/sim.sh
+(Q1-Q8, Q2b), working rules `CLAUDE.md`. Target `./scripts/sim.sh
 sample-seq` (phases `size schematic typ pvt duty wave check`; ~2 h at
 `JOBS=16`). The 5 ns version (ADR 0029, 22 x `dlybuff_2` per stage) is in
 `../sample_seq_bkp/sample_seq_v2/`, the ADR 0027 design in
@@ -96,3 +96,4 @@ Mismatch Monte Carlo of the standard cells (with gaps of a few hundred ps
 it matters more than at 5 ns; the 0.133 ns S0 -> S1 clearance at ff/0/3.6
 is the number to watch), layout / route skew of the controls to the cells,
 PEX, the substrate coupling of the flops' DVDD clock edges into the cells.
+The macro (`Analog_top`) record on this design: its `VERIFICATION.md`.

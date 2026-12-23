@@ -56,7 +56,7 @@ as `bias_gen.sym` (xschem descends into `bias_gen.sch`) and the comparator as
 | `tb_startup.sch` | phase `startup`, cases `ramp100n` and `dead` | the supply ramp `PWL(0 0 {TRAMP} 3.3)`, the dead-state hold (VHC + two switches on `xg.pb` / `xg.nb`, released at TREL); both cases from one sheet by `alter` in the `.control` |
 | `tb_mc.sch` | phase `mc` (`mc_deck`) | one local-mismatch draw, `.options seed=20261008` (SEED_BASE + 1) |
 | `tb_noise.sch` | phase `noise`, the "new" deck | `noise v(lr)`, 1 Hz - 100 MHz, into `nz_new.txt` |
-| `tb_cmp.sch` | phase `cmp` (`tb_sel_dc` + `tb_sel` of the comparator, generator on icmp0) | the static-trip comparator XDC and the charge-path comparator XDUT on the same sheet, the trip then the plateau-level transient in one `.control` |
+| `tb_cmp.sch` | phase `cmp` (`tb_dc` + `tb_tran` of the comparator, generator on icmp0) | the static-trip comparator XDC and the charge-path comparator XDUT on the same sheet, the trip then the plateau-level transient in one `.control` |
 | `tb_xtalk.sch` | phase `xtalk` (`XT_DECK`) | four comparators on pb0..3, case a as drawn, case q by `alterparam` + `reset` |
 
 Phase `midref` is deck-only: it places the frozen `ref/midref_prev` cells

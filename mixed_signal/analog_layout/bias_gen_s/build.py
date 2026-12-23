@@ -1,0 +1,399 @@
+#!/usr/bin/env python3
+"""Build bias_gen_s layout headlessly: GDS, KLayout renders, LVS reference,
+finger-by-finger & 2D centroid check, and swapped-pin negative control.
+
+    python3 build.py            # GDS, renders, LVS ref, checks
+    python3 build.py --control  # copy GDS with icmp0 <-> iramp swapped
+"""
+
+import os
+import re
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ANALOG_LAYOUT = os.path.dirname(HERE)
+MS = os.path.dirname(ANALOG_LAYOUT)
+BG_SPICE = os.path.join(MS, "Analog_top", "analog_top.spice")
+OUT = os.path.join(HERE, "build")
+ASSETS = os.path.join(HERE, "assets")
+
+sys.path.insert(0, HERE)
+
+import gdsfactory as gf  # noqa: E402
+import gf180mcu  # noqa: E402
+import bias_gen_s_layout as bgl  # noqa: E402
+
+
+def render(gds: str, png: str, hide: str = "", width: int = 2000, height: int = 1250) -> int:
+    env = dict(os.environ, QT_QPA_PLATFORM="offscreen")
+    cmd = ["klayout", "-z", "-rd", f"input={gds}", "-rd", f"out={png}",
+           "-rd", f"width={width}", "-rd", f"height={height}"]
+    if hide:
+        cmd += ["-rd", f"hide={hide}"]
+    cmd += ["-r", os.path.join(ANALOG_LAYOUT, "klayout", "render.rb")]
+    r = subprocess.run(cmd, cwd=HERE, env=env, text=True,
+                       stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    log_name = os.path.splitext(os.path.basename(png))[0]
+    with open(os.path.join(OUT, f"render-{log_name}.log"), "w") as fo:
+        fo.write(r.stdout)
+    return os.path.getsize(png) if os.path.exists(png) else 0
+
+
+def parse_bias_gen_spice(path: str):
+    """Parse bias_gen_s.spice into ports, MOS, resistors, and MIM caps."""
+    ports, mos, res, caps = None, [], [], []
+    inside = False
+    for raw in open(path):
+        s = raw.strip()
+        if not s or s.startswith("*"):
+            continue
+        t = s.split()
+        if t[0].lower() == ".subckt" and t[1] == "bias_gen_s":
+            ports, inside = t[2:], True
+            continue
+        if inside and t[0].lower() == ".ends":
+            break
+        if not inside:
+            continue
+        kv = {k.lower(): v for k, v in (tok.split("=", 1) for tok in t if "=" in tok)}
+        model = [tok for tok in t[1:] if "=" not in tok][-1]
+        if model in ("nfet_03v3", "pfet_03v3"):
+            mos.append(dict(
+                name=t[0], d=t[1], g=t[2], s=t[3], b=t[4], model=model,
+                L=float(kv["l"].rstrip("u")),
+                W=float(kv["w"].rstrip("u")),
+                nf=int(kv["nf"]),
+                m=int(kv.get("m", "1")),
+            ))
+        elif model == "ppolyf_u":
+            res.append(dict(
+                name=t[0], a=t[1], b=t[2], bulk=t[3], model=model,
+                W=float(kv["r_width"].rstrip("u")),
+                L=float(kv["r_length"].rstrip("u")),
+            ))
+        elif model == "cap_mim_2f0_m4m5_noshield":
+            caps.append(dict(
+                name=t[0], a=t[1], b=t[2], model=model,
+                W=float(kv["c_width"].rstrip("u")),
+                L=float(kv["c_length"].rstrip("u")),
+            ))
+        else:
+            raise SystemExit(f"unexpected device in {path}: {s}")
+    if ports is None:
+        raise SystemExit(f"no .subckt bias_gen_s in {path}")
+    return ports, mos, res, caps
+
+
+def write_lvs_reference(path: str):
+    """Generate KLayout LVS reference netlist from bias_gen_s.spice + layout dummies,
+    and verify every drawn finger, resistor, and MIM against that subcircuit.
+
+    Note: gf180mcuD KLayout LVS extracts MIM option B 2.0 fF/um^2 devices as
+    `cap_mim_2f0fF` (matching rule_decks/mimcap_extraction.lvs).
+    """
+    ports, mos, res, caps = parse_bias_gen_spice(BG_SPICE)
+    if tuple(ports) != tuple(bgl.PORTS):
+        raise SystemExit(f"bias_gen_s ports {ports} != layout {bgl.PORTS}")
+
+    by_name = {d["name"]: d for d in mos}
+    drawn = {}
+    bad = []
+    for _row, dev, g, nl, nr, L, W in bgl.fingers():
+        if dev == bgl.DUM:
+            continue
+        if dev not in by_name:
+            bad.append(f"{dev}:not-in-netlist")
+            continue
+        ref = by_name[dev]
+        if g != ref["g"] or {nl, nr} != {ref["d"], ref["s"]} or abs(L - ref["L"]) > 1e-9:
+            bad.append(f"{dev}:terminals({nl},{g},{nr})")
+        drawn.setdefault(dev, []).append(W)
+
+    for name, ref in by_name.items():
+        tot_w_ref = round(ref["W"] * ref["m"], 6)
+        tot_nf_ref = ref["nf"] * ref["m"]
+        wsum = round(sum(drawn.get(name, [])), 6)
+        if abs(wsum - tot_w_ref) > 1e-9:
+            bad.append(f"{name}:W{wsum}!={tot_w_ref}")
+        if len(drawn.get(name, [])) != tot_nf_ref:
+            bad.append(f"{name}:fingers{len(drawn.get(name, []))}!={tot_nf_ref}")
+
+    dums = bgl.dummies()
+    dum_res = [r for r in bgl.RESISTORS if r[0].startswith("XRDUM")]
+
+    with open(path, "w") as fo:
+        fo.write("* LVS reference for analog_layout/bias_gen_s/bias_gen_s_layout.py (bias_gen_s).\n"
+                 "* GENERATED by build.py from mixed_signal/Analog_top/analog_top.spice (.subckt bias_gen_s) -- do not edit.\n"
+                 "* Real devices verbatim (W_tot = W * m, nf_tot = nf * m for --combine);\n"
+                 "* cap_mim_2f0_m4m5_noshield mapped to KLayout's cap_mim_2f0fF;\n"
+                 "* XDUM* / XRDUM*: layout dummy fingers and dummy resistor strips (off / tied).\n"
+                 f".subckt bias_gen_s {' '.join(ports)}\n")
+        for d in mos:
+            # Write one combined line per device (W_tot, nf_tot) -- matches --combine in KLayout LVS
+            # Or expand m identical copies (each L, W, nf) so it matches bias_gen_s.spice 1:1
+            if d["m"] == 1:
+                fo.write(f"{d['name']} {d['d']} {d['g']} {d['s']} {d['b']} {d['model']} "
+                         f"L={d['L']:g}u W={d['W']:g}u nf={d['nf']}\n")
+            else:
+                for k in range(d["m"]):
+                    fo.write(f"{d['name']}_{k} {d['d']} {d['g']} {d['s']} {d['b']} {d['model']} "
+                             f"L={d['L']:g}u W={d['W']:g}u nf={d['nf']}\n")
+        for i, (d, g, s, b, m, L, W) in enumerate(dums):
+            fo.write(f"XDUM{i} {d} {g} {s} {b} {m} L={L:g}u W={W:g}u nf=1\n")
+        for r in res:
+            rl_grid = round(round(r["L"] / 0.005) * 0.005, 4)
+            assert abs(rl_grid - r["L"]) <= 0.0025 + 1e-9
+            fo.write(f"{r['name']} {r['a']} {r['b']} {r['bulk']} {r['model']} "
+                     f"r_width={r['W']:g}u r_length={rl_grid:g}u\n")
+        for rname, na, nb_, blk in dum_res:
+            fo.write(f"{rname} {na} {nb_} {blk} ppolyf_u r_width={bgl.RES_W:g}u r_length={bgl.RES_L:g}u\n")
+        for cap in caps:
+            # KLayout gf180_xschem_klayout_spice_convert.py turns leading X -> C only for cap_nmos,
+            # so write C<name> directly with 5 nm grid-snapped W/L and model cap_mim_2f0fF.
+            cw_grid = round(round(cap["W"] / 0.005) * 0.005, 4)
+            cl_grid = round(round(cap["L"] / 0.005) * 0.005, 4)
+            assert abs(cw_grid - cap["W"]) <= 0.0025 + 1e-9
+            assert abs(cl_grid - cap["L"]) <= 0.0025 + 1e-9
+            cname = "C" + cap["name"][1:] if cap["name"].startswith("X") else cap["name"]
+            fo.write(f"{cname} {cap['a']} {cap['b']} cap_mim_2f0fF W={cw_grid:g}u L={cl_grid:g}u\n")
+        fo.write(".ends bias_gen_s\n")
+
+    print(f"bias_gen_s_ref_mos = {len(mos)}")
+    print(f"bias_gen_s_ref_dummies_mos = {len(dums)}")
+    print(f"bias_gen_s_ref_res = {len(res)}")
+    print(f"bias_gen_s_ref_dummies_res = {len(dum_res)}")
+    print(f"bias_gen_s_ref_mims = {len(caps)}")
+    print(f"bias_gen_s_finger_mismatches = {len(bad)}")
+    print(f"bias_gen_s_finger_detail = {','.join(bad) or 'none'}")
+    return len(bad)
+
+
+def swapped_pins_control(gds: str, out: str, a: str = "icmp0", b: str = "ivref") -> int:
+    """Swap two distinct output pin labels (icmp0 <-> ivref) as a negative control.
+    Geometry is unchanged (same DRC), but LVS and pin_names must reject it."""
+    import klayout.db as kdb
+    layout = kdb.Layout()
+    layout.read(gds)
+    top = layout.top_cell()
+    swapped = 0
+    for li in layout.layer_indexes():
+        for sh in top.shapes(li).each():
+            if sh.is_text() and sh.text_string in (a, b):
+                t = sh.text
+                t.string = b if sh.text_string == a else a
+                sh.text = t
+                swapped += 1
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    layout.write(out)
+    return swapped
+
+
+# ---- cut census ------------------------------------------------------------
+# A connection = the cuts inside one connected overlap region of the lower and
+# the upper conductor. GDS layers of gf180mcuD.
+_L = dict(comp=(22, 0), poly=(30, 0), con=(33, 0), m1=(34, 0), via1=(35, 0), m2=(36, 0),
+          via2=(38, 0), m3=(42, 0), via3=(40, 0), m4=(46, 0), via4=(41, 0), m5=(81, 0),
+          fuse=(75, 0), resmk=(110, 5), m3pin=(42, 10), m4pin=(46, 10), pr=(0, 0))
+# Single-cut connections that are kept on purpose: (kind, x, y) -> (net, reason).
+SINGLE_CUT_EXCEPTIONS: dict = {}
+
+
+def _regions(gds: str):
+    import klayout.db as kdb
+    layout = kdb.Layout()
+    layout.read(gds)
+    top = layout.top_cell()
+    reg = {}
+    for k, (l, d) in _L.items():
+        li = layout.find_layer(l, d)
+        reg[k] = (kdb.Region(top.begin_shapes_rec(li)) if li is not None else kdb.Region()).merged()
+    return layout.dbu, reg
+
+
+def census(gds: str, key: str, verbose: bool = True) -> int:
+    """Print the cut census of `gds` under the keys `<key>_cuts_*`; returns the
+    number of single-cut connections (contacts and Via1..Via4)."""
+    import klayout.db as kdb
+    dbu, r = _regions(gds)
+    gate_poly = r["poly"].interacting(r["comp"])
+    res_poly = r["poly"] - gate_poly
+    sd = r["comp"] - r["poly"]
+    mos_comp = r["comp"].interacting(gate_poly)
+    kinds = [
+        ("gate_contact", gate_poly, r["m1"], r["con"]),
+        ("res_contact", res_poly, r["m1"], r["con"]),
+        ("sd_contact", sd & mos_comp, r["m1"], r["con"]),
+        ("tap_contact", sd - mos_comp, r["m1"], r["con"]),
+        ("via1", r["m1"], r["m2"], r["via1"]),
+        ("via2", r["m2"], r["m3"], r["via2"]),
+        ("via3", r["m3"], r["m4"], r["via3"]),
+        ("via4", r["m4"] + r["fuse"], r["m5"], r["via4"]),
+    ]
+    singles, reports = 0, []
+    for kind, lo, hi, cut in kinds:
+        n1 = n2 = nm = 0
+        nmin, nmax = None, 0
+        for p in (lo & hi).merged().each():
+            n = (cut & kdb.Region(p)).count()
+            if n == 0:
+                continue
+            nmin = n if nmin is None else min(nmin, n)
+            nmax = max(nmax, n)
+            if n == 1:
+                n1 += 1
+                b = (cut & kdb.Region(p)).bbox()
+                x, y = round(b.center().x * dbu, 3), round(b.center().y * dbu, 3)
+                net, why = SINGLE_CUT_EXCEPTIONS.get((kind, x, y), ("?", "not classified"))
+                reports.append(f"REPORT: single cut {kind} x={x:.3f} y={y:.3f} net={net} reason={why}")
+            elif n == 2:
+                n2 += 1
+            else:
+                nm += 1
+        singles += n1
+        print(f"{key}_cuts_{kind}_connections = {n1 + n2 + nm}")
+        print(f"{key}_cuts_{kind}_conn_1 = {n1}")
+        print(f"{key}_cuts_{kind}_conn_2 = {n2}")
+        print(f"{key}_cuts_{kind}_conn_more = {nm}")
+        print(f"{key}_cuts_{kind}_min = {nmin or 0}")
+        print(f"{key}_cuts_{kind}_max = {nmax}")
+    print(f"{key}_single_cut_connections = {singles}")
+    if verbose:
+        for line in reports:
+            print(line)
+    return singles
+
+
+def pin_geometry(gds: str):
+    """Outline box and the pin shapes (label-layer rectangles) of `gds`, in dbu."""
+    dbu, r = _regions(gds)
+    return r["pr"].bbox(), r["m3pin"], r["m4pin"]
+
+
+def build_prev():
+    """Build the generator as it was before the cut-redundancy change
+    (data/prev_single_cut) and print its census and pin table: the 'before'."""
+    prev = os.path.join(HERE, "data", "prev_single_cut")
+    sys.path.insert(0, prev)
+    sys.modules.pop("bias_gen_s_layout", None)
+    import bias_gen_s_layout as old
+    gf180mcu.PDK.activate()
+    os.makedirs(os.path.join(OUT, "prev"), exist_ok=True)
+    c = old.bias_gen_s()
+    gds = os.path.join(OUT, "prev", "bias_gen_s.gds")
+    c.write_gds(gds)
+    print(f"bias_gen_s_prev_width_um = {c.dxsize:.3f}")
+    print(f"bias_gen_s_prev_height_um = {c.dysize:.3f}")
+    for name in old.PORTS:
+        lay, x, y, edge = old.REPORT["pins"][name]
+        print(f"bias_gen_s_prev_pin_{name} = {lay},{x:.3f},{y:.3f},{edge}")
+    census(gds, "bias_gen_s_prev", verbose=False)
+
+
+def _labels(c):
+    layout = c.kcl.layout
+    for li in layout.layer_indexes():
+        for sh in c.kdb_cell.shapes(li).each():
+            if sh.is_text():
+                yield sh.text_string
+
+
+def main():
+    if sys.argv[1:2] == ["--control"]:
+        gds = os.path.join(OUT, "gds", "bias_gen_s.gds")
+        out = os.path.join(OUT, "control", "bias_gen_s.gds")
+        n = swapped_pins_control(gds, out, "icmp0", "ivref")
+        print(f"bias_gen_s_ctl_swapped_labels = {n}")
+        return
+    if sys.argv[1:2] == ["--prev"]:
+        build_prev()
+        return
+
+    gf180mcu.PDK.activate()
+    for d in (os.path.join(OUT, "gds"), os.path.join(OUT, "render"), ASSETS):
+        os.makedirs(d, exist_ok=True)
+
+    c = bgl.bias_gen_s()
+    gds = os.path.join(OUT, "gds", "bias_gen_s.gds")
+    c.write_gds(gds)
+
+    labels = sorted(set(_labels(c)))
+    print(f"# gdsfactory {gf.__version__}, gf180mcu {gf180mcu.__version__}")
+    print(f"bias_gen_s_fingers_real = {c.info['fingers_real']}")
+    print(f"bias_gen_s_fingers_dummy = {c.info['fingers_dummy']}")
+    print(f"bias_gen_s_fingers_total = {c.info['fingers_total']}")
+    print(f"bias_gen_s_sd_contacts_per_col = {c.info['sd_contacts_per_col']}")
+    print(f"bias_gen_s_tap_contacts = {c.info['tap_contacts']}")
+    print(f"bias_gen_s_cuts = {c.info['cuts']}")
+    print(f"bias_gen_s_centroid_worst_um = {c.info['centroid_worst_um']:.4f}")
+    for dev, (ex, ey) in sorted(bgl.REPORT["centroid_err"].items()):
+        print(f"bias_gen_s_centroid_{dev} = {ex:.4f},{ey:.4f}")
+    for rn in ("P3", "P2", "P1", "P0"):
+        plan = " ".join("D" if dev == bgl.DUM else dev[1:]
+                        for dev, _g in bgl.ROWS[rn]["segs"][0]["seq"][1::2])
+        print(f"REPORT: {rn} {plan}")
+    for name in bgl.PORTS:
+        lay, x, y, edge = bgl.REPORT["pins"][name]
+        print(f"bias_gen_s_pin_{name} = {lay},{x:.3f},{y:.3f},{edge}")
+    for k in ("vss_strap_x", "vdd_strap_x", "strap_y", "vss_rail_y", "vdd_rail_y", "pmos_x"):
+        print(f"bias_gen_s_{k} = {','.join(f'{v:.3f}' for v in bgl.REPORT[k])}")
+    print(f"bias_gen_s_pins = {sum(1 for p in bgl.PORTS if p in labels)}")
+    print(f"bias_gen_s_pins_expected = {len(bgl.PORTS)}")
+    print(f"bias_gen_s_pin_names = {','.join(p for p in bgl.PORTS if p in labels)}")
+    print(f"bias_gen_s_net_labels = {','.join(n for n in labels if n not in bgl.PORTS) or 'none'}")
+    print(f"bias_gen_s_width_um = {c.dxsize:.3f}")
+    print(f"bias_gen_s_height_um = {c.dysize:.3f}")
+    print(f"bias_gen_s_area_um2 = {c.dxsize * c.dysize:.1f}")
+    print(f"bias_gen_s_gds_bytes = {os.path.getsize(gds)}")
+
+    # Cut redundancy: census of this layout, and of the generator before the change
+    print(f"bias_gen_s_gate_contacts = {c.info['gate_contacts']}")
+    census(gds, "bias_gen_s")
+    r = subprocess.run([sys.executable, os.path.abspath(__file__), "--prev"], cwd=HERE, text=True,
+                       stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    prev = {}
+    for line in r.stdout.splitlines():
+        if line.startswith("bias_gen_s_prev_") and " = " in line:
+            print(line)
+            k, v = line.split(" = ", 1)
+            prev[k] = v
+    if r.returncode != 0 or not prev:
+        print(f"bias_gen_s_prev_build = failed ({r.stderr.strip().splitlines()[-1:] or 'no output'})")
+    else:
+        # Interface against the previous layout: outline, pin table, pin shapes
+        changed = []
+        if prev.get("bias_gen_s_prev_width_um") != f"{c.dxsize:.3f}" or \
+                prev.get("bias_gen_s_prev_height_um") != f"{c.dysize:.3f}":
+            changed.append("outline")
+        for name in bgl.PORTS:
+            lay, x, y, edge = bgl.REPORT["pins"][name]
+            if prev.get(f"bias_gen_s_prev_pin_{name}") != f"{lay},{x:.3f},{y:.3f},{edge}":
+                changed.append(name)
+        box_n, m3_n, m4_n = pin_geometry(gds)
+        box_o, m3_o, m4_o = pin_geometry(os.path.join(OUT, "prev", "bias_gen_s.gds"))
+        if str(box_n) != str(box_o):
+            changed.append("boundary")
+        xor = (m3_n ^ m3_o).area() + (m4_n ^ m4_o).area()
+        print(f"bias_gen_s_pin_shape_xor_dbu2 = {xor}")
+        if xor:
+            changed.append("pin-shapes")
+        print(f"bias_gen_s_pin_changes = {len(changed)}")
+        print(f"bias_gen_s_pin_changes_detail = {','.join(changed) or 'none'}")
+
+    # Render 1: full layout with n-well (21/0) hidden so wiring & MIMs are clear
+    png_full = os.path.join(ASSETS, "bias_gen_s.png")
+    b1 = render(gds, png_full, hide="21/0")
+    print(f"bias_gen_s_render_full_bytes = {b1}")
+
+    # Render 2: MIM + Metal4/5 + Via4 hidden so 2D common-centroid devices & M1..M3 routing are visible
+    png_nomim = os.path.join(ASSETS, "bias_gen_s_nomim.png")
+    b2 = render(gds, png_nomim, hide="21/0,46/0,46/10,41/0,81/0,81/10,75/0,117/5,117/10")
+    print(f"bias_gen_s_render_nomim_bytes = {b2}")
+
+    bad = write_lvs_reference(os.path.join(OUT, "bias_gen_s_lvs.spice"))
+    if bad:
+        raise SystemExit(f"finger check failed with {bad} mismatches")
+
+
+if __name__ == "__main__":
+    main()

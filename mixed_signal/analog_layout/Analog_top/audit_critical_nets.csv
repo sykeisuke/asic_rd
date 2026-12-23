@@ -1,0 +1,8 @@
+net_regex,reason
+^cnt_clk$,clock of the sequencer flops and of the four latches
+^acq$,acquire input of the sequencer
+^s[012]_[0-3]$,switch-control outputs to the four cells
+^dout_[0-3]$,comparator output into the latch (d)
+^q[0-3]$,latch output to the macro pin
+^dig\.t[0-9]+$,shift-register taps between the groups (t / tin)
+^dig\.xg[0-3]\.,delay chains and non-overlap generator of one group

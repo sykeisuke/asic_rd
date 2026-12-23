@@ -1,0 +1,100 @@
+{
+ "run_typ": "runs/comparator/20261130T034438Z",
+ "run_sch": "runs/comparator-schematic/20261130T083601Z",
+ "run_pvt": "runs/comparator-pvt/20261130T191715Z",
+ "n_pass": 16,
+ "n_fail": 0,
+ "bias_ua": 1.931,
+ "macro_ua": 3.25,
+ "lsb_mv": 6.701613,
+ "levels_lsb": {
+  "c4": 4.5,
+  "plat": 40.5,
+  "mid": 128.5,
+  "top": 250.5
+ },
+ "sw_delay_dyn": {
+  "c4": 5.9203,
+  "plat": 5.92,
+  "mid": 5.92,
+  "top": 5.92
+ },
+ "base_delay_dyn": {
+  "c4": 13.443900000000001,
+  "plat": 13.443999999999999,
+  "mid": 13.443999999999999,
+  "top": 13.44
+ },
+ "delay_spread_ns": 0.0003,
+ "delay_macro_ns": 4.518000000000001,
+ "base_delay_macro_ns": 9.387,
+ "edge_ns": 0.54,
+ "base_edge_ns": 0.39430000000000004,
+ "latency_ns": 7.1409,
+ "base_latency_ns": 15.2369,
+ "alpha": 0.837323,
+ "base_alpha": 0.845349,
+ "p_avg_uw": 63.6942,
+ "base_p_avg_uw": 63.6118,
+ "noise_pins_mv": 0.163065,
+ "base_noise_pins_mv": 0.169023,
+ "ota_gain_vv": 44.4628,
+ "ota_pole_mhz": 26.1771,
+ "sigma_vos_mv": 9.46881,
+ "sigma_vos_lsb": 1.68742,
+ "mc_samples": 200,
+ "base_sigma_vos_mv": 9.204830000000001,
+ "base_sigma_vos_lsb": 1.6248,
+ "mc_crossed": 200,
+ "ncross": {
+  "c4": 1,
+  "plat": 1,
+  "mid": 1,
+  "top": 1
+ },
+ "lin_spread_lsb": {
+  "typical_27_3p3": 0.00064,
+  "ss_85_3": 0.00276,
+  "ff_85_3p6": 0.00034
+ },
+ "lin_sigma_lsb": {
+  "typical_27_3p3": 1.61725,
+  "ss_85_3": 1.771,
+  "ff_85_3p6": 1.50495
+ },
+ "lin_mean_lsb": {
+  "typical_27_3p3": -0.584299,
+  "ss_85_3": -1.08713,
+  "ff_85_3p6": -0.389972
+ },
+ "gain_macro_stages_vv": [
+  44.94,
+  36.51,
+  31.74,
+  32.92
+ ],
+ "gain_macro_vv": 655500.0,
+ "gain_macro_db": 116.33145392052207,
+ "p_macro_trip_uw": 185.17,
+ "p_macro_conv_uw": 109.28,
+ "p_ib_trip_uw": 238.99,
+ "xtb_geom_delay_ns": 6.367,
+ "checks_typ": [
+  "PASS: size: comparator.spice is what the sizing record selects",
+  "PASS: size: comparator_d.spice is what the sizing record selects",
+  "PASS: size: data/sizing.json is what the sizing record selects",
+  "PASS: delay: sw delay from the static trip 5.92..5.92 ns over 4.5-250.5 LSB at the ideal bias (<= 12.5 ns)",
+  "PASS: spread: sw level spread 0.000 ns (<= 5 ns)",
+  "PASS: armed: sw dout high at TR at every level",
+  "PASS: polarity: sw dout falls exactly once, after the plate crosses the trip, over TR..count 260: c4 1 crossing(s) dir -1, plate +1.48 V; plat 1 crossing(s) dir -1, plate +1.48 V; mid 1 crossing(s) dir -1, plate +1.53 V; top 1 crossing(s) dir -1, plate +1.54 V",
+  "PASS: noise: sw 0.163 mV rms at the pins, 1 kHz .. own band (< 1.2 mV); base 0.169 mV",
+  "PASS: mc: sw 200 of 200 Monte Carlo samples crossed",
+  "PASS: harness: base (the 12-device comparator, ref/) through this bench: c4 delay 13.4439 ns vs 13.4439 ns of its record runs/comparator/20261118T205951Z (within 0.02 ns)",
+  "PASS: faster: comparator worst delay 5.92 ns < the 12-device comparator's 13.44 ns (the purpose of the redesign)",
+  "PASS: offset_lin typical_27_3p3: sw code offset moves at most 0.0006 LSB across 4.5..250.5 LSB over 30 samples (<= 0.1 LSB), 0 undecided; nominal 0.0001 LSB; offset mean -0.58 sigma 1.62 LSB",
+  "PASS: offset_lin ss_85_3: sw code offset moves at most 0.0028 LSB across 4.5..250.5 LSB over 30 samples (<= 0.1 LSB), 0 undecided; nominal 0.0000 LSB; offset mean -1.09 sigma 1.77 LSB",
+  "PASS: offset_lin ff_85_3p6: sw code offset moves at most 0.0003 LSB across 4.5..250.5 LSB over 30 samples (<= 0.1 LSB), 0 undecided; nominal 0.0001 LSB; offset mean -0.39 sigma 1.50 LSB",
+  "PASS: bias: bias requirement derived for 16 variant x cell x geometry rows (values reported, not gated)",
+  "PASS: bias_table: data/bias_req.csv: sw requirement at 45 / 45 of 45 PVT cells (deck / drawn geometry), unresolved 0 / 0; worst 0.8 x / 0.8 x the ideal finger current, cells above the macro's 1.683x 0 / 0"
+ ]
+}

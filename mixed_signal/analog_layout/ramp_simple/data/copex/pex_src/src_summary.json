@@ -1,0 +1,50 @@
+{
+  "cases": 23,
+  "missing": 0,
+  "showp_s": {
+    "codes": [
+      13,
+      85,
+      157,
+      228
+    ],
+    "err_lsb": [
+      0.4031,
+      -1.9781,
+      -4.4877,
+      -7.0771
+    ],
+    "ramp_slope_err_pct": 3.48737,
+    "ramp_inl_ep_lsb": 0.14978
+  },
+  "lowp_s": {
+    "codes": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "err_lsb": [
+      0.7645,
+      0.7477,
+      0.7314,
+      0.6957
+    ]
+  },
+  "src_monotonic": 1,
+  "src_gain_err_pct": -3.3038,
+  "src_offset_lsb": -0.194,
+  "src_inl_lsb": 0.1177,
+  "fine_s": {
+    "codes": [
+      124,
+      124,
+      124,
+      125
+    ],
+    "err_spread_lsb": 0.0129
+  },
+  "xts_d24_lsb": 0.2692,
+  "n_pass": 9,
+  "n_fail": 0
+}

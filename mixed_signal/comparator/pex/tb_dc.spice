@@ -1,0 +1,31 @@
+* TB_DC -- static transfer of comparator_d (skewed-inverter comparator + XREFP):
+* inn = VREF = VDD/2, inp (the plate's input) swept upward; dout falls.
+* The trip (dout through VDD/2), the peak DC gain inp -> dout and the
+* supply current on both sides of the trip come from the CSV (pex/sim.py).
+* TEMPLATE: sim.py replaces DUT CORNER VDD TEMP IB V0 V1 STEP.
+.include /foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice @CORNER@
+.include @DUT@
+
+.param VDD=@VDD@
+.temp @TEMP@
+.param IB=@IB@
+
+.options savecurrents reltol=1e-6 gmin=1e-15
+
+VDD_SOURCE vdd 0 {VDD}
+IBIAS ibias 0 {IB}
+VINP inp 0 {VDD/2}
+VINN inn 0 {VDD/2}
+CLOAD dout 0 10f
+XDUT inp inn ibias dout vdd 0 comparator_d
+
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=9
+dc VINP @V0@ @V1@ @STEP@
+wrdata dc.csv v(inp) v(dout) v(xdut.outa) i(VDD_SOURCE)
+quit
+.endc
+.end

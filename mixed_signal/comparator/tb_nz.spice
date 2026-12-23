@@ -1,10 +1,9 @@
 * Input-referred noise at the decision point (adapted from
-* comparator_bkp/comparator_10dev/tb_nz.spice). dout is fed back through a 1 TH inductor to the
+* ../comparator_bkp/comparator_12dev/tb_nz.spice). dout is fed back through a 1 TH inductor to the
 * pin on which it gives NEGATIVE feedback, which parks the OTA at its own trip;
 * a 1 F capacitor AC-grounds that pin; the AC / noise source is the other pin,
-* at VREF = VDD/2. The hookup (bench.py NZNET) per variant:
-*   base  VSIG inp (DC VCM, AC 1), LFB dout -> inn, CFB inn
-*   sw    VSIG inn (DC VCM, AC 1), LFB dout -> inp, CFB inp   (dout falls as inp rises)
+* at VREF = VDD/2. The hookup (bench.py NZNET), both variants (plate on inp):
+*   VSIG inn (DC VCM, AC 1), LFB dout -> inp, CFB inp   (dout falls as inp rises)
 *
 *   nz_own_vin   OUTPUT noise on outa from 1 kHz to 10 GHz divided by the DC gain
 *                vsig -> outa: input-referred rms over the OTA's own band,

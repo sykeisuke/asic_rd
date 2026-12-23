@@ -28,7 +28,17 @@ Labels: **U** user, **C** contract, **B** noise budget, **M** measured,
 | Bias | 2 × 12.36 uA (ideal) | 1 × 12.36 uA |
 | Devices | `midref_div` + `midref_buf` | the same subcircuits, every device and size unchanged |
 | Power (typical, whole reference, ideal ib) | 494 uW | **260.3 uW** [M] |
-| Area (v2 README rules) | 680 um² | **441 um²** (MOS 102.8, poly 182, MIM 156.5) [P] |
+| Area (v2 README rules) | 680 um² | **447 um²** (MOS 102.8, poly 182, MIM 161.9; 441 before XCT grew, below) [P] |
+
+**XCT at the MIM minimum area (2026-12-16).** The divider's tap capacitor `XCT` is
+5 um square (25 um2, 54.52 fF) [P: MIMTM.8a, MIM area >= 25 um2], the same unit MIM as
+the hold capacitor. The ADR 0016 search value (4.423 um, 19.6 um2, 43.15 fF) cannot be
+drawn; the layout (`../analog_layout/midrail_ref`) drew 5 um and the deck now carries
+it. It is the one device that is not the search's. Every gate passes
+(`runs/midrail-ref/20261217T013936Z`, 44/44) [M]: worst S2-kick return 15.1 ns (15.9),
+typical 10.0 / 10.0 ns (11.3 / 11.1), noise 0.0365 LSB typical (0.0369), VDD/2 error,
+headroom, power and Monte Carlo unchanged (the capacitor carries no DC). The tables of
+section 3 are the 2026-10-13 record with the 4.423 um capacitor.
 
 **Why the sizing was not redone.** v2's power is set by follower headroom at
 ff/85 °C/3.6 V (v2 README §3), not by the load. Settling (16 ns worst against

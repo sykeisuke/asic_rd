@@ -6,6 +6,9 @@
 # 0de7e394337a1f7f5303ac7a3681bf2481b58176 and from
 # mixed_signal/top_placement/librelane/config.yaml (the same chip, built there).
 #
+# The analog macro is mixed_signal/analog_layout/Analog_top: every block
+# layout placed and wired, `acq` interface.
+#
 # Read together with slot_1x0p5.yaml (die, core, pad order) and
 # macros.yaml (placed hard macros and their power connections).
 meta:
@@ -117,7 +120,9 @@ FP_OBSTRUCTIONS:
 - [442.4, 960.0, 492.24, 1745.0]
 - [442.4, 2040.0, 720.0, 2085.44]
 PDN_OBSTRUCTIONS:
-- [Metal4, 496.0, 1438.0, 527.0, 1620.0]
+# the analog macro is 260 x 198 um (top edge at y 1508.96), so
+# the dvss/dvdd column is kept free up to y 1700; the pins keep their x
+- [Metal4, 496.0, 1438.0, 527.0, 1700.0]
 - [Metal4, 676.0, 1438.0, 711.0, 2160.0]
 
 PDN_CORE_RING: True

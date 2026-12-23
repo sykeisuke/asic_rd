@@ -11,13 +11,12 @@ biases the I/C source ../ic_source (its own diode, ADR 0026), whose output,
 the ramp current C_UNIT x V_REF x F_CLK, is RAMP_UA (../ramp_simple's sizing
 record: the design current every ramp bench reads).
 
-Comparator in the macro (../comparator: the sized core's ten
-devices + one output inverter XBUF5 / XBUF6): its design currents (the sizing
+Comparator in the macro (../comparator, ADR 0033: PMOS 5T OTA + three
+skewed plain inverters, 11 devices): its design currents (the OTA's sizing
 record at 1.93 uA) scaled to I_B = 3.25 uA: tail 33, pair / loads 16.5 each,
-starved inverter 16 uA*, first output inverter XBUF4 37 uA* (ngspice; not a
-sized current), the added XBUF6 0 uA (its input sits at a rail while
-tracking; no marker), * during tracking (../comparator/intent.py, which
-reads its intent_core.py). The op record sits ~10 % below in the tail
+INV1's crowbar 23 uA* while tracking (ngspice on the drawing; not a sized
+current), INV2 / INV3 0 uA (their inputs sit at a rail at 3.25 uA; no
+marker), * during tracking (../comparator/intent.py). The op record sits ~10 % below in the tail
 and pair (L 0.28 um channel-length modulation): check_intent.py reports the
 deviation and fails only beyond the comparator's sanity bound CMP.TOL.
 """
@@ -49,7 +48,7 @@ RAMP_UA = round(json.load(open(os.path.join(_HERE, "..", "ramp_simple", "data", 
                 ["predicted"]["i_ramp_ua"], 4)
 
 CMP_UA = dict(CMP.MACRO_UA)       # the one design allocation: ../comparator/intent.py MACRO_UA
-CMP_ZERO_UA = 1.0                 # a device drawn without a current (design 0, XBUF6): ngspice below this
+CMP_ZERO_UA = 1.0                 # a device drawn without a current (design 0, XINV2P / XINV3N): ngspice below this
 
 # op_point.csv keys of the bias_gen_s output devices
 BIAS_DEV = {"icmp": ["bg_xoc0", "bg_xoc1", "bg_xoc2", "bg_xoc3"], "iramp": ["bg_xor"],

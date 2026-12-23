@@ -1,0 +1,1173 @@
+block,quantity,unit,cell,old,new
+bias_gen,comparator current icmp0,uA,typical/0C/rtypical/3V,2.88504,2.88504
+bias_gen,comparator current icmp0,uA,typical/0C/rtypical/3.3V,3.0124,3.0124
+bias_gen,comparator current icmp0,uA,typical/0C/rtypical/3.6V,3.15733,3.15733
+bias_gen,comparator current icmp0,uA,typical/0C/rss/3V,2.4064400000000004,2.4064400000000004
+bias_gen,comparator current icmp0,uA,typical/0C/rss/3.3V,2.51508,2.51508
+bias_gen,comparator current icmp0,uA,typical/0C/rss/3.6V,2.6390800000000003,2.6390800000000003
+bias_gen,comparator current icmp0,uA,typical/0C/rff/3V,3.5996799999999998,3.5996799999999998
+bias_gen,comparator current icmp0,uA,typical/0C/rff/3.3V,3.75397,3.75397
+bias_gen,comparator current icmp0,uA,typical/0C/rff/3.6V,3.92889,3.92889
+bias_gen,comparator current icmp0,uA,typical/27C/rtypical/3V,3.117,3.117
+bias_gen,comparator current icmp0,uA,typical/27C/rtypical/3.3V,3.24529,3.24529
+bias_gen,comparator current icmp0,uA,typical/27C/rtypical/3.6V,3.39297,3.39297
+bias_gen,comparator current icmp0,uA,typical/27C/rss/3V,2.6015800000000002,2.6015800000000002
+bias_gen,comparator current icmp0,uA,typical/27C/rss/3.3V,2.7111799999999997,2.7111799999999997
+bias_gen,comparator current icmp0,uA,typical/27C/rss/3.6V,2.83775,2.83775
+bias_gen,comparator current icmp0,uA,typical/27C/rff/3V,3.88615,3.88615
+bias_gen,comparator current icmp0,uA,typical/27C/rff/3.3V,4.04134,4.04134
+bias_gen,comparator current icmp0,uA,typical/27C/rff/3.6V,4.2192,4.2192
+bias_gen,comparator current icmp0,uA,typical/85C/rtypical/3V,3.61911,3.61911
+bias_gen,comparator current icmp0,uA,typical/85C/rtypical/3.3V,3.75026,3.75026
+bias_gen,comparator current icmp0,uA,typical/85C/rtypical/3.6V,3.9051799999999997,3.9051799999999997
+bias_gen,comparator current icmp0,uA,typical/85C/rss/3V,3.02304,3.02304
+bias_gen,comparator current icmp0,uA,typical/85C/rss/3.3V,3.13536,3.13536
+bias_gen,comparator current icmp0,uA,typical/85C/rss/3.6V,3.2686100000000002,3.2686100000000002
+bias_gen,comparator current icmp0,uA,typical/85C/rff/3V,4.5084,4.5084
+bias_gen,comparator current icmp0,uA,typical/85C/rff/3.3V,4.66654,4.66654
+bias_gen,comparator current icmp0,uA,typical/85C/rff/3.6V,4.852329999999999,4.852329999999999
+bias_gen,comparator current icmp0,uA,ss/0C/rtypical/3V,2.78193,2.78193
+bias_gen,comparator current icmp0,uA,ss/0C/rtypical/3.3V,2.90271,2.90271
+bias_gen,comparator current icmp0,uA,ss/0C/rtypical/3.6V,3.03493,3.03493
+bias_gen,comparator current icmp0,uA,ss/0C/rss/3V,2.31861,2.31861
+bias_gen,comparator current icmp0,uA,ss/0C/rss/3.3V,2.42152,2.42152
+bias_gen,comparator current icmp0,uA,ss/0C/rss/3.6V,2.53453,2.53453
+bias_gen,comparator current icmp0,uA,ss/0C/rff/3V,3.47474,3.47474
+bias_gen,comparator current icmp0,uA,ss/0C/rff/3.3V,3.62126,3.62126
+bias_gen,comparator current icmp0,uA,ss/0C/rff/3.6V,3.78107,3.78107
+bias_gen,comparator current icmp0,uA,ss/27C/rtypical/3V,3.01267,3.01267
+bias_gen,comparator current icmp0,uA,ss/27C/rtypical/3.3V,3.13407,3.13407
+bias_gen,comparator current icmp0,uA,ss/27C/rtypical/3.6V,3.26809,3.26809
+bias_gen,comparator current icmp0,uA,ss/27C/rss/3V,2.51261,2.51261
+bias_gen,comparator current icmp0,uA,ss/27C/rss/3.3V,2.61619,2.61619
+bias_gen,comparator current icmp0,uA,ss/27C/rss/3.6V,2.7309200000000002,2.7309200000000002
+bias_gen,comparator current icmp0,uA,ss/27C/rff/3V,3.75997,3.75997
+bias_gen,comparator current icmp0,uA,ss/27C/rff/3.3V,3.9070500000000004,3.9070500000000004
+bias_gen,comparator current icmp0,uA,ss/27C/rff/3.6V,4.06872,4.06872
+bias_gen,comparator current icmp0,uA,ss/85C/rtypical/3V,3.51153,3.51153
+bias_gen,comparator current icmp0,uA,ss/85C/rtypical/3.3V,3.63485,3.63485
+bias_gen,comparator current icmp0,uA,ss/85C/rtypical/3.6V,3.77369,3.77369
+bias_gen,comparator current icmp0,uA,ss/85C/rss/3V,2.93108,2.93108
+bias_gen,comparator current icmp0,uA,ss/85C/rss/3.3V,3.03653,3.03653
+bias_gen,comparator current icmp0,uA,ss/85C/rss/3.6V,3.15576,3.15576
+bias_gen,comparator current icmp0,uA,ss/85C/rff/3V,4.378690000000001,4.378690000000001
+bias_gen,comparator current icmp0,uA,ss/85C/rff/3.3V,4.52771,4.52771
+bias_gen,comparator current icmp0,uA,ss/85C/rff/3.6V,4.69456,4.69456
+bias_gen,comparator current icmp0,uA,ff/0C/rtypical/3V,2.99723,2.99723
+bias_gen,comparator current icmp0,uA,ff/0C/rtypical/3.3V,3.13392,3.13392
+bias_gen,comparator current icmp0,uA,ff/0C/rtypical/3.6V,3.29685,3.29685
+bias_gen,comparator current icmp0,uA,ff/0C/rss/3V,2.50199,2.50199
+bias_gen,comparator current icmp0,uA,ff/0C/rss/3.3V,2.6187,2.6187
+bias_gen,comparator current icmp0,uA,ff/0C/rss/3.6V,2.75823,2.75823
+bias_gen,comparator current icmp0,uA,ff/0C/rff/3V,3.73572,3.73572
+bias_gen,comparator current icmp0,uA,ff/0C/rff/3.3V,3.90108,3.90108
+bias_gen,comparator current icmp0,uA,ff/0C/rff/3.6V,4.0974699999999995,4.0974699999999995
+bias_gen,comparator current icmp0,uA,ff/27C/rtypical/3V,3.23108,3.23108
+bias_gen,comparator current icmp0,uA,ff/27C/rtypical/3.3V,3.36934,3.36934
+bias_gen,comparator current icmp0,uA,ff/27C/rtypical/3.6V,3.53651,3.53651
+bias_gen,comparator current icmp0,uA,ff/27C/rss/3V,2.69886,2.69886
+bias_gen,comparator current icmp0,uA,ff/27C/rss/3.3V,2.81711,2.81711
+bias_gen,comparator current icmp0,uA,ff/27C/rss/3.6V,2.96053,2.96053
+bias_gen,comparator current icmp0,uA,ff/27C/rff/3V,4.02428,4.02428
+bias_gen,comparator current icmp0,uA,ff/27C/rff/3.3V,4.19123,4.19123
+bias_gen,comparator current icmp0,uA,ff/27C/rff/3.6V,4.39227,4.39227
+bias_gen,comparator current icmp0,uA,ff/85C/rtypical/3V,3.7386,3.7386
+bias_gen,comparator current icmp0,uA,ff/85C/rtypical/3.3V,3.8813700000000004,3.8813700000000004
+bias_gen,comparator current icmp0,uA,ff/85C/rtypical/3.6V,4.05948,4.05948
+bias_gen,comparator current icmp0,uA,ff/85C/rss/3V,3.1251599999999997,3.1251599999999997
+bias_gen,comparator current icmp0,uA,ff/85C/rss/3.3V,3.24764,3.24764
+bias_gen,comparator current icmp0,uA,ff/85C/rss/3.6V,3.40104,3.40104
+bias_gen,comparator current icmp0,uA,ff/85C/rff/3V,4.65259,4.65259
+bias_gen,comparator current icmp0,uA,ff/85C/rff/3.3V,4.82437,4.82437
+bias_gen,comparator current icmp0,uA,ff/85C/rff/3.6V,5.03758,5.03758
+bias_gen,comparator current icmp0,uA,sf/0C/rtypical/3V,2.8969199999999997,2.8969199999999997
+bias_gen,comparator current icmp0,uA,sf/0C/rtypical/3.3V,3.02717,3.02717
+bias_gen,comparator current icmp0,uA,sf/0C/rtypical/3.6V,3.1781699999999997,3.1781699999999997
+bias_gen,comparator current icmp0,uA,sf/0C/rss/3V,2.41607,2.41607
+bias_gen,comparator current icmp0,uA,sf/0C/rss/3.3V,2.52722,2.52722
+bias_gen,comparator current icmp0,uA,sf/0C/rss/3.6V,2.65642,2.65642
+bias_gen,comparator current icmp0,uA,sf/0C/rff/3V,3.61516,3.61516
+bias_gen,comparator current icmp0,uA,sf/0C/rff/3.3V,3.7728800000000002,3.7728800000000002
+bias_gen,comparator current icmp0,uA,sf/0C/rff/3.6V,3.9551,3.9551
+bias_gen,comparator current icmp0,uA,sf/27C/rtypical/3V,3.12981,3.12981
+bias_gen,comparator current icmp0,uA,sf/27C/rtypical/3.3V,3.26141,3.26141
+bias_gen,comparator current icmp0,uA,sf/27C/rtypical/3.6V,3.4158500000000003,3.4158500000000003
+bias_gen,comparator current icmp0,uA,sf/27C/rss/3V,2.612,2.612
+bias_gen,comparator current icmp0,uA,sf/27C/rss/3.3V,2.72446,2.72446
+bias_gen,comparator current icmp0,uA,sf/27C/rss/3.6V,2.85684,2.85684
+bias_gen,comparator current icmp0,uA,sf/27C/rff/3V,3.90283,3.90283
+bias_gen,comparator current icmp0,uA,sf/27C/rff/3.3V,4.06192,4.06192
+bias_gen,comparator current icmp0,uA,sf/27C/rff/3.6V,4.24789,4.24789
+bias_gen,comparator current icmp0,uA,sf/85C/rtypical/3V,3.63418,3.63418
+bias_gen,comparator current icmp0,uA,sf/85C/rtypical/3.3V,3.76955,3.76955
+bias_gen,comparator current icmp0,uA,sf/85C/rtypical/3.6V,3.9328,3.9328
+bias_gen,comparator current icmp0,uA,sf/85C/rss/3V,3.03533,3.03533
+bias_gen,comparator current icmp0,uA,sf/85C/rss/3.3V,3.15135,3.15135
+bias_gen,comparator current icmp0,uA,sf/85C/rss/3.6V,3.2918,3.2918
+bias_gen,comparator current icmp0,uA,sf/85C/rff/3V,4.52794,4.52794
+bias_gen,comparator current icmp0,uA,sf/85C/rff/3.3V,4.69105,4.69105
+bias_gen,comparator current icmp0,uA,sf/85C/rff/3.6V,4.88678,4.88678
+bias_gen,comparator current icmp0,uA,fs/0C/rtypical/3V,2.87552,2.87552
+bias_gen,comparator current icmp0,uA,fs/0C/rtypical/3.3V,3.0009,3.0009
+bias_gen,comparator current icmp0,uA,fs/0C/rtypical/3.6V,3.14123,3.14123
+bias_gen,comparator current icmp0,uA,fs/0C/rss/3V,2.39881,2.39881
+bias_gen,comparator current icmp0,uA,fs/0C/rss/3.3V,2.50572,2.50572
+bias_gen,comparator current icmp0,uA,fs/0C/rss/3.6V,2.62574,2.62574
+bias_gen,comparator current icmp0,uA,fs/0C/rff/3V,3.58714,3.58714
+bias_gen,comparator current icmp0,uA,fs/0C/rff/3.3V,3.7391,3.7391
+bias_gen,comparator current icmp0,uA,fs/0C/rff/3.6V,3.9085099999999997,3.9085099999999997
+bias_gen,comparator current icmp0,uA,fs/27C/rtypical/3V,3.10691,3.10691
+bias_gen,comparator current icmp0,uA,fs/27C/rtypical/3.3V,3.2329399999999997,3.2329399999999997
+bias_gen,comparator current icmp0,uA,fs/27C/rtypical/3.6V,3.37548,3.37548
+bias_gen,comparator current icmp0,uA,fs/27C/rss/3V,2.59349,2.59349
+bias_gen,comparator current icmp0,uA,fs/27C/rss/3.3V,2.7011,2.7011
+bias_gen,comparator current icmp0,uA,fs/27C/rss/3.6V,2.8232299999999997,2.8232299999999997
+bias_gen,comparator current icmp0,uA,fs/27C/rff/3V,3.8728700000000003,3.8728700000000003
+bias_gen,comparator current icmp0,uA,fs/27C/rff/3.3V,4.025399999999999,4.025399999999999
+bias_gen,comparator current icmp0,uA,fs/27C/rff/3.6V,4.1971300000000005,4.1971300000000005
+bias_gen,comparator current icmp0,uA,fs/85C/rtypical/3V,3.60788,3.60788
+bias_gen,comparator current icmp0,uA,fs/85C/rtypical/3.3V,3.7360700000000002,3.7360700000000002
+bias_gen,comparator current icmp0,uA,fs/85C/rtypical/3.6V,3.8846299999999996,3.8846299999999996
+bias_gen,comparator current icmp0,uA,fs/85C/rss/3V,3.01402,3.01402
+bias_gen,comparator current icmp0,uA,fs/85C/rss/3.3V,3.1237299999999997,3.1237299999999997
+bias_gen,comparator current icmp0,uA,fs/85C/rss/3.6V,3.2514700000000003,3.2514700000000003
+bias_gen,comparator current icmp0,uA,fs/85C/rff/3V,4.49355,4.49355
+bias_gen,comparator current icmp0,uA,fs/85C/rff/3.3V,4.64826,4.64826
+bias_gen,comparator current icmp0,uA,fs/85C/rff/3.6V,4.8265,4.8265
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/0C/rtypical/3V,8.9177,8.9177
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/0C/rtypical/3.3V,8.703,8.703
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/0C/rtypical/3.6V,8.5048,8.5048
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/0C/rss/3V,9.893600000000001,9.893600000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/0C/rss/3.3V,9.5852,9.5852
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/0C/rss/3.6V,9.285,9.285
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/0C/rff/3V,7.9369,7.9369
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/0C/rff/3.3V,7.752000000000001,7.752000000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/0C/rff/3.6V,7.575500000000001,7.575500000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/27C/rtypical/3V,8.7962,8.7962
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/27C/rtypical/3.3V,8.591899999999999,8.591899999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/27C/rtypical/3.6V,8.341199999999999,8.341199999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/27C/rss/3V,9.6195,9.6195
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/27C/rss/3.3V,9.4179,9.4179
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/27C/rss/3.6V,9.187600000000002,9.187600000000002
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/27C/rff/3V,7.795,7.795
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/27C/rff/3.3V,7.6249,7.6249
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/27C/rff/3.6V,7.4328,7.4328
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/85C/rtypical/3V,8.3413,8.3413
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/85C/rtypical/3.3V,8.1996,8.1996
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/85C/rtypical/3.6V,8.0149,8.0149
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/85C/rss/3V,9.189499999999999,9.189499999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/85C/rss/3.3V,9.0248,9.0248
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/85C/rss/3.6V,8.818100000000001,8.818100000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/85C/rff/3V,7.337,7.337
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/85C/rff/3.3V,7.268,7.268
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,typical/85C/rff/3.6V,7.1408,7.1408
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/0C/rtypical/3V,10.5659,10.5659
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/0C/rtypical/3.3V,10.2634,10.2634
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/0C/rtypical/3.6V,10.0447,10.0447
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/0C/rss/3V,11.6416,11.6416
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/0C/rss/3.3V,11.3613,11.3613
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/0C/rss/3.6V,11.048399999999999,11.048399999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/0C/rff/3V,9.467699999999999,9.467699999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/0C/rff/3.3V,9.2279,9.2279
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/0C/rff/3.6V,9.046800000000001,9.046800000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/27C/rtypical/3V,10.377600000000001,10.377600000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/27C/rtypical/3.3V,10.144200000000001,10.144200000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/27C/rtypical/3.6V,9.8719,9.8719
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/27C/rss/3V,11.3551,11.3551
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/27C/rss/3.3V,11.0559,11.0559
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/27C/rss/3.6V,10.862599999999999,10.862599999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/27C/rff/3V,9.104,9.104
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/27C/rff/3.3V,8.9715,8.9715
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/27C/rff/3.6V,8.8187,8.8187
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/85C/rtypical/3V,9.706,9.706
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/85C/rtypical/3.3V,9.6635,9.6635
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/85C/rtypical/3.6V,9.493699999999999,9.493699999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/85C/rss/3V,10.7797,10.7797
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/85C/rss/3.3V,10.6536,10.6536
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/85C/rss/3.6V,10.436900000000001,10.436900000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/85C/rff/3V,8.5686,8.5686
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/85C/rff/3.3V,8.528599999999999,8.528599999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ss/85C/rff/3.6V,8.459999999999999,8.459999999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/0C/rtypical/3V,7.473800000000001,7.473800000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/0C/rtypical/3.3V,7.2755,7.2755
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/0C/rtypical/3.6V,7.0073,7.0073
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/0C/rss/3V,8.1998,8.1998
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/0C/rss/3.3V,7.979500000000001,7.979500000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/0C/rss/3.6V,7.736400000000001,7.736400000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/0C/rff/3V,6.646599999999999,6.646599999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/0C/rff/3.3V,6.4982,6.4982
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/0C/rff/3.6V,6.2668,6.2668
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/27C/rtypical/3V,7.347,7.347
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/27C/rtypical/3.3V,7.118399999999999,7.118399999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/27C/rtypical/3.6V,6.8886,6.8886
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/27C/rss/3V,8.0787,8.0787
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/27C/rss/3.3V,7.8589,7.8589
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/27C/rss/3.6V,7.590400000000001,7.590400000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/27C/rff/3V,6.5098,6.5098
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/27C/rff/3.3V,6.340800000000001,6.340800000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/27C/rff/3.6V,6.1446,6.1446
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/85C/rtypical/3V,6.9685,6.9685
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/85C/rtypical/3.3V,6.7986,6.7986
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/85C/rtypical/3.6V,6.6311,6.6311
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/85C/rss/3V,7.702100000000001,7.702100000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/85C/rss/3.3V,7.5081999999999995,7.5081999999999995
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/85C/rss/3.6V,7.3084,7.3084
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/85C/rff/3V,6.148,6.148
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/85C/rff/3.3V,6.0276000000000005,6.0276000000000005
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,ff/85C/rff/3.6V,5.909400000000001,5.909400000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/0C/rtypical/3V,8.9952,8.9952
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/0C/rtypical/3.3V,8.8372,8.8372
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/0C/rtypical/3.6V,8.5541,8.5541
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/0C/rss/3V,9.8896,9.8896
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/0C/rss/3.3V,9.6726,9.6726
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/0C/rss/3.6V,9.3802,9.3802
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/0C/rff/3V,8.0479,8.0479
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/0C/rff/3.3V,7.8466000000000005,7.8466000000000005
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/0C/rff/3.6V,7.6251999999999995,7.6251999999999995
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/27C/rtypical/3V,8.818900000000001,8.818900000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/27C/rtypical/3.3V,8.664000000000001,8.664000000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/27C/rtypical/3.6V,8.402299999999999,8.402299999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/27C/rss/3V,9.6857,9.6857
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/27C/rss/3.3V,9.5318,9.5318
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/27C/rss/3.6V,9.252,9.252
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/27C/rff/3V,7.920700000000001,7.920700000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/27C/rff/3.3V,7.701099999999999,7.701099999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/27C/rff/3.6V,7.5338,7.5338
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/85C/rtypical/3V,8.4196,8.4196
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/85C/rtypical/3.3V,8.3044,8.3044
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/85C/rtypical/3.6V,8.1303,8.1303
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/85C/rss/3V,9.3263,9.3263
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/85C/rss/3.3V,9.114600000000001,9.114600000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/85C/rss/3.6V,8.9448,8.9448
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/85C/rff/3V,7.4624,7.4624
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/85C/rff/3.3V,7.367100000000001,7.367100000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,sf/85C/rff/3.6V,7.2367,7.2367
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/0C/rtypical/3V,8.831600000000002,8.831600000000002
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/0C/rtypical/3.3V,8.5822,8.5822
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/0C/rtypical/3.6V,8.3509,8.3509
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/0C/rss/3V,9.758000000000001,9.758000000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/0C/rss/3.3V,9.466199999999999,9.466199999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/0C/rss/3.6V,9.175699999999999,9.175699999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/0C/rff/3V,7.8797999999999995,7.8797999999999995
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/0C/rff/3.3V,7.6383,7.6383
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/0C/rff/3.6V,7.4629,7.4629
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/27C/rtypical/3V,8.6315,8.6315
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/27C/rtypical/3.3V,8.393600000000001,8.393600000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/27C/rtypical/3.6V,8.194,8.194
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/27C/rss/3V,9.5073,9.5073
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/27C/rss/3.3V,9.2685,9.2685
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/27C/rss/3.6V,9.0282,9.0282
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/27C/rff/3V,7.634099999999999,7.634099999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/27C/rff/3.3V,7.5158000000000005,7.5158000000000005
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/27C/rff/3.6V,7.3258,7.3258
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/85C/rtypical/3V,8.1281,8.1281
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/85C/rtypical/3.3V,8.003499999999999,8.003499999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/85C/rtypical/3.6V,7.834300000000001,7.834300000000001
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/85C/rss/3V,8.9729,8.9729
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/85C/rss/3.3V,8.8579,8.8579
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/85C/rss/3.6V,8.672699999999999,8.672699999999999
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/85C/rff/3V,7.171,7.171
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/85C/rff/3.3V,7.1078,7.1078
+bias_gen,comparator delay at 4.5 LSB on the generator,ns,fs/85C/rff/3.6V,6.9677999999999995,6.9677999999999995
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/0C/3.0V/1.0x/case1,11.033,11.033
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/0C/3.0V/1.0x/case2,11.257,11.257
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/0C/3.3V/1.0x/case1,10.612,10.612
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/0C/3.3V/1.0x/case2,10.509,10.509
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/0C/3.6V/1.0x/case1,10.362,10.362
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/0C/3.6V/1.0x/case2,10.291,10.291
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/27C/3.0V/1.0x/case1,11.711,11.711
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/27C/3.0V/1.0x/case2,11.957,11.957
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/27C/3.3V/1.0x/case1,11.303,11.303
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/27C/3.3V/1.0x/case2,11.136,11.136
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/27C/3.6V/1.0x/case1,11.044,11.044
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/27C/3.6V/1.0x/case2,10.903,10.903
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/85C/3.0V/1.0x/case1,12.876,12.876
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/85C/3.0V/1.0x/case2,12.85,12.85
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/85C/3.3V/1.0x/case1,12.462,12.462
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/85C/3.3V/1.0x/case2,12.277,12.277
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/85C/3.6V/1.0x/case1,12.199,12.199
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/85C/3.6V/1.0x/case2,11.948,11.948
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/0C/3.0V/1.0x/case1,8.819,8.819
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/0C/3.0V/1.0x/case2,8.911,8.911
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/0C/3.3V/1.0x/case1,8.677,8.677
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/0C/3.3V/1.0x/case2,8.796,8.796
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/0C/3.6V/1.0x/case1,8.729,8.729
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/0C/3.6V/1.0x/case2,8.785,8.785
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/27C/3.0V/1.0x/case1,9.5,9.5
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/27C/3.0V/1.0x/case2,9.448,9.448
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/27C/3.3V/1.0x/case1,9.352,9.352
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/27C/3.3V/1.0x/case2,9.116,9.116
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/27C/3.6V/1.0x/case1,9.515,9.515
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/27C/3.6V/1.0x/case2,9.432,9.432
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/85C/3.0V/1.0x/case1,10.649,10.649
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/85C/3.0V/1.0x/case2,10.332,10.332
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/85C/3.3V/1.0x/case1,10.573,10.573
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/85C/3.3V/1.0x/case2,10.222,10.222
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/85C/3.6V/1.0x/case1,11.372,11.372
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ff/85C/3.6V/1.0x/case2,10.764,10.764
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/0C/3.0V/1.0x/case1,13.863,13.863
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/0C/3.0V/1.0x/case2,14.779,14.779
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/0C/3.3V/1.0x/case1,13.044,13.044
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/0C/3.3V/1.0x/case2,13.478,13.478
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/0C/3.6V/1.0x/case1,12.627,12.627
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/0C/3.6V/1.0x/case2,12.749,12.749
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/27C/3.0V/1.0x/case1,14.54,14.54
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/27C/3.0V/1.0x/case2,15.157,15.157
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/27C/3.3V/1.0x/case1,13.726,13.726
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/27C/3.3V/1.0x/case2,14.043,14.043
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/27C/3.6V/1.0x/case1,13.313,13.313
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/27C/3.6V/1.0x/case2,13.328,13.328
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/85C/3.0V/1.0x/case1,15.668,15.668
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/85C/3.0V/1.0x/case2,15.93,15.93
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/85C/3.3V/1.0x/case1,14.894,14.894
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/85C/3.3V/1.0x/case2,14.957,14.957
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/85C/3.6V/1.0x/case1,14.464,14.464
+midrail_ref,S2 kick: return to 1/2 LSB,ns,ss/85C/3.6V/1.0x/case2,14.335,14.335
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/0C/3.0V/1.0x/case1,11.557,11.557
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/0C/3.0V/1.0x/case2,10.903,10.903
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/0C/3.3V/1.0x/case1,11.085,11.085
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/0C/3.3V/1.0x/case2,10.438,10.438
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/0C/3.6V/1.0x/case1,10.909,10.909
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/0C/3.6V/1.0x/case2,10.123,10.123
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/27C/3.0V/1.0x/case1,12.228,12.228
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/27C/3.0V/1.0x/case2,11.34,11.34
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/27C/3.3V/1.0x/case1,11.743,11.743
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/27C/3.3V/1.0x/case2,10.883,10.883
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/27C/3.6V/1.0x/case1,11.615,11.615
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/27C/3.6V/1.0x/case2,10.768,10.768
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/85C/3.0V/1.0x/case1,13.361,13.361
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/85C/3.0V/1.0x/case2,12.525,12.525
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/85C/3.3V/1.0x/case1,12.908,12.908
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/85C/3.3V/1.0x/case2,12.026,12.026
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/85C/3.6V/1.0x/case1,13.045,13.045
+midrail_ref,S2 kick: return to 1/2 LSB,ns,sf/85C/3.6V/1.0x/case2,11.894,11.894
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/0C/3.0V/1.0x/case1,10.83,10.83
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/0C/3.0V/1.0x/case2,12.338,12.338
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/0C/3.3V/1.0x/case1,10.405,10.405
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/0C/3.3V/1.0x/case2,11.245,11.245
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/0C/3.6V/1.0x/case1,10.148,10.148
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/0C/3.6V/1.0x/case2,10.792,10.792
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/27C/3.0V/1.0x/case1,11.518,11.518
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/27C/3.0V/1.0x/case2,12.795,12.795
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/27C/3.3V/1.0x/case1,11.027,11.027
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/27C/3.3V/1.0x/case2,11.79,11.79
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/27C/3.6V/1.0x/case1,10.773,10.773
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/27C/3.6V/1.0x/case2,11.485,11.485
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/85C/3.0V/1.0x/case1,12.69,12.69
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/85C/3.0V/1.0x/case2,13.519,13.519
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/85C/3.3V/1.0x/case1,12.22,12.22
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/85C/3.3V/1.0x/case2,12.927,12.927
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/85C/3.6V/1.0x/case1,11.97,11.97
+midrail_ref,S2 kick: return to 1/2 LSB,ns,fs/85C/3.6V/1.0x/case2,12.563,12.563
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/27C/3.3V/0.69x/case1,12.481,12.481
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/27C/3.3V/0.69x/case2,12.604,12.604
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/27C/3.3V/1.77x/case1,10.001,10.001
+midrail_ref,S2 kick: return to 1/2 LSB,ns,typical/27C/3.3V/1.77x/case2,9.905,9.905
+midrail_ref,MC VDD/2 error (typical),mV,draw 0,-3.9809499999999995,-3.9809499999999995
+midrail_ref,MC VDD/2 error (typical),mV,draw 1,-9.229579999999999,-9.229579999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 2,0.283773,0.283773
+midrail_ref,MC VDD/2 error (typical),mV,draw 3,-8.193489999999999,-8.193489999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 4,-3.22713,-3.22713
+midrail_ref,MC VDD/2 error (typical),mV,draw 5,-11.7987,-11.7987
+midrail_ref,MC VDD/2 error (typical),mV,draw 6,-2.85667,-2.85667
+midrail_ref,MC VDD/2 error (typical),mV,draw 7,0.877262,0.877262
+midrail_ref,MC VDD/2 error (typical),mV,draw 8,-1.7219900000000001,-1.7219900000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 9,0.508186,0.508186
+midrail_ref,MC VDD/2 error (typical),mV,draw 10,-0.9441579999999999,-0.9441579999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 11,-2.54271,-2.54271
+midrail_ref,MC VDD/2 error (typical),mV,draw 12,-4.67069,-4.67069
+midrail_ref,MC VDD/2 error (typical),mV,draw 13,-5.50959,-5.50959
+midrail_ref,MC VDD/2 error (typical),mV,draw 14,-2.2162,-2.2162
+midrail_ref,MC VDD/2 error (typical),mV,draw 15,-3.35054,-3.35054
+midrail_ref,MC VDD/2 error (typical),mV,draw 16,-2.70327,-2.70327
+midrail_ref,MC VDD/2 error (typical),mV,draw 17,-17.1681,-17.1681
+midrail_ref,MC VDD/2 error (typical),mV,draw 18,-1.13161,-1.13161
+midrail_ref,MC VDD/2 error (typical),mV,draw 19,-4.99962,-4.99962
+midrail_ref,MC VDD/2 error (typical),mV,draw 20,-7.89273,-7.89273
+midrail_ref,MC VDD/2 error (typical),mV,draw 21,-3.6502000000000003,-3.6502000000000003
+midrail_ref,MC VDD/2 error (typical),mV,draw 22,-3.75759,-3.75759
+midrail_ref,MC VDD/2 error (typical),mV,draw 23,-3.93731,-3.93731
+midrail_ref,MC VDD/2 error (typical),mV,draw 24,-5.136909999999999,-5.136909999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 25,6.924300000000001,6.924300000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 26,-7.8892500000000005,-7.8892500000000005
+midrail_ref,MC VDD/2 error (typical),mV,draw 27,-4.33536,-4.33536
+midrail_ref,MC VDD/2 error (typical),mV,draw 28,-9.27795,-9.27795
+midrail_ref,MC VDD/2 error (typical),mV,draw 29,-0.625199,-0.625199
+midrail_ref,MC VDD/2 error (typical),mV,draw 30,0.399592,0.399592
+midrail_ref,MC VDD/2 error (typical),mV,draw 31,-5.20731,-5.20731
+midrail_ref,MC VDD/2 error (typical),mV,draw 32,-1.0513000000000001,-1.0513000000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 33,-4.63913,-4.63913
+midrail_ref,MC VDD/2 error (typical),mV,draw 34,-2.1658099999999996,-2.1658099999999996
+midrail_ref,MC VDD/2 error (typical),mV,draw 35,-6.94203,-6.94203
+midrail_ref,MC VDD/2 error (typical),mV,draw 36,-13.3671,-13.3671
+midrail_ref,MC VDD/2 error (typical),mV,draw 37,1.00013,1.00013
+midrail_ref,MC VDD/2 error (typical),mV,draw 38,-3.93815,-3.93815
+midrail_ref,MC VDD/2 error (typical),mV,draw 39,-9.723930000000001,-9.723930000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 40,3.04679,3.04679
+midrail_ref,MC VDD/2 error (typical),mV,draw 41,-6.1297,-6.1297
+midrail_ref,MC VDD/2 error (typical),mV,draw 42,-7.7548900000000005,-7.7548900000000005
+midrail_ref,MC VDD/2 error (typical),mV,draw 43,-7.01156,-7.01156
+midrail_ref,MC VDD/2 error (typical),mV,draw 44,-5.3354,-5.3354
+midrail_ref,MC VDD/2 error (typical),mV,draw 45,-7.68193,-7.68193
+midrail_ref,MC VDD/2 error (typical),mV,draw 46,1.79973,1.79973
+midrail_ref,MC VDD/2 error (typical),mV,draw 47,-1.9554899999999997,-1.9554899999999997
+midrail_ref,MC VDD/2 error (typical),mV,draw 48,-3.46051,-3.46051
+midrail_ref,MC VDD/2 error (typical),mV,draw 49,-8.01527,-8.01527
+midrail_ref,MC VDD/2 error (typical),mV,draw 50,-6.577109999999999,-6.577109999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 51,-6.23387,-6.23387
+midrail_ref,MC VDD/2 error (typical),mV,draw 52,-6.32146,-6.32146
+midrail_ref,MC VDD/2 error (typical),mV,draw 53,-4.56011,-4.56011
+midrail_ref,MC VDD/2 error (typical),mV,draw 54,-6.19012,-6.19012
+midrail_ref,MC VDD/2 error (typical),mV,draw 55,-2.11612,-2.11612
+midrail_ref,MC VDD/2 error (typical),mV,draw 56,2.5340100000000003,2.5340100000000003
+midrail_ref,MC VDD/2 error (typical),mV,draw 57,-13.5502,-13.5502
+midrail_ref,MC VDD/2 error (typical),mV,draw 58,-5.9162,-5.9162
+midrail_ref,MC VDD/2 error (typical),mV,draw 59,1.24971,1.24971
+midrail_ref,MC VDD/2 error (typical),mV,draw 60,-1.09657,-1.09657
+midrail_ref,MC VDD/2 error (typical),mV,draw 61,-5.98809,-5.98809
+midrail_ref,MC VDD/2 error (typical),mV,draw 62,-2.06559,-2.06559
+midrail_ref,MC VDD/2 error (typical),mV,draw 63,-3.35059,-3.35059
+midrail_ref,MC VDD/2 error (typical),mV,draw 64,-7.37772,-7.37772
+midrail_ref,MC VDD/2 error (typical),mV,draw 65,3.8170100000000002,3.8170100000000002
+midrail_ref,MC VDD/2 error (typical),mV,draw 66,-6.82174,-6.82174
+midrail_ref,MC VDD/2 error (typical),mV,draw 67,0.6031759999999999,0.6031759999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 68,-8.954699999999999,-8.954699999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 69,-2.2019800000000003,-2.2019800000000003
+midrail_ref,MC VDD/2 error (typical),mV,draw 70,-0.0019957,-0.0019957
+midrail_ref,MC VDD/2 error (typical),mV,draw 71,-11.1405,-11.1405
+midrail_ref,MC VDD/2 error (typical),mV,draw 72,-6.33568,-6.33568
+midrail_ref,MC VDD/2 error (typical),mV,draw 73,3.0734,3.0734
+midrail_ref,MC VDD/2 error (typical),mV,draw 74,-2.9800999999999997,-2.9800999999999997
+midrail_ref,MC VDD/2 error (typical),mV,draw 75,0.826053,0.826053
+midrail_ref,MC VDD/2 error (typical),mV,draw 76,-12.7111,-12.7111
+midrail_ref,MC VDD/2 error (typical),mV,draw 77,3.70333,3.70333
+midrail_ref,MC VDD/2 error (typical),mV,draw 78,5.37666,5.37666
+midrail_ref,MC VDD/2 error (typical),mV,draw 79,-2.40623,-2.40623
+midrail_ref,MC VDD/2 error (typical),mV,draw 80,-5.6016,-5.6016
+midrail_ref,MC VDD/2 error (typical),mV,draw 81,-8.498149999999999,-8.498149999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 82,-1.49506,-1.49506
+midrail_ref,MC VDD/2 error (typical),mV,draw 83,-5.8631400000000005,-5.8631400000000005
+midrail_ref,MC VDD/2 error (typical),mV,draw 84,-11.163499999999999,-11.163499999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 85,-5.61326,-5.61326
+midrail_ref,MC VDD/2 error (typical),mV,draw 86,0.836562,0.836562
+midrail_ref,MC VDD/2 error (typical),mV,draw 87,-9.44078,-9.44078
+midrail_ref,MC VDD/2 error (typical),mV,draw 88,-3.0033299999999996,-3.0033299999999996
+midrail_ref,MC VDD/2 error (typical),mV,draw 89,-2.16627,-2.16627
+midrail_ref,MC VDD/2 error (typical),mV,draw 90,-1.33465,-1.33465
+midrail_ref,MC VDD/2 error (typical),mV,draw 91,-3.84618,-3.84618
+midrail_ref,MC VDD/2 error (typical),mV,draw 92,-7.424980000000001,-7.424980000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 93,-8.5016,-8.5016
+midrail_ref,MC VDD/2 error (typical),mV,draw 94,2.9194,2.9194
+midrail_ref,MC VDD/2 error (typical),mV,draw 95,-3.33676,-3.33676
+midrail_ref,MC VDD/2 error (typical),mV,draw 96,1.75325,1.75325
+midrail_ref,MC VDD/2 error (typical),mV,draw 97,-3.66549,-3.66549
+midrail_ref,MC VDD/2 error (typical),mV,draw 98,0.86276,0.86276
+midrail_ref,MC VDD/2 error (typical),mV,draw 99,-0.11331,-0.11331
+midrail_ref,MC VDD/2 error (typical),mV,draw 100,0.0789816,0.0789816
+midrail_ref,MC VDD/2 error (typical),mV,draw 101,-10.945699999999999,-10.945699999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 102,2.15358,2.15358
+midrail_ref,MC VDD/2 error (typical),mV,draw 103,-3.53974,-3.53974
+midrail_ref,MC VDD/2 error (typical),mV,draw 104,-3.65132,-3.65132
+midrail_ref,MC VDD/2 error (typical),mV,draw 105,-4.269089999999999,-4.269089999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 106,-1.85257,-1.85257
+midrail_ref,MC VDD/2 error (typical),mV,draw 107,-5.1758500000000005,-5.1758500000000005
+midrail_ref,MC VDD/2 error (typical),mV,draw 108,-4.182980000000001,-4.182980000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 109,4.534800000000001,4.534800000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 110,-8.525049999999998,-8.525049999999998
+midrail_ref,MC VDD/2 error (typical),mV,draw 111,-2.05581,-2.05581
+midrail_ref,MC VDD/2 error (typical),mV,draw 112,-3.3157,-3.3157
+midrail_ref,MC VDD/2 error (typical),mV,draw 113,-3.4639100000000003,-3.4639100000000003
+midrail_ref,MC VDD/2 error (typical),mV,draw 114,-2.0707,-2.0707
+midrail_ref,MC VDD/2 error (typical),mV,draw 115,-3.58716,-3.58716
+midrail_ref,MC VDD/2 error (typical),mV,draw 116,-1.28743,-1.28743
+midrail_ref,MC VDD/2 error (typical),mV,draw 117,-2.8645799999999997,-2.8645799999999997
+midrail_ref,MC VDD/2 error (typical),mV,draw 118,-6.440849999999999,-6.440849999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 119,-4.38113,-4.38113
+midrail_ref,MC VDD/2 error (typical),mV,draw 120,1.50973,1.50973
+midrail_ref,MC VDD/2 error (typical),mV,draw 121,-3.20745,-3.20745
+midrail_ref,MC VDD/2 error (typical),mV,draw 122,-8.0586,-8.0586
+midrail_ref,MC VDD/2 error (typical),mV,draw 123,1.8869,1.8869
+midrail_ref,MC VDD/2 error (typical),mV,draw 124,-1.83337,-1.83337
+midrail_ref,MC VDD/2 error (typical),mV,draw 125,-10.8072,-10.8072
+midrail_ref,MC VDD/2 error (typical),mV,draw 126,-15.0332,-15.0332
+midrail_ref,MC VDD/2 error (typical),mV,draw 127,-9.15464,-9.15464
+midrail_ref,MC VDD/2 error (typical),mV,draw 128,-12.4081,-12.4081
+midrail_ref,MC VDD/2 error (typical),mV,draw 129,-0.30638,-0.30638
+midrail_ref,MC VDD/2 error (typical),mV,draw 130,-1.0923,-1.0923
+midrail_ref,MC VDD/2 error (typical),mV,draw 131,-4.00569,-4.00569
+midrail_ref,MC VDD/2 error (typical),mV,draw 132,-10.872,-10.872
+midrail_ref,MC VDD/2 error (typical),mV,draw 133,-11.8844,-11.8844
+midrail_ref,MC VDD/2 error (typical),mV,draw 134,-1.66041,-1.66041
+midrail_ref,MC VDD/2 error (typical),mV,draw 135,-0.26407200000000003,-0.26407200000000003
+midrail_ref,MC VDD/2 error (typical),mV,draw 136,-6.53882,-6.53882
+midrail_ref,MC VDD/2 error (typical),mV,draw 137,-8.37965,-8.37965
+midrail_ref,MC VDD/2 error (typical),mV,draw 138,1.0722500000000001,1.0722500000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 139,-5.9415,-5.9415
+midrail_ref,MC VDD/2 error (typical),mV,draw 140,-5.521459999999999,-5.521459999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 141,-4.82299,-4.82299
+midrail_ref,MC VDD/2 error (typical),mV,draw 142,-7.587960000000001,-7.587960000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 143,-1.3845100000000001,-1.3845100000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 144,-5.07679,-5.07679
+midrail_ref,MC VDD/2 error (typical),mV,draw 145,-0.0180648,-0.0180648
+midrail_ref,MC VDD/2 error (typical),mV,draw 146,-11.8423,-11.8423
+midrail_ref,MC VDD/2 error (typical),mV,draw 147,-4.44705,-4.44705
+midrail_ref,MC VDD/2 error (typical),mV,draw 148,-0.49320600000000003,-0.49320600000000003
+midrail_ref,MC VDD/2 error (typical),mV,draw 149,-2.3523,-2.3523
+midrail_ref,MC VDD/2 error (typical),mV,draw 150,-6.50982,-6.50982
+midrail_ref,MC VDD/2 error (typical),mV,draw 151,0.09582049999999999,0.09582049999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 152,-3.01262,-3.01262
+midrail_ref,MC VDD/2 error (typical),mV,draw 153,-3.32925,-3.32925
+midrail_ref,MC VDD/2 error (typical),mV,draw 154,-13.2513,-13.2513
+midrail_ref,MC VDD/2 error (typical),mV,draw 155,-10.0465,-10.0465
+midrail_ref,MC VDD/2 error (typical),mV,draw 156,-1.59009,-1.59009
+midrail_ref,MC VDD/2 error (typical),mV,draw 157,-7.3668700000000005,-7.3668700000000005
+midrail_ref,MC VDD/2 error (typical),mV,draw 158,-1.92475,-1.92475
+midrail_ref,MC VDD/2 error (typical),mV,draw 159,-4.34876,-4.34876
+midrail_ref,MC VDD/2 error (typical),mV,draw 160,-9.4421,-9.4421
+midrail_ref,MC VDD/2 error (typical),mV,draw 161,-7.3991,-7.3991
+midrail_ref,MC VDD/2 error (typical),mV,draw 162,-0.8097030000000001,-0.8097030000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 163,-7.028849999999999,-7.028849999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 164,-12.895999999999999,-12.895999999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 165,-2.5647,-2.5647
+midrail_ref,MC VDD/2 error (typical),mV,draw 166,-5.20757,-5.20757
+midrail_ref,MC VDD/2 error (typical),mV,draw 167,-11.106100000000001,-11.106100000000001
+midrail_ref,MC VDD/2 error (typical),mV,draw 168,-2.7496500000000004,-2.7496500000000004
+midrail_ref,MC VDD/2 error (typical),mV,draw 169,-4.9895,-4.9895
+midrail_ref,MC VDD/2 error (typical),mV,draw 170,-8.809239999999999,-8.809239999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 171,-6.68799,-6.68799
+midrail_ref,MC VDD/2 error (typical),mV,draw 172,2.14483,2.14483
+midrail_ref,MC VDD/2 error (typical),mV,draw 173,-7.9463099999999995,-7.9463099999999995
+midrail_ref,MC VDD/2 error (typical),mV,draw 174,-1.47473,-1.47473
+midrail_ref,MC VDD/2 error (typical),mV,draw 175,0.981693,0.981693
+midrail_ref,MC VDD/2 error (typical),mV,draw 176,0.606818,0.606818
+midrail_ref,MC VDD/2 error (typical),mV,draw 177,-11.37,-11.37
+midrail_ref,MC VDD/2 error (typical),mV,draw 178,-2.49727,-2.49727
+midrail_ref,MC VDD/2 error (typical),mV,draw 179,-9.51611,-9.51611
+midrail_ref,MC VDD/2 error (typical),mV,draw 180,-4.8930299999999995,-4.8930299999999995
+midrail_ref,MC VDD/2 error (typical),mV,draw 181,-3.29276,-3.29276
+midrail_ref,MC VDD/2 error (typical),mV,draw 182,-4.99708,-4.99708
+midrail_ref,MC VDD/2 error (typical),mV,draw 183,-5.76903,-5.76903
+midrail_ref,MC VDD/2 error (typical),mV,draw 184,-5.2167,-5.2167
+midrail_ref,MC VDD/2 error (typical),mV,draw 185,-0.496833,-0.496833
+midrail_ref,MC VDD/2 error (typical),mV,draw 186,-2.80701,-2.80701
+midrail_ref,MC VDD/2 error (typical),mV,draw 187,-6.79075,-6.79075
+midrail_ref,MC VDD/2 error (typical),mV,draw 188,-6.11235,-6.11235
+midrail_ref,MC VDD/2 error (typical),mV,draw 189,-0.117184,-0.117184
+midrail_ref,MC VDD/2 error (typical),mV,draw 190,1.1659000000000002,1.1659000000000002
+midrail_ref,MC VDD/2 error (typical),mV,draw 191,-9.27499,-9.27499
+midrail_ref,MC VDD/2 error (typical),mV,draw 192,-0.125525,-0.125525
+midrail_ref,MC VDD/2 error (typical),mV,draw 193,-4.50875,-4.50875
+midrail_ref,MC VDD/2 error (typical),mV,draw 194,-11.2858,-11.2858
+midrail_ref,MC VDD/2 error (typical),mV,draw 195,-9.00838,-9.00838
+midrail_ref,MC VDD/2 error (typical),mV,draw 196,-3.9085500000000004,-3.9085500000000004
+midrail_ref,MC VDD/2 error (typical),mV,draw 197,-7.78704,-7.78704
+midrail_ref,MC VDD/2 error (typical),mV,draw 198,-4.3675,-4.3675
+midrail_ref,MC VDD/2 error (typical),mV,draw 199,-6.634659999999999,-6.634659999999999
+midrail_ref,MC VDD/2 error (typical),mV,draw 200,-2.75237,-2.75237
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/0 C/3 V,1.1521818181817745,1.1521818181817745
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/0 C/3.3 V,1.2329999999999286,1.2329999999999286
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/0 C/3.6 V,1.3018181818181263,1.3018181818181263
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/27 C/3 V,1.0678181818182253,1.0678181818182253
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/27 C/3.3 V,0.9740000000000859,0.9740000000000859
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/27 C/3.6 V,0.8941818181818495,0.8941818181818495
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/85 C/3 V,6.803818181818244,6.803818181818244
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/85 C/3.3 V,6.6790000000000465,6.6790000000000465
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/85 C/3.6 V,6.570181818181863,6.570181818181863
+vrlo_ref,vrlo - 7/55 AVDD,mV,ff/0 C/3 V,1.342181818181798,1.342181818181798
+vrlo_ref,vrlo - 7/55 AVDD,mV,ff/0 C/3.3 V,1.4179999999999193,1.4179999999999193
+vrlo_ref,vrlo - 7/55 AVDD,mV,ff/0 C/3.6 V,1.4838181818181417,1.4838181818181417
+vrlo_ref,vrlo - 7/55 AVDD,mV,ff/27 C/3 V,0.8458181818182253,0.8458181818182253
+vrlo_ref,vrlo - 7/55 AVDD,mV,ff/27 C/3.3 V,0.7580000000000919,0.7580000000000919
+vrlo_ref,vrlo - 7/55 AVDD,mV,ff/27 C/3.6 V,0.6811818181818863,0.6811818181818863
+vrlo_ref,vrlo - 7/55 AVDD,mV,ff/85 C/3 V,6.539818181818202,6.539818181818202
+vrlo_ref,vrlo - 7/55 AVDD,mV,ff/85 C/3.3 V,6.422000000000095,6.422000000000095
+vrlo_ref,vrlo - 7/55 AVDD,mV,ff/85 C/3.6 V,6.318181818181889,6.318181818181889
+vrlo_ref,vrlo - 7/55 AVDD,mV,ss/0 C/3 V,0.9491818181817657,0.9491818181817657
+vrlo_ref,vrlo - 7/55 AVDD,mV,ss/0 C/3.3 V,1.0349999999999526,1.0349999999999526
+vrlo_ref,vrlo - 7/55 AVDD,mV,ss/0 C/3.6 V,1.1088181818181275,1.1088181818181275
+vrlo_ref,vrlo - 7/55 AVDD,mV,ss/27 C/3 V,1.3028181818182105,1.3028181818182105
+vrlo_ref,vrlo - 7/55 AVDD,mV,ss/27 C/3.3 V,1.2020000000000919,1.2020000000000919
+vrlo_ref,vrlo - 7/55 AVDD,mV,ss/27 C/3.6 V,1.1161818181818495,1.1161818181818495
+vrlo_ref,vrlo - 7/55 AVDD,mV,ss/85 C/3 V,7.078818181818214,7.078818181818214
+vrlo_ref,vrlo - 7/55 AVDD,mV,ss/85 C/3.3 V,6.944000000000061,6.944000000000061
+vrlo_ref,vrlo - 7/55 AVDD,mV,ss/85 C/3.6 V,6.827181818181871,6.827181818181871
+vrlo_ref,vrlo - 7/55 AVDD,mV,fs/0 C/3 V,1.348181818181804,1.348181818181804
+vrlo_ref,vrlo - 7/55 AVDD,mV,fs/0 C/3.3 V,1.4309999999999046,1.4309999999999046
+vrlo_ref,vrlo - 7/55 AVDD,mV,fs/0 C/3.6 V,1.5038181818181617,1.5038181818181617
+vrlo_ref,vrlo - 7/55 AVDD,mV,fs/27 C/3 V,0.9218181818182458,0.9218181818182458
+vrlo_ref,vrlo - 7/55 AVDD,mV,fs/27 C/3.3 V,0.8240000000000469,0.8240000000000469
+vrlo_ref,vrlo - 7/55 AVDD,mV,fs/27 C/3.6 V,0.740181818181862,0.740181818181862
+vrlo_ref,vrlo - 7/55 AVDD,mV,fs/85 C/3 V,6.803818181818244,6.803818181818244
+vrlo_ref,vrlo - 7/55 AVDD,mV,fs/85 C/3.3 V,6.673000000000096,6.673000000000096
+vrlo_ref,vrlo - 7/55 AVDD,mV,fs/85 C/3.6 V,6.560181818181854,6.560181818181854
+vrlo_ref,vrlo - 7/55 AVDD,mV,sf/0 C/3 V,0.9591818181817757,0.9591818181817757
+vrlo_ref,vrlo - 7/55 AVDD,mV,sf/0 C/3.3 V,1.0359999999999259,1.0359999999999259
+vrlo_ref,vrlo - 7/55 AVDD,mV,sf/0 C/3.6 V,1.1028181818181215,1.1028181818181215
+vrlo_ref,vrlo - 7/55 AVDD,mV,sf/27 C/3 V,1.2138181818182048,1.2138181818182048
+vrlo_ref,vrlo - 7/55 AVDD,mV,sf/27 C/3.3 V,1.1240000000000694,1.1240000000000694
+vrlo_ref,vrlo - 7/55 AVDD,mV,sf/27 C/3.6 V,1.0451818181818617,1.0451818181818617
+vrlo_ref,vrlo - 7/55 AVDD,mV,sf/85 C/3 V,6.807818181818249,6.807818181818249
+vrlo_ref,vrlo - 7/55 AVDD,mV,sf/85 C/3.3 V,6.686000000000081,6.686000000000081
+vrlo_ref,vrlo - 7/55 AVDD,mV,sf/85 C/3.6 V,6.580181818181874,6.580181818181874
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/27 C/3.3 V/bias 0.69x/iramp 1x,1.8860000000000543,1.8860000000000543
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/27 C/3.3 V/bias 1.77x/iramp 1x,0.09399999999992747,0.09399999999992747
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/27 C/3.3 V/bias 1x/iramp 0.74x,0.4510000000000902,0.4510000000000902
+vrlo_ref,vrlo - 7/55 AVDD,mV,typical/27 C/3.3 V/bias 1x/iramp 1.62x,2.1880000000000788,2.1880000000000788
+vrlo_ref,loop phase margin,deg,typical/0 C/3 V/reset,90.0331,90.0331
+vrlo_ref,loop phase margin,deg,typical/0 C/3.3 V/reset,89.4595,89.4595
+vrlo_ref,loop phase margin,deg,typical/0 C/3.6 V/reset,89.013,89.013
+vrlo_ref,loop phase margin,deg,typical/27 C/3 V/reset,91.3994,91.3994
+vrlo_ref,loop phase margin,deg,typical/27 C/3.3 V/reset,90.8043,90.8043
+vrlo_ref,loop phase margin,deg,typical/27 C/3.6 V/reset,90.3385,90.3385
+vrlo_ref,loop phase margin,deg,typical/85 C/3 V/reset,93.0143,93.0143
+vrlo_ref,loop phase margin,deg,typical/85 C/3.3 V/reset,92.404,92.404
+vrlo_ref,loop phase margin,deg,typical/85 C/3.6 V/reset,91.925,91.925
+vrlo_ref,loop phase margin,deg,ff/0 C/3 V/reset,87.8926,87.8926
+vrlo_ref,loop phase margin,deg,ff/0 C/3.3 V/reset,87.4142,87.4142
+vrlo_ref,loop phase margin,deg,ff/0 C/3.6 V/reset,87.0503,87.0503
+vrlo_ref,loop phase margin,deg,ff/27 C/3 V/reset,89.4687,89.4687
+vrlo_ref,loop phase margin,deg,ff/27 C/3.3 V/reset,88.9727,88.9727
+vrlo_ref,loop phase margin,deg,ff/27 C/3.6 V/reset,88.5928,88.5928
+vrlo_ref,loop phase margin,deg,ff/85 C/3 V/reset,91.3837,91.3837
+vrlo_ref,loop phase margin,deg,ff/85 C/3.3 V/reset,90.8805,90.8805
+vrlo_ref,loop phase margin,deg,ff/85 C/3.6 V/reset,90.49,90.49
+vrlo_ref,loop phase margin,deg,ss/0 C/3 V/reset,92.0164,92.0164
+vrlo_ref,loop phase margin,deg,ss/0 C/3.3 V/reset,91.3429,91.3429
+vrlo_ref,loop phase margin,deg,ss/0 C/3.6 V/reset,90.813,90.813
+vrlo_ref,loop phase margin,deg,ss/27 C/3 V/reset,93.2268,93.2268
+vrlo_ref,loop phase margin,deg,ss/27 C/3.3 V/reset,92.5197,92.5197
+vrlo_ref,loop phase margin,deg,ss/27 C/3.6 V/reset,91.9644,91.9644
+vrlo_ref,loop phase margin,deg,ss/85 C/3 V/reset,94.6174,94.6174
+vrlo_ref,loop phase margin,deg,ss/85 C/3.3 V/reset,93.8868,93.8868
+vrlo_ref,loop phase margin,deg,ss/85 C/3.6 V/reset,93.3093,93.3093
+vrlo_ref,loop phase margin,deg,fs/0 C/3 V/reset,89.4576,89.4576
+vrlo_ref,loop phase margin,deg,fs/0 C/3.3 V/reset,88.9534,88.9534
+vrlo_ref,loop phase margin,deg,fs/0 C/3.6 V/reset,88.5643,88.5643
+vrlo_ref,loop phase margin,deg,fs/27 C/3 V/reset,90.786,90.786
+vrlo_ref,loop phase margin,deg,fs/27 C/3.3 V/reset,90.2667,90.2667
+vrlo_ref,loop phase margin,deg,fs/27 C/3.6 V/reset,89.8632,89.8632
+vrlo_ref,loop phase margin,deg,fs/85 C/3 V/reset,92.3604,92.3604
+vrlo_ref,loop phase margin,deg,fs/85 C/3.3 V/reset,91.8366,91.8366
+vrlo_ref,loop phase margin,deg,fs/85 C/3.6 V/reset,91.4236,91.4236
+vrlo_ref,loop phase margin,deg,sf/0 C/3 V/reset,90.6283,90.6283
+vrlo_ref,loop phase margin,deg,sf/0 C/3.3 V/reset,89.9915,89.9915
+vrlo_ref,loop phase margin,deg,sf/0 C/3.6 V/reset,89.494,89.494
+vrlo_ref,loop phase margin,deg,sf/27 C/3 V/reset,92.0548,92.0548
+vrlo_ref,loop phase margin,deg,sf/27 C/3.3 V/reset,91.3806,91.3806
+vrlo_ref,loop phase margin,deg,sf/27 C/3.6 V/reset,90.8548,90.8548
+vrlo_ref,loop phase margin,deg,sf/85 C/3 V/reset,93.7359,93.7359
+vrlo_ref,loop phase margin,deg,sf/85 C/3.3 V/reset,93.0341,93.0341
+vrlo_ref,loop phase margin,deg,sf/85 C/3.6 V/reset,92.4849,92.4849
+vrlo_ref,loop phase margin,deg,typical/27 C/3.3 V/bias 0.69x/iramp 1x/reset,88.8335,88.8335
+vrlo_ref,loop phase margin,deg,typical/27 C/3.3 V/bias 1.77x/iramp 1x/reset,93.8293,93.8293
+vrlo_ref,loop phase margin,deg,typical/27 C/3.3 V/bias 1x/iramp 0.74x/reset,90.6292,90.6292
+vrlo_ref,loop phase margin,deg,typical/27 C/3.3 V/bias 1x/iramp 1.62x/reset,91.1841,91.1841
+vrlo_ref,loop phase margin,deg,typical/0 C/3 V/ramp,63.1555,63.1555
+vrlo_ref,loop phase margin,deg,typical/0 C/3.3 V/ramp,63.0463,63.0463
+vrlo_ref,loop phase margin,deg,typical/0 C/3.6 V/ramp,62.9492,62.9492
+vrlo_ref,loop phase margin,deg,typical/27 C/3 V/ramp,66.828,66.828
+vrlo_ref,loop phase margin,deg,typical/27 C/3.3 V/ramp,66.7198,66.7198
+vrlo_ref,loop phase margin,deg,typical/27 C/3.6 V/ramp,66.6257,66.6257
+vrlo_ref,loop phase margin,deg,typical/85 C/3 V/ramp,72.4846,72.4846
+vrlo_ref,loop phase margin,deg,typical/85 C/3.3 V/ramp,72.3894,72.3894
+vrlo_ref,loop phase margin,deg,typical/85 C/3.6 V/ramp,72.3056,72.3056
+vrlo_ref,loop phase margin,deg,ff/0 C/3 V/ramp,60.7941,60.7941
+vrlo_ref,loop phase margin,deg,ff/0 C/3.3 V/ramp,60.6845,60.6845
+vrlo_ref,loop phase margin,deg,ff/0 C/3.6 V/ramp,60.59,60.59
+vrlo_ref,loop phase margin,deg,ff/27 C/3 V/ramp,64.7449,64.7449
+vrlo_ref,loop phase margin,deg,ff/27 C/3.3 V/ramp,64.642,64.642
+vrlo_ref,loop phase margin,deg,ff/27 C/3.6 V/ramp,64.5498,64.5498
+vrlo_ref,loop phase margin,deg,ff/85 C/3 V/ramp,70.925,70.925
+vrlo_ref,loop phase margin,deg,ff/85 C/3.3 V/ramp,70.8346,70.8346
+vrlo_ref,loop phase margin,deg,ff/85 C/3.6 V/ramp,70.7543,70.7543
+vrlo_ref,loop phase margin,deg,ss/0 C/3 V/ramp,65.2028,65.2028
+vrlo_ref,loop phase margin,deg,ss/0 C/3.3 V/ramp,65.0895,65.0895
+vrlo_ref,loop phase margin,deg,ss/0 C/3.6 V/ramp,64.9962,64.9962
+vrlo_ref,loop phase margin,deg,ss/27 C/3 V/ramp,68.6069,68.6069
+vrlo_ref,loop phase margin,deg,ss/27 C/3.3 V/ramp,68.4976,68.4976
+vrlo_ref,loop phase margin,deg,ss/27 C/3.6 V/ramp,68.3925,68.3925
+vrlo_ref,loop phase margin,deg,ss/85 C/3 V/ramp,73.7876,73.7876
+vrlo_ref,loop phase margin,deg,ss/85 C/3.3 V/ramp,73.6922,73.6922
+vrlo_ref,loop phase margin,deg,ss/85 C/3.6 V/ramp,73.6061,73.6061
+vrlo_ref,loop phase margin,deg,fs/0 C/3 V/ramp,63.5085,63.5085
+vrlo_ref,loop phase margin,deg,fs/0 C/3.3 V/ramp,63.4012,63.4012
+vrlo_ref,loop phase margin,deg,fs/0 C/3.6 V/ramp,63.3072,63.3072
+vrlo_ref,loop phase margin,deg,fs/27 C/3 V/ramp,67.227,67.227
+vrlo_ref,loop phase margin,deg,fs/27 C/3.3 V/ramp,67.1194,67.1194
+vrlo_ref,loop phase margin,deg,fs/27 C/3.6 V/ramp,67.0232,67.0232
+vrlo_ref,loop phase margin,deg,fs/85 C/3 V/ramp,72.9187,72.9187
+vrlo_ref,loop phase margin,deg,fs/85 C/3.3 V/ramp,72.8275,72.8275
+vrlo_ref,loop phase margin,deg,fs/85 C/3.6 V/ramp,72.7463,72.7463
+vrlo_ref,loop phase margin,deg,sf/0 C/3 V/ramp,62.8099,62.8099
+vrlo_ref,loop phase margin,deg,sf/0 C/3.3 V/ramp,62.6917,62.6917
+vrlo_ref,loop phase margin,deg,sf/0 C/3.6 V/ramp,62.5951,62.5951
+vrlo_ref,loop phase margin,deg,sf/27 C/3 V/ramp,66.4343,66.4343
+vrlo_ref,loop phase margin,deg,sf/27 C/3.3 V/ramp,66.3236,66.3236
+vrlo_ref,loop phase margin,deg,sf/27 C/3.6 V/ramp,66.2266,66.2266
+vrlo_ref,loop phase margin,deg,sf/85 C/3 V/ramp,72.0487,72.0487
+vrlo_ref,loop phase margin,deg,sf/85 C/3.3 V/ramp,71.9513,71.9513
+vrlo_ref,loop phase margin,deg,sf/85 C/3.6 V/ramp,71.8643,71.8643
+vrlo_ref,loop phase margin,deg,typical/27 C/3.3 V/bias 0.69x/iramp 1x/ramp,67.7496,67.7496
+vrlo_ref,loop phase margin,deg,typical/27 C/3.3 V/bias 1.77x/iramp 1x/ramp,64.8062,64.8062
+vrlo_ref,loop phase margin,deg,typical/27 C/3.3 V/bias 1x/iramp 0.74x/ramp,66.7198,66.7198
+vrlo_ref,loop phase margin,deg,typical/27 C/3.3 V/bias 1x/iramp 1.62x/ramp,66.7198,66.7198
+ramp_simple,slope deviation,%,pvt_ff_0c_3p0v_ff,10.932404,10.932404
+ramp_simple,slope deviation,%,pvt_ff_0c_3p0v_ss,-8.936646000000001,-8.936646000000001
+ramp_simple,slope deviation,%,pvt_ff_0c_3p0v_typical,0.02333099999999999,0.02333099999999999
+ramp_simple,slope deviation,%,pvt_ff_0c_3p3v_ff,10.932404,10.932404
+ramp_simple,slope deviation,%,pvt_ff_0c_3p3v_ss,-8.936646000000001,-8.936646000000001
+ramp_simple,slope deviation,%,pvt_ff_0c_3p3v_typical,0.02333099999999999,0.02333099999999999
+ramp_simple,slope deviation,%,pvt_ff_0c_3p6v_ff,10.932404,10.932404
+ramp_simple,slope deviation,%,pvt_ff_0c_3p6v_ss,-8.936646000000001,-8.936646000000001
+ramp_simple,slope deviation,%,pvt_ff_0c_3p6v_typical,0.02333099999999999,0.02333099999999999
+ramp_simple,slope deviation,%,pvt_ff_27c_3p0v_ff,10.885603999999999,10.885603999999999
+ramp_simple,slope deviation,%,pvt_ff_27c_3p0v_ss,-8.975196,-8.975196
+ramp_simple,slope deviation,%,pvt_ff_27c_3p0v_typical,-0.018928999999999974,-0.018928999999999974
+ramp_simple,slope deviation,%,pvt_ff_27c_3p3v_ff,10.885603999999999,10.885603999999999
+ramp_simple,slope deviation,%,pvt_ff_27c_3p3v_ss,-8.975196,-8.975196
+ramp_simple,slope deviation,%,pvt_ff_27c_3p3v_typical,-0.018930000000000002,-0.018930000000000002
+ramp_simple,slope deviation,%,pvt_ff_27c_3p6v_ff,10.885603999999999,10.885603999999999
+ramp_simple,slope deviation,%,pvt_ff_27c_3p6v_ss,-8.975196,-8.975196
+ramp_simple,slope deviation,%,pvt_ff_27c_3p6v_typical,-0.018930000000000002,-0.018930000000000002
+ramp_simple,slope deviation,%,pvt_ff_85c_3p0v_ff,10.815004,10.815004
+ramp_simple,slope deviation,%,pvt_ff_85c_3p0v_ss,-9.033356000000001,-9.033356000000001
+ramp_simple,slope deviation,%,pvt_ff_85c_3p0v_typical,-0.08269299999999999,-0.08269299999999999
+ramp_simple,slope deviation,%,pvt_ff_85c_3p3v_ff,10.815004,10.815004
+ramp_simple,slope deviation,%,pvt_ff_85c_3p3v_ss,-9.033356000000001,-9.033356000000001
+ramp_simple,slope deviation,%,pvt_ff_85c_3p3v_typical,-0.08269399999999999,-0.08269399999999999
+ramp_simple,slope deviation,%,pvt_ff_85c_3p6v_ff,10.815004,10.815004
+ramp_simple,slope deviation,%,pvt_ff_85c_3p6v_ss,-9.033356000000001,-9.033356000000001
+ramp_simple,slope deviation,%,pvt_ff_85c_3p6v_typical,-0.08269299999999999,-0.08269299999999999
+ramp_simple,slope deviation,%,pvt_fs_0c_3p0v_ff,10.932304,10.932304
+ramp_simple,slope deviation,%,pvt_fs_0c_3p0v_ss,-8.936726,-8.936726
+ramp_simple,slope deviation,%,pvt_fs_0c_3p0v_typical,0.02323200000000003,0.02323200000000003
+ramp_simple,slope deviation,%,pvt_fs_0c_3p3v_ff,10.932304,10.932304
+ramp_simple,slope deviation,%,pvt_fs_0c_3p3v_ss,-8.936726,-8.936726
+ramp_simple,slope deviation,%,pvt_fs_0c_3p3v_typical,0.02323200000000003,0.02323200000000003
+ramp_simple,slope deviation,%,pvt_fs_0c_3p6v_ff,10.932304,10.932304
+ramp_simple,slope deviation,%,pvt_fs_0c_3p6v_ss,-8.936726,-8.936726
+ramp_simple,slope deviation,%,pvt_fs_0c_3p6v_typical,0.02323200000000003,0.02323200000000003
+ramp_simple,slope deviation,%,pvt_fs_27c_3p0v_ff,10.885504,10.885504
+ramp_simple,slope deviation,%,pvt_fs_27c_3p0v_ss,-8.975276000000001,-8.975276000000001
+ramp_simple,slope deviation,%,pvt_fs_27c_3p0v_typical,-0.01902799999999999,-0.01902799999999999
+ramp_simple,slope deviation,%,pvt_fs_27c_3p3v_ff,10.885504,10.885504
+ramp_simple,slope deviation,%,pvt_fs_27c_3p3v_ss,-8.975276000000001,-8.975276000000001
+ramp_simple,slope deviation,%,pvt_fs_27c_3p3v_typical,-0.019027000000000016,-0.019027000000000016
+ramp_simple,slope deviation,%,pvt_fs_27c_3p6v_ff,10.885504,10.885504
+ramp_simple,slope deviation,%,pvt_fs_27c_3p6v_ss,-8.975276000000001,-8.975276000000001
+ramp_simple,slope deviation,%,pvt_fs_27c_3p6v_typical,-0.01902799999999999,-0.01902799999999999
+ramp_simple,slope deviation,%,pvt_fs_85c_3p0v_ff,10.814904,10.814904
+ramp_simple,slope deviation,%,pvt_fs_85c_3p0v_ss,-9.033436,-9.033436
+ramp_simple,slope deviation,%,pvt_fs_85c_3p0v_typical,-0.082789,-0.082789
+ramp_simple,slope deviation,%,pvt_fs_85c_3p3v_ff,10.814904,10.814904
+ramp_simple,slope deviation,%,pvt_fs_85c_3p3v_ss,-9.033436,-9.033436
+ramp_simple,slope deviation,%,pvt_fs_85c_3p3v_typical,-0.082789,-0.082789
+ramp_simple,slope deviation,%,pvt_fs_85c_3p6v_ff,10.814904,10.814904
+ramp_simple,slope deviation,%,pvt_fs_85c_3p6v_ss,-9.033436,-9.033436
+ramp_simple,slope deviation,%,pvt_fs_85c_3p6v_typical,-0.082789,-0.082789
+ramp_simple,slope deviation,%,pvt_sf_0c_3p0v_ff,10.932004,10.932004
+ramp_simple,slope deviation,%,pvt_sf_0c_3p0v_ss,-8.936886000000001,-8.936886000000001
+ramp_simple,slope deviation,%,pvt_sf_0c_3p0v_typical,0.023044999999999982,0.023044999999999982
+ramp_simple,slope deviation,%,pvt_sf_0c_3p3v_ff,10.932004,10.932004
+ramp_simple,slope deviation,%,pvt_sf_0c_3p3v_ss,-8.936886000000001,-8.936886000000001
+ramp_simple,slope deviation,%,pvt_sf_0c_3p3v_typical,0.023044999999999982,0.023044999999999982
+ramp_simple,slope deviation,%,pvt_sf_0c_3p6v_ff,10.932004,10.932004
+ramp_simple,slope deviation,%,pvt_sf_0c_3p6v_ss,-8.936886000000001,-8.936886000000001
+ramp_simple,slope deviation,%,pvt_sf_0c_3p6v_typical,0.023044999999999982,0.023044999999999982
+ramp_simple,slope deviation,%,pvt_sf_27c_3p0v_ff,10.885304,10.885304
+ramp_simple,slope deviation,%,pvt_sf_27c_3p0v_ss,-8.975426,-8.975426
+ramp_simple,slope deviation,%,pvt_sf_27c_3p0v_typical,-0.019212000000000007,-0.019212000000000007
+ramp_simple,slope deviation,%,pvt_sf_27c_3p3v_ff,10.885304,10.885304
+ramp_simple,slope deviation,%,pvt_sf_27c_3p3v_ss,-8.975426,-8.975426
+ramp_simple,slope deviation,%,pvt_sf_27c_3p3v_typical,-0.019210999999999978,-0.019210999999999978
+ramp_simple,slope deviation,%,pvt_sf_27c_3p6v_ff,10.885304,10.885304
+ramp_simple,slope deviation,%,pvt_sf_27c_3p6v_ss,-8.975426,-8.975426
+ramp_simple,slope deviation,%,pvt_sf_27c_3p6v_typical,-0.019212000000000007,-0.019212000000000007
+ramp_simple,slope deviation,%,pvt_sf_85c_3p0v_ff,10.814703999999999,10.814703999999999
+ramp_simple,slope deviation,%,pvt_sf_85c_3p0v_ss,-9.033586,-9.033586
+ramp_simple,slope deviation,%,pvt_sf_85c_3p0v_typical,-0.08296999999999999,-0.08296999999999999
+ramp_simple,slope deviation,%,pvt_sf_85c_3p3v_ff,10.814703999999999,10.814703999999999
+ramp_simple,slope deviation,%,pvt_sf_85c_3p3v_ss,-9.033586,-9.033586
+ramp_simple,slope deviation,%,pvt_sf_85c_3p3v_typical,-0.08297099999999999,-0.08297099999999999
+ramp_simple,slope deviation,%,pvt_sf_85c_3p6v_ff,10.814703999999999,10.814703999999999
+ramp_simple,slope deviation,%,pvt_sf_85c_3p6v_ss,-9.033586,-9.033586
+ramp_simple,slope deviation,%,pvt_sf_85c_3p6v_typical,-0.08296999999999999,-0.08296999999999999
+ramp_simple,slope deviation,%,pvt_ss_0c_3p0v_ff,10.931904,10.931904
+ramp_simple,slope deviation,%,pvt_ss_0c_3p0v_ss,-8.936956,-8.936956
+ramp_simple,slope deviation,%,pvt_ss_0c_3p0v_typical,0.022957000000000005,0.022957000000000005
+ramp_simple,slope deviation,%,pvt_ss_0c_3p3v_ff,10.931904,10.931904
+ramp_simple,slope deviation,%,pvt_ss_0c_3p3v_ss,-8.936956,-8.936956
+ramp_simple,slope deviation,%,pvt_ss_0c_3p3v_typical,0.022957000000000005,0.022957000000000005
+ramp_simple,slope deviation,%,pvt_ss_0c_3p6v_ff,10.931904,10.931904
+ramp_simple,slope deviation,%,pvt_ss_0c_3p6v_ss,-8.936956,-8.936956
+ramp_simple,slope deviation,%,pvt_ss_0c_3p6v_typical,0.022957000000000005,0.022957000000000005
+ramp_simple,slope deviation,%,pvt_ss_27c_3p0v_ff,10.885204,10.885204
+ramp_simple,slope deviation,%,pvt_ss_27c_3p0v_ss,-8.975496,-8.975496
+ramp_simple,slope deviation,%,pvt_ss_27c_3p0v_typical,-0.019299999999999984,-0.019299999999999984
+ramp_simple,slope deviation,%,pvt_ss_27c_3p3v_ff,10.885204,10.885204
+ramp_simple,slope deviation,%,pvt_ss_27c_3p3v_ss,-8.975496,-8.975496
+ramp_simple,slope deviation,%,pvt_ss_27c_3p3v_typical,-0.01929900000000001,-0.01929900000000001
+ramp_simple,slope deviation,%,pvt_ss_27c_3p6v_ff,10.885204,10.885204
+ramp_simple,slope deviation,%,pvt_ss_27c_3p6v_ss,-8.975496,-8.975496
+ramp_simple,slope deviation,%,pvt_ss_27c_3p6v_typical,-0.019299999999999984,-0.019299999999999984
+ramp_simple,slope deviation,%,pvt_ss_85c_3p0v_ff,10.814604,10.814604
+ramp_simple,slope deviation,%,pvt_ss_85c_3p0v_ss,-9.033656,-9.033656
+ramp_simple,slope deviation,%,pvt_ss_85c_3p0v_typical,-0.08305599999999999,-0.08305599999999999
+ramp_simple,slope deviation,%,pvt_ss_85c_3p3v_ff,10.814604,10.814604
+ramp_simple,slope deviation,%,pvt_ss_85c_3p3v_ss,-9.033656,-9.033656
+ramp_simple,slope deviation,%,pvt_ss_85c_3p3v_typical,-0.08305699999999999,-0.08305699999999999
+ramp_simple,slope deviation,%,pvt_ss_85c_3p6v_ff,10.814604,10.814604
+ramp_simple,slope deviation,%,pvt_ss_85c_3p6v_ss,-9.033656,-9.033656
+ramp_simple,slope deviation,%,pvt_ss_85c_3p6v_typical,-0.08305699999999999,-0.08305699999999999
+ramp_simple,slope deviation,%,pvt_typical_0c_3p0v_ff,10.932103999999999,10.932103999999999
+ramp_simple,slope deviation,%,pvt_typical_0c_3p0v_ss,-8.936806,-8.936806
+ramp_simple,slope deviation,%,pvt_typical_0c_3p0v_typical,0.02313700000000002,0.02313700000000002
+ramp_simple,slope deviation,%,pvt_typical_0c_3p3v_ff,10.932103999999999,10.932103999999999
+ramp_simple,slope deviation,%,pvt_typical_0c_3p3v_ss,-8.936806,-8.936806
+ramp_simple,slope deviation,%,pvt_typical_0c_3p3v_typical,0.02313700000000002,0.02313700000000002
+ramp_simple,slope deviation,%,pvt_typical_0c_3p6v_ff,10.932103999999999,10.932103999999999
+ramp_simple,slope deviation,%,pvt_typical_0c_3p6v_ss,-8.936806,-8.936806
+ramp_simple,slope deviation,%,pvt_typical_0c_3p6v_typical,0.02313700000000002,0.02313700000000002
+ramp_simple,slope deviation,%,pvt_typical_27c_3p0v_ff,10.885404,10.885404
+ramp_simple,slope deviation,%,pvt_typical_27c_3p0v_ss,-8.975356,-8.975356
+ramp_simple,slope deviation,%,pvt_typical_27c_3p0v_typical,-0.01911999999999997,-0.01911999999999997
+ramp_simple,slope deviation,%,pvt_typical_27c_3p3v_ff,10.885404,10.885404
+ramp_simple,slope deviation,%,pvt_typical_27c_3p3v_ss,-8.975356,-8.975356
+ramp_simple,slope deviation,%,pvt_typical_27c_3p3v_typical,-0.019121,-0.019121
+ramp_simple,slope deviation,%,pvt_typical_27c_3p6v_ff,10.885404,10.885404
+ramp_simple,slope deviation,%,pvt_typical_27c_3p6v_ss,-8.975356,-8.975356
+ramp_simple,slope deviation,%,pvt_typical_27c_3p6v_typical,-0.019121,-0.019121
+ramp_simple,slope deviation,%,pvt_typical_85c_3p0v_ff,10.814803999999999,10.814803999999999
+ramp_simple,slope deviation,%,pvt_typical_85c_3p0v_ss,-9.033506000000001,-9.033506000000001
+ramp_simple,slope deviation,%,pvt_typical_85c_3p0v_typical,-0.08288100000000001,-0.08288100000000001
+ramp_simple,slope deviation,%,pvt_typical_85c_3p3v_ff,10.814803999999999,10.814803999999999
+ramp_simple,slope deviation,%,pvt_typical_85c_3p3v_ss,-9.033506000000001,-9.033506000000001
+ramp_simple,slope deviation,%,pvt_typical_85c_3p3v_typical,-0.08288100000000001,-0.08288100000000001
+ramp_simple,slope deviation,%,pvt_typical_85c_3p6v_ff,10.814803999999999,10.814803999999999
+ramp_simple,slope deviation,%,pvt_typical_85c_3p6v_ss,-9.033506000000001,-9.033506000000001
+ramp_simple,slope deviation,%,pvt_typical_85c_3p6v_typical,-0.08288199999999998,-0.08288199999999998
+ramp_simple,ramp INL (end point),LSB,pvt_ff_0c_3p0v_ff,0.000654225,0.000654225
+ramp_simple,ramp INL (end point),LSB,pvt_ff_0c_3p0v_ss,0.000404318,0.000404318
+ramp_simple,ramp INL (end point),LSB,pvt_ff_0c_3p0v_typical,0.000508586,0.000508586
+ramp_simple,ramp INL (end point),LSB,pvt_ff_0c_3p3v_ff,0.000652833,0.000652833
+ramp_simple,ramp INL (end point),LSB,pvt_ff_0c_3p3v_ss,0.000403974,0.000403974
+ramp_simple,ramp INL (end point),LSB,pvt_ff_0c_3p3v_typical,0.000508617,0.000508617
+ramp_simple,ramp INL (end point),LSB,pvt_ff_0c_3p6v_ff,0.000654317,0.000654317
+ramp_simple,ramp INL (end point),LSB,pvt_ff_0c_3p6v_ss,0.000404236,0.000404236
+ramp_simple,ramp INL (end point),LSB,pvt_ff_0c_3p6v_typical,0.000508943,0.000508943
+ramp_simple,ramp INL (end point),LSB,pvt_ff_27c_3p0v_ff,0.000674789,0.000674789
+ramp_simple,ramp INL (end point),LSB,pvt_ff_27c_3p0v_ss,0.000417842,0.000417842
+ramp_simple,ramp INL (end point),LSB,pvt_ff_27c_3p0v_typical,0.000525437,0.000525437
+ramp_simple,ramp INL (end point),LSB,pvt_ff_27c_3p3v_ff,0.000674595,0.000674595
+ramp_simple,ramp INL (end point),LSB,pvt_ff_27c_3p3v_ss,0.000417972,0.000417972
+ramp_simple,ramp INL (end point),LSB,pvt_ff_27c_3p3v_typical,0.000525586,0.000525586
+ramp_simple,ramp INL (end point),LSB,pvt_ff_27c_3p6v_ff,0.000675212,0.000675212
+ramp_simple,ramp INL (end point),LSB,pvt_ff_27c_3p6v_ss,0.000418348,0.000418348
+ramp_simple,ramp INL (end point),LSB,pvt_ff_27c_3p6v_typical,0.000524526,0.000524526
+ramp_simple,ramp INL (end point),LSB,pvt_ff_85c_3p0v_ff,0.000720204,0.000720204
+ramp_simple,ramp INL (end point),LSB,pvt_ff_85c_3p0v_ss,0.000447653,0.000447653
+ramp_simple,ramp INL (end point),LSB,pvt_ff_85c_3p0v_typical,0.00056229,0.00056229
+ramp_simple,ramp INL (end point),LSB,pvt_ff_85c_3p3v_ff,0.000720159,0.000720159
+ramp_simple,ramp INL (end point),LSB,pvt_ff_85c_3p3v_ss,0.000447719,0.000447719
+ramp_simple,ramp INL (end point),LSB,pvt_ff_85c_3p3v_typical,0.000561552,0.000561552
+ramp_simple,ramp INL (end point),LSB,pvt_ff_85c_3p6v_ff,0.000720475,0.000720475
+ramp_simple,ramp INL (end point),LSB,pvt_ff_85c_3p6v_ss,0.000447349,0.000447349
+ramp_simple,ramp INL (end point),LSB,pvt_ff_85c_3p6v_typical,0.000562071,0.000562071
+ramp_simple,ramp INL (end point),LSB,pvt_fs_0c_3p0v_ff,0.000652541,0.000652541
+ramp_simple,ramp INL (end point),LSB,pvt_fs_0c_3p0v_ss,0.000404002,0.000404002
+ramp_simple,ramp INL (end point),LSB,pvt_fs_0c_3p0v_typical,0.000507418,0.000507418
+ramp_simple,ramp INL (end point),LSB,pvt_fs_0c_3p3v_ff,0.000652312,0.000652312
+ramp_simple,ramp INL (end point),LSB,pvt_fs_0c_3p3v_ss,0.00040335,0.00040335
+ramp_simple,ramp INL (end point),LSB,pvt_fs_0c_3p3v_typical,0.000507205,0.000507205
+ramp_simple,ramp INL (end point),LSB,pvt_fs_0c_3p6v_ff,0.000652871,0.000652871
+ramp_simple,ramp INL (end point),LSB,pvt_fs_0c_3p6v_ss,0.000403735,0.000403735
+ramp_simple,ramp INL (end point),LSB,pvt_fs_0c_3p6v_typical,0.000508168,0.000508168
+ramp_simple,ramp INL (end point),LSB,pvt_fs_27c_3p0v_ff,0.000673576,0.000673576
+ramp_simple,ramp INL (end point),LSB,pvt_fs_27c_3p0v_ss,0.000417011,0.000417011
+ramp_simple,ramp INL (end point),LSB,pvt_fs_27c_3p0v_typical,0.000523582,0.000523582
+ramp_simple,ramp INL (end point),LSB,pvt_fs_27c_3p3v_ff,0.000673674,0.000673674
+ramp_simple,ramp INL (end point),LSB,pvt_fs_27c_3p3v_ss,0.000417162,0.000417162
+ramp_simple,ramp INL (end point),LSB,pvt_fs_27c_3p3v_typical,0.000524366,0.000524366
+ramp_simple,ramp INL (end point),LSB,pvt_fs_27c_3p6v_ff,0.000673496,0.000673496
+ramp_simple,ramp INL (end point),LSB,pvt_fs_27c_3p6v_ss,0.000417298,0.000417298
+ramp_simple,ramp INL (end point),LSB,pvt_fs_27c_3p6v_typical,0.000524163,0.000524163
+ramp_simple,ramp INL (end point),LSB,pvt_fs_85c_3p0v_ff,0.000718742,0.000718742
+ramp_simple,ramp INL (end point),LSB,pvt_fs_85c_3p0v_ss,0.000446898,0.000446898
+ramp_simple,ramp INL (end point),LSB,pvt_fs_85c_3p0v_typical,0.000560306,0.000560306
+ramp_simple,ramp INL (end point),LSB,pvt_fs_85c_3p3v_ff,0.000718526,0.000718526
+ramp_simple,ramp INL (end point),LSB,pvt_fs_85c_3p3v_ss,0.000446419,0.000446419
+ramp_simple,ramp INL (end point),LSB,pvt_fs_85c_3p3v_typical,0.000560535,0.000560535
+ramp_simple,ramp INL (end point),LSB,pvt_fs_85c_3p6v_ff,0.000719102,0.000719102
+ramp_simple,ramp INL (end point),LSB,pvt_fs_85c_3p6v_ss,0.000446638,0.000446638
+ramp_simple,ramp INL (end point),LSB,pvt_fs_85c_3p6v_typical,0.000561488,0.000561488
+ramp_simple,ramp INL (end point),LSB,pvt_sf_0c_3p0v_ff,0.000650381,0.000650381
+ramp_simple,ramp INL (end point),LSB,pvt_sf_0c_3p0v_ss,0.000401618,0.000401618
+ramp_simple,ramp INL (end point),LSB,pvt_sf_0c_3p0v_typical,0.000505676,0.000505676
+ramp_simple,ramp INL (end point),LSB,pvt_sf_0c_3p3v_ff,0.000649723,0.000649723
+ramp_simple,ramp INL (end point),LSB,pvt_sf_0c_3p3v_ss,0.000402915,0.000402915
+ramp_simple,ramp INL (end point),LSB,pvt_sf_0c_3p3v_typical,0.000506248,0.000506248
+ramp_simple,ramp INL (end point),LSB,pvt_sf_0c_3p6v_ff,0.000650019,0.000650019
+ramp_simple,ramp INL (end point),LSB,pvt_sf_0c_3p6v_ss,0.0004029,0.0004029
+ramp_simple,ramp INL (end point),LSB,pvt_sf_0c_3p6v_typical,0.000505954,0.000505954
+ramp_simple,ramp INL (end point),LSB,pvt_sf_27c_3p0v_ff,0.000669793,0.000669793
+ramp_simple,ramp INL (end point),LSB,pvt_sf_27c_3p0v_ss,0.000415435,0.000415435
+ramp_simple,ramp INL (end point),LSB,pvt_sf_27c_3p0v_typical,0.00052201,0.00052201
+ramp_simple,ramp INL (end point),LSB,pvt_sf_27c_3p3v_ff,0.00067024,0.00067024
+ramp_simple,ramp INL (end point),LSB,pvt_sf_27c_3p3v_ss,0.000415207,0.000415207
+ramp_simple,ramp INL (end point),LSB,pvt_sf_27c_3p3v_typical,0.000522433,0.000522433
+ramp_simple,ramp INL (end point),LSB,pvt_sf_27c_3p6v_ff,0.000670512,0.000670512
+ramp_simple,ramp INL (end point),LSB,pvt_sf_27c_3p6v_ss,0.000415939,0.000415939
+ramp_simple,ramp INL (end point),LSB,pvt_sf_27c_3p6v_typical,0.00052246,0.00052246
+ramp_simple,ramp INL (end point),LSB,pvt_sf_85c_3p0v_ff,0.000714711,0.000714711
+ramp_simple,ramp INL (end point),LSB,pvt_sf_85c_3p0v_ss,0.000444666,0.000444666
+ramp_simple,ramp INL (end point),LSB,pvt_sf_85c_3p0v_typical,0.000557248,0.000557248
+ramp_simple,ramp INL (end point),LSB,pvt_sf_85c_3p3v_ff,0.000714413,0.000714413
+ramp_simple,ramp INL (end point),LSB,pvt_sf_85c_3p3v_ss,0.000444515,0.000444515
+ramp_simple,ramp INL (end point),LSB,pvt_sf_85c_3p3v_typical,0.000557506,0.000557506
+ramp_simple,ramp INL (end point),LSB,pvt_sf_85c_3p6v_ff,0.000714861,0.000714861
+ramp_simple,ramp INL (end point),LSB,pvt_sf_85c_3p6v_ss,0.000444345,0.000444345
+ramp_simple,ramp INL (end point),LSB,pvt_sf_85c_3p6v_typical,0.000557881,0.000557881
+ramp_simple,ramp INL (end point),LSB,pvt_ss_0c_3p0v_ff,0.000648793,0.000648793
+ramp_simple,ramp INL (end point),LSB,pvt_ss_0c_3p0v_ss,0.000401956,0.000401956
+ramp_simple,ramp INL (end point),LSB,pvt_ss_0c_3p0v_typical,0.000504775,0.000504775
+ramp_simple,ramp INL (end point),LSB,pvt_ss_0c_3p3v_ff,0.000648665,0.000648665
+ramp_simple,ramp INL (end point),LSB,pvt_ss_0c_3p3v_ss,0.000401152,0.000401152
+ramp_simple,ramp INL (end point),LSB,pvt_ss_0c_3p3v_typical,0.000505278,0.000505278
+ramp_simple,ramp INL (end point),LSB,pvt_ss_0c_3p6v_ff,0.000648477,0.000648477
+ramp_simple,ramp INL (end point),LSB,pvt_ss_0c_3p6v_ss,0.000401504,0.000401504
+ramp_simple,ramp INL (end point),LSB,pvt_ss_0c_3p6v_typical,0.000505121,0.000505121
+ramp_simple,ramp INL (end point),LSB,pvt_ss_27c_3p0v_ff,0.000668719,0.000668719
+ramp_simple,ramp INL (end point),LSB,pvt_ss_27c_3p0v_ss,0.000414413,0.000414413
+ramp_simple,ramp INL (end point),LSB,pvt_ss_27c_3p0v_typical,0.000520897,0.000520897
+ramp_simple,ramp INL (end point),LSB,pvt_ss_27c_3p3v_ff,0.000668043,0.000668043
+ramp_simple,ramp INL (end point),LSB,pvt_ss_27c_3p3v_ss,0.000414076,0.000414076
+ramp_simple,ramp INL (end point),LSB,pvt_ss_27c_3p3v_typical,0.00052113,0.00052113
+ramp_simple,ramp INL (end point),LSB,pvt_ss_27c_3p6v_ff,0.000668304,0.000668304
+ramp_simple,ramp INL (end point),LSB,pvt_ss_27c_3p6v_ss,0.000414441,0.000414441
+ramp_simple,ramp INL (end point),LSB,pvt_ss_27c_3p6v_typical,0.000521018,0.000521018
+ramp_simple,ramp INL (end point),LSB,pvt_ss_85c_3p0v_ff,0.000712657,0.000712657
+ramp_simple,ramp INL (end point),LSB,pvt_ss_85c_3p0v_ss,0.000443014,0.000443014
+ramp_simple,ramp INL (end point),LSB,pvt_ss_85c_3p0v_typical,0.000556041,0.000556041
+ramp_simple,ramp INL (end point),LSB,pvt_ss_85c_3p3v_ff,0.000712637,0.000712637
+ramp_simple,ramp INL (end point),LSB,pvt_ss_85c_3p3v_ss,0.000443332,0.000443332
+ramp_simple,ramp INL (end point),LSB,pvt_ss_85c_3p3v_typical,0.000556034,0.000556034
+ramp_simple,ramp INL (end point),LSB,pvt_ss_85c_3p6v_ff,0.000712702,0.000712702
+ramp_simple,ramp INL (end point),LSB,pvt_ss_85c_3p6v_ss,0.000443642,0.000443642
+ramp_simple,ramp INL (end point),LSB,pvt_ss_85c_3p6v_typical,0.000555993,0.000555993
+ramp_simple,ramp INL (end point),LSB,pvt_typical_0c_3p0v_ff,0.000651874,0.000651874
+ramp_simple,ramp INL (end point),LSB,pvt_typical_0c_3p0v_ss,0.000403049,0.000403049
+ramp_simple,ramp INL (end point),LSB,pvt_typical_0c_3p0v_typical,0.00050693,0.00050693
+ramp_simple,ramp INL (end point),LSB,pvt_typical_0c_3p3v_ff,0.000650897,0.000650897
+ramp_simple,ramp INL (end point),LSB,pvt_typical_0c_3p3v_ss,0.000402981,0.000402981
+ramp_simple,ramp INL (end point),LSB,pvt_typical_0c_3p3v_typical,0.000506527,0.000506527
+ramp_simple,ramp INL (end point),LSB,pvt_typical_0c_3p6v_ff,0.0006509,0.0006509
+ramp_simple,ramp INL (end point),LSB,pvt_typical_0c_3p6v_ss,0.000403019,0.000403019
+ramp_simple,ramp INL (end point),LSB,pvt_typical_0c_3p6v_typical,0.000506941,0.000506941
+ramp_simple,ramp INL (end point),LSB,pvt_typical_27c_3p0v_ff,0.000672257,0.000672257
+ramp_simple,ramp INL (end point),LSB,pvt_typical_27c_3p0v_ss,0.000415851,0.000415851
+ramp_simple,ramp INL (end point),LSB,pvt_typical_27c_3p0v_typical,0.000523441,0.000523441
+ramp_simple,ramp INL (end point),LSB,pvt_typical_27c_3p3v_ff,0.000671458,0.000671458
+ramp_simple,ramp INL (end point),LSB,pvt_typical_27c_3p3v_ss,0.0004158,0.0004158
+ramp_simple,ramp INL (end point),LSB,pvt_typical_27c_3p3v_typical,0.000523461,0.000523461
+ramp_simple,ramp INL (end point),LSB,pvt_typical_27c_3p6v_ff,0.000672579,0.000672579
+ramp_simple,ramp INL (end point),LSB,pvt_typical_27c_3p6v_ss,0.000416357,0.000416357
+ramp_simple,ramp INL (end point),LSB,pvt_typical_27c_3p6v_typical,0.000523397,0.000523397
+ramp_simple,ramp INL (end point),LSB,pvt_typical_85c_3p0v_ff,0.000716172,0.000716172
+ramp_simple,ramp INL (end point),LSB,pvt_typical_85c_3p0v_ss,0.000445335,0.000445335
+ramp_simple,ramp INL (end point),LSB,pvt_typical_85c_3p0v_typical,0.000559025,0.000559025
+ramp_simple,ramp INL (end point),LSB,pvt_typical_85c_3p3v_ff,0.000717163,0.000717163
+ramp_simple,ramp INL (end point),LSB,pvt_typical_85c_3p3v_ss,0.000445806,0.000445806
+ramp_simple,ramp INL (end point),LSB,pvt_typical_85c_3p3v_typical,0.000559598,0.000559598
+ramp_simple,ramp INL (end point),LSB,pvt_typical_85c_3p6v_ff,0.000717224,0.000717224
+ramp_simple,ramp INL (end point),LSB,pvt_typical_85c_3p6v_ss,0.000446097,0.000446097
+ramp_simple,ramp INL (end point),LSB,pvt_typical_85c_3p6v_typical,0.000559047,0.000559047
+ic_source,current error vs C V f,%,pvt_ff_0c_3p0v,1.06137,1.06137
+ic_source,current error vs C V f,%,pvt_ff_0c_3p3v,1.07325,1.07325
+ic_source,current error vs C V f,%,pvt_ff_0c_3p6v,1.07886,1.07886
+ic_source,current error vs C V f,%,pvt_ff_27c_3p0v,1.1015,1.1015
+ic_source,current error vs C V f,%,pvt_ff_27c_3p3v,1.11157,1.11157
+ic_source,current error vs C V f,%,pvt_ff_27c_3p6v,1.11734,1.11734
+ic_source,current error vs C V f,%,pvt_ff_85c_3p0v,1.12257,1.12257
+ic_source,current error vs C V f,%,pvt_ff_85c_3p3v,1.13113,1.13113
+ic_source,current error vs C V f,%,pvt_ff_85c_3p6v,1.12332,1.12332
+ic_source,current error vs C V f,%,pvt_fs_0c_3p0v,0.900792,0.900792
+ic_source,current error vs C V f,%,pvt_fs_0c_3p3v,0.917502,0.917502
+ic_source,current error vs C V f,%,pvt_fs_0c_3p6v,0.927728,0.927728
+ic_source,current error vs C V f,%,pvt_fs_27c_3p0v,0.940742,0.940742
+ic_source,current error vs C V f,%,pvt_fs_27c_3p3v,0.962625,0.962625
+ic_source,current error vs C V f,%,pvt_fs_27c_3p6v,0.971613,0.971613
+ic_source,current error vs C V f,%,pvt_fs_85c_3p0v,0.986544,0.986544
+ic_source,current error vs C V f,%,pvt_fs_85c_3p3v,1.00628,1.00628
+ic_source,current error vs C V f,%,pvt_fs_85c_3p6v,1.01718,1.01718
+ic_source,current error vs C V f,%,pvt_sf_0c_3p0v,0.860639,0.860639
+ic_source,current error vs C V f,%,pvt_sf_0c_3p3v,0.872012,0.872012
+ic_source,current error vs C V f,%,pvt_sf_0c_3p6v,0.875436,0.875436
+ic_source,current error vs C V f,%,pvt_sf_27c_3p0v,0.877185,0.877185
+ic_source,current error vs C V f,%,pvt_sf_27c_3p3v,0.890538,0.890538
+ic_source,current error vs C V f,%,pvt_sf_27c_3p6v,0.893932,0.893932
+ic_source,current error vs C V f,%,pvt_sf_85c_3p0v,0.835418,0.835418
+ic_source,current error vs C V f,%,pvt_sf_85c_3p3v,0.82964,0.82964
+ic_source,current error vs C V f,%,pvt_sf_85c_3p6v,0.803135,0.803135
+ic_source,current error vs C V f,%,pvt_ss_0c_3p0v,0.706111,0.706111
+ic_source,current error vs C V f,%,pvt_ss_0c_3p3v,0.727039,0.727039
+ic_source,current error vs C V f,%,pvt_ss_0c_3p6v,0.7483,0.7483
+ic_source,current error vs C V f,%,pvt_ss_27c_3p0v,0.732892,0.732892
+ic_source,current error vs C V f,%,pvt_ss_27c_3p3v,0.756387,0.756387
+ic_source,current error vs C V f,%,pvt_ss_27c_3p6v,0.776731,0.776731
+ic_source,current error vs C V f,%,pvt_ss_85c_3p0v,0.747382,0.747382
+ic_source,current error vs C V f,%,pvt_ss_85c_3p3v,0.764058,0.764058
+ic_source,current error vs C V f,%,pvt_ss_85c_3p6v,0.769088,0.769088
+ic_source,current error vs C V f,%,pvt_typical_0c_3p0v,0.881825,0.881825
+ic_source,current error vs C V f,%,pvt_typical_0c_3p3v,0.902644,0.902644
+ic_source,current error vs C V f,%,pvt_typical_0c_3p6v,0.911754,0.911754
+ic_source,current error vs C V f,%,pvt_typical_27c_3p0v,0.922986,0.922986
+ic_source,current error vs C V f,%,pvt_typical_27c_3p3v,0.934927,0.934927
+ic_source,current error vs C V f,%,pvt_typical_27c_3p6v,0.949754,0.949754
+ic_source,current error vs C V f,%,pvt_typical_85c_3p0v,0.93933,0.93933
+ic_source,current error vs C V f,%,pvt_typical_85c_3p3v,0.954004,0.954004
+ic_source,current error vs C V f,%,pvt_typical_85c_3p6v,0.953958,0.953958
+ic_source,worst headroom,mV,pvt_ff_0c_3p0v,163.217,163.217
+ic_source,worst headroom,mV,pvt_ff_0c_3p3v,190.159,190.159
+ic_source,worst headroom,mV,pvt_ff_0c_3p6v,216.759,216.759
+ic_source,worst headroom,mV,pvt_ff_27c_3p0v,145.77,145.77
+ic_source,worst headroom,mV,pvt_ff_27c_3p3v,171.97,171.97
+ic_source,worst headroom,mV,pvt_ff_27c_3p6v,197.806,197.806
+ic_source,worst headroom,mV,pvt_ff_85c_3p0v,112.621,112.621
+ic_source,worst headroom,mV,pvt_ff_85c_3p3v,137.594,137.594
+ic_source,worst headroom,mV,pvt_ff_85c_3p6v,162.096,162.096
+ic_source,worst headroom,mV,pvt_fs_0c_3p0v,299.184,299.184
+ic_source,worst headroom,mV,pvt_fs_0c_3p3v,338.573,338.573
+ic_source,worst headroom,mV,pvt_fs_0c_3p6v,377.566,377.566
+ic_source,worst headroom,mV,pvt_fs_27c_3p0v,276.29,276.29
+ic_source,worst headroom,mV,pvt_fs_27c_3p3v,314.464,314.464
+ic_source,worst headroom,mV,pvt_fs_27c_3p6v,352.192,352.192
+ic_source,worst headroom,mV,pvt_fs_85c_3p0v,233.855,233.855
+ic_source,worst headroom,mV,pvt_fs_85c_3p3v,269.952,269.952
+ic_source,worst headroom,mV,pvt_fs_85c_3p6v,305.563,305.563
+ic_source,worst headroom,mV,pvt_sf_0c_3p0v,292.693,292.693
+ic_source,worst headroom,mV,pvt_sf_0c_3p3v,331.539,331.539
+ic_source,worst headroom,mV,pvt_sf_0c_3p6v,317.936,317.936
+ic_source,worst headroom,mV,pvt_sf_27c_3p0v,270.214,270.214
+ic_source,worst headroom,mV,pvt_sf_27c_3p3v,307.82,307.82
+ic_source,worst headroom,mV,pvt_sf_27c_3p6v,291.369,291.369
+ic_source,worst headroom,mV,pvt_sf_85c_3p0v,228.129,228.129
+ic_source,worst headroom,mV,pvt_sf_85c_3p3v,252.949,252.949
+ic_source,worst headroom,mV,pvt_sf_85c_3p6v,228.258,228.258
+ic_source,worst headroom,mV,pvt_ss_0c_3p0v,449.315,449.315
+ic_source,worst headroom,mV,pvt_ss_0c_3p3v,436.647,436.647
+ic_source,worst headroom,mV,pvt_ss_0c_3p6v,399.143,399.143
+ic_source,worst headroom,mV,pvt_ss_27c_3p0v,420.553,420.553
+ic_source,worst headroom,mV,pvt_ss_27c_3p3v,414.082,414.082
+ic_source,worst headroom,mV,pvt_ss_27c_3p6v,377.951,377.951
+ic_source,worst headroom,mV,pvt_ss_85c_3p0v,367.783,367.783
+ic_source,worst headroom,mV,pvt_ss_85c_3p3v,357.916,357.916
+ic_source,worst headroom,mV,pvt_ss_85c_3p6v,324.195,324.195
+ic_source,worst headroom,mV,pvt_typical_0c_3p0v,295.846,295.846
+ic_source,worst headroom,mV,pvt_typical_0c_3p3v,334.998,334.998
+ic_source,worst headroom,mV,pvt_typical_0c_3p6v,373.726,373.726
+ic_source,worst headroom,mV,pvt_typical_27c_3p0v,273.253,273.253
+ic_source,worst headroom,mV,pvt_typical_27c_3p3v,311.13,311.13
+ic_source,worst headroom,mV,pvt_typical_27c_3p6v,348.617,348.617
+ic_source,worst headroom,mV,pvt_typical_85c_3p0v,231.161,231.161
+ic_source,worst headroom,mV,pvt_typical_85c_3p3v,266.974,266.974
+ic_source,worst headroom,mV,pvt_typical_85c_3p6v,302.243,302.243
+ic_source,MC current error (typical),%,draw,0.677396,0.677396
+ic_source,MC current error (typical),%,draw,1.17889,1.17889
+ic_source,MC current error (typical),%,draw,0.573576,0.573576
+ic_source,MC current error (typical),%,draw,1.28454,1.28454
+ic_source,MC current error (typical),%,draw,2.14976,2.14976
+ic_source,MC current error (typical),%,draw,0.763607,0.763607
+ic_source,MC current error (typical),%,draw,1.32764,1.32764
+ic_source,MC current error (typical),%,draw,0.976199,0.976199
+ic_source,MC current error (typical),%,draw,1.03251,1.03251
+ic_source,MC current error (typical),%,draw,0.742146,0.742146
+ic_source,MC current error (typical),%,draw,1.56848,1.56848
+ic_source,MC current error (typical),%,draw,0.581464,0.581464
+ic_source,MC current error (typical),%,draw,1.35351,1.35351
+ic_source,MC current error (typical),%,draw,1.49915,1.49915
+ic_source,MC current error (typical),%,draw,0.356582,0.356582
+ic_source,MC current error (typical),%,draw,0.409592,0.409592
+ic_source,MC current error (typical),%,draw,0.0924472,0.0924472
+ic_source,MC current error (typical),%,draw,1.78988,1.78988
+ic_source,MC current error (typical),%,draw,0.621451,0.621451
+ic_source,MC current error (typical),%,draw,0.505892,0.505892
+ic_source,MC current error (typical),%,draw,0.824688,0.824688
+ic_source,MC current error (typical),%,draw,1.66717,1.66717
+ic_source,MC current error (typical),%,draw,0.570275,0.570275
+ic_source,MC current error (typical),%,draw,1.29261,1.29261
+ic_source,MC current error (typical),%,draw,0.260466,0.260466
+ic_source,MC current error (typical),%,draw,0.973997,0.973997
+ic_source,MC current error (typical),%,draw,1.43403,1.43403
+ic_source,MC current error (typical),%,draw,1.04939,1.04939
+ic_source,MC current error (typical),%,draw,0.832208,0.832208
+ic_source,MC current error (typical),%,draw,1.08405,1.08405
+ic_source,MC current error (typical),%,draw,1.09066,1.09066
+ic_source,MC current error (typical),%,draw,1.19649,1.19649
+ic_source,MC current error (typical),%,draw,0.561653,0.561653
+ic_source,MC current error (typical),%,draw,1.36506,1.36506
+ic_source,MC current error (typical),%,draw,0.421699,0.421699
+ic_source,MC current error (typical),%,draw,0.500756,0.500756
+ic_source,MC current error (typical),%,draw,0.564772,0.564772
+ic_source,MC current error (typical),%,draw,1.109,1.109
+ic_source,MC current error (typical),%,draw,0.715549,0.715549
+ic_source,MC current error (typical),%,draw,0.274223,0.274223
+ic_source,MC current error (typical),%,draw,0.537625,0.537625
+ic_source,MC current error (typical),%,draw,1.10808,1.10808
+ic_source,MC current error (typical),%,draw,1.48631,1.48631
+ic_source,MC current error (typical),%,draw,-0.302655,-0.302655
+ic_source,MC current error (typical),%,draw,0.92759,0.92759
+ic_source,MC current error (typical),%,draw,1.08112,1.08112
+ic_source,MC current error (typical),%,draw,1.21924,1.21924
+ic_source,MC current error (typical),%,draw,1.75338,1.75338
+ic_source,MC current error (typical),%,draw,1.18549,1.18549
+ic_source,MC current error (typical),%,draw,0.597789,0.597789
+ic_source,MC current error (typical),%,draw,1.88031,1.88031
+ic_source,MC current error (typical),%,draw,-0.0511761,-0.0511761
+ic_source,MC current error (typical),%,draw,0.421332,0.421332
+ic_source,MC current error (typical),%,draw,0.911999,0.911999
+ic_source,MC current error (typical),%,draw,0.703076,0.703076
+ic_source,MC current error (typical),%,draw,0.997659,0.997659
+ic_source,MC current error (typical),%,draw,0.0884118,0.0884118
+ic_source,MC current error (typical),%,draw,1.21851,1.21851
+ic_source,MC current error (typical),%,draw,0.80341,0.80341
+ic_source,MC current error (typical),%,draw,0.745814,0.745814
+ic_source,MC current error (typical),%,draw,0.649148,0.649148
+ic_source,MC current error (typical),%,draw,1.6646,1.6646
+ic_source,MC current error (typical),%,draw,1.48998,1.48998
+ic_source,MC current error (typical),%,draw,1.08405,1.08405
+ic_source,MC current error (typical),%,draw,1.03966,1.03966
+ic_source,MC current error (typical),%,draw,1.19099,1.19099
+ic_source,MC current error (typical),%,draw,0.732607,0.732607
+ic_source,MC current error (typical),%,draw,1.09469,1.09469
+ic_source,MC current error (typical),%,draw,1.10203,1.10203
+ic_source,MC current error (typical),%,draw,0.925022,0.925022
+ic_source,MC current error (typical),%,draw,1.32599,1.32599
+ic_source,MC current error (typical),%,draw,0.446828,0.446828
+ic_source,MC current error (typical),%,draw,1.24639,1.24639
+ic_source,MC current error (typical),%,draw,0.530104,0.530104
+ic_source,MC current error (typical),%,draw,0.881,0.881
+ic_source,MC current error (typical),%,draw,1.60168,1.60168
+ic_source,MC current error (typical),%,draw,0.719584,0.719584
+ic_source,MC current error (typical),%,draw,0.460952,0.460952
+ic_source,MC current error (typical),%,draw,1.54904,1.54904
+ic_source,MC current error (typical),%,draw,0.987021,0.987021
+ic_source,MC current error (typical),%,draw,1.20585,1.20585
+ic_source,MC current error (typical),%,draw,0.69904,0.69904
+ic_source,MC current error (typical),%,draw,1.71871,1.71871
+ic_source,MC current error (typical),%,draw,0.78892,0.78892
+ic_source,MC current error (typical),%,draw,1.71523,1.71523
+ic_source,MC current error (typical),%,draw,1.1743,1.1743
+ic_source,MC current error (typical),%,draw,1.88691,1.88691
+ic_source,MC current error (typical),%,draw,0.167285,0.167285
+ic_source,MC current error (typical),%,draw,1.49163,1.49163
+ic_source,MC current error (typical),%,draw,1.41973,1.41973
+ic_source,MC current error (typical),%,draw,0.894207,0.894207
+ic_source,MC current error (typical),%,draw,0.613196,0.613196
+ic_source,MC current error (typical),%,draw,1.06534,1.06534
+ic_source,MC current error (typical),%,draw,1.0204,1.0204
+ic_source,MC current error (typical),%,draw,0.086761,0.086761
+ic_source,MC current error (typical),%,draw,0.43142,0.43142
+ic_source,MC current error (typical),%,draw,1.05929,1.05929
+ic_source,MC current error (typical),%,draw,1.16494,1.16494
+ic_source,MC current error (typical),%,draw,0.622001,0.622001
+ic_source,MC current error (typical),%,draw,1.65708,1.65708

@@ -1,0 +1,4 @@
+corner,temp,vdd,rcorner,t_active_ns,t_quiet_ns,shift_lsb,pb0_delta_max_mv,pb0_pp_active_mv,pb0_pp_quiet_mv,nb_pp_active_mv
+typical,27.0,3.3,res_typical,2407.4,2407.39,0.0002,0.0,0.01,0.01,0.0
+ss,85.0,3.0,res_ss,2385.01,2385.02,-0.0002,0.0,0.0,0.0,0.0
+ff,0.0,3.6,res_ff,2412.52,2412.52,0.0,0.0,0.01,0.01,0.0

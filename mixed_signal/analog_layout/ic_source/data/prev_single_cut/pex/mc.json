@@ -1,0 +1,16 @@
+{
+  "mc_draws": 100,
+  "mc_i_err_mean_pct": 4.505031,
+  "mc_i_sigma_pct": 0.48686974399647376,
+  "mc_i_3sigma_pct": 1.4606092319894213,
+  "mc_i_err_min_pct": 3.20795,
+  "mc_i_err_max_pct": 5.71045,
+  "mc_t_start_median_us": 25.087000000000003,
+  "mc_t_start_p90_us": 31.7496,
+  "mc_t_start_p99_us": 38.86196000000007,
+  "mc_t_start_max_us": 50.936,
+  "vref_err_sigma": 0.0,
+  "loop_err_sigma": 0.34305594689938007,
+  "mirror_err_sigma": 0.27722769187902613,
+  "sc_err_sigma": 0.01152970384299057
+}

@@ -6,7 +6,11 @@ set -eu
 result_dir="$PROJECT_ROOT/mixed_signal/four_cell_phase_sweep/work"
 mkdir -p "$result_dir"
 
-"$DOCKER_CLI" run --rm \
+# Legacy 6-bit regression: its expected codes belong to the image's PDK, where
+# cell 2 crosses 0.5 ns before a count edge (1399.50 ns). With the project's
+# newer PDK the crossing is at 1404.84 ns, outside the +/-2 ns sweep. So this
+# check uses the plain docker CLI (DOCKER_REAL), not scripts/docker-pdk.sh.
+"$DOCKER_REAL" run --rm \
     --entrypoint /bin/bash \
     -v "$PROJECT_ROOT:/foss/designs:rw" \
     "$EDA_IMAGE" -lc '

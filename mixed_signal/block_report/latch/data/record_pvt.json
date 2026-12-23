@@ -1,0 +1,34 @@
+{
+ "run": "runs/latch/20261113T181831Z",
+ "pass": true,
+ "n_pass": 10,
+ "n_fail": 0,
+ "metrics": {
+  "meas_pvt_tcq_max_ns": 0.671597,
+  "meas_pvt_tcq_min_ns": 0.391679,
+  "meas_pvt_qfall_max_ns": 0.272934,
+  "meas_pvt_ap_tcq_max_ns": 1.49204,
+  "meas_pvt_ap_qfall_max_ns": 0.326239,
+  "meas_pvt_tau_max_ps": 34.2786,
+  "meas_pvt_tau_min_ps": 17.7703,
+  "meas_pvt_power_max_uw": 9.49216,
+  "meas_pvt_power_min_uw": 4.26099,
+  "meas_pvt_leak_max_na": 8.68527
+ },
+ "checks": [
+  "PASS: pvt (45 cells): every drive and aperture run completed (2025 aperture runs)",
+  "PASS: pvt (45 cells): drive: q moves once at each of the 4 sampling edges, static levels within 1.0 V of the rails",
+  "PASS: pvt (45 cells): load on dout <= 10 fF: max 3.70 fF (ss_85_3p6)",
+  "PASS: pvt (45 cells): clock-to-q (fall) <= 20 ns: 0.392 (ff_0_3p6) .. 0.672 ns (ss_85_3)",
+  "PASS: pvt (45 cells): q 90-10 % fall into 50 fF <= 2.15 ns: max 0.273 ns (ss_85_3), no buffer",
+  "PASS: pvt (45 cells): aperture: a clean boundary between the two sampling edges at every cell",
+  "PASS: pvt (45 cells): aperture: q falls exactly once and never rises in all 2025 runs (to 1 fs from the boundary)",
+  "PASS: pvt (45 cells): aperture: no dip towards VDD/2 + 0.3 V before the fall",
+  "PASS: pvt (45 cells): aperture: q stays below VDD/2 - 0.3 V after its fall",
+  "PASS: pvt (45 cells): aperture: q crosses VDD/2 < 75 ns after the deciding edge: slowest 1.492 ns (ss_85_3)"
+ ],
+ "reports": [
+  "REPORT: pvt: clocked power 4.26 (ss_0_3) .. 9.49 uW (ff_0_3p6), the larger of d high / d low; leakage max 8.69 nA (ff_85_3p6)",
+  "REPORT: pvt: resolution time constant tau 17.8 (ff_0_3p6) .. 34.3 ps (ss_85_3); slowest clock-to-q at the boundary 1.492 ns (ss_85_3)"
+ ]
+}

@@ -1,0 +1,25 @@
+[INFO] Final PATH variable: /headless/.local/bin:/foss/tools/bin:/foss/tools/sak:/usr/local/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/foss/tools/kactus2:/foss/tools/klayout:/foss/tools/osic-multitool
+[INFO] Final PYTHONPATH variable: /headless/.local/lib/python3.12/site-packages:/usr/lib/python312.zip:/usr/lib/python3.12:/usr/lib/python3.12/lib-dynload:/usr/local/lib/python3.12/dist-packages:/usr/lib/python3/dist-packages:/foss/tools/ngspyce/local/lib/python3.12/dist-packages:/foss/tools/openems/local/lib/python3.12/dist-packages:/foss/tools/pyopus/local/lib/python3.12/dist-packages:/foss/tools/yosys/share/yosys/python3:/foss/tools/klayout/pymod:/foss/tools/vacask/lib/vacask/python
+image PDK: open_pdks f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7
+newpdk: open_pdks 792ef67037d74c8c51811eab3ce23cf793491296
+old fox_sub: .model fox_sub c + cox=8.85e-05 
+new fox_sub: .model fox_sub c cj=8.85e-05
+ngspice: ** ngspice-46 : Circuit level simulation program
+== cox_cj
+RESULT c_cox_F 8.85E-15
+RESULT c_cj_F 8.85E-15
+RESULT c_nomodelcoef_F 0
+== res old
+RESULT r_ppolyf_u_3k_1x20_ohm 63278.8
+RESULT r_ppolyf_u_3k_1x64.98_ohm 204125
+RESULT r_ppolyf_u_1x10.73_ohm 4083.57
+RESULT csub_ppolyf_u_3k_1x20_F 8.52945E-16
+RESULT csub_ppolyf_u_3k_1x64.98_F 2.7535E-15
+RESULT csub_ppolyf_u_1x10.73_F 4.50687E-16
+== res new
+RESULT r_ppolyf_u_3k_1x20_ohm 63278.8
+RESULT r_ppolyf_u_3k_1x64.98_ohm 204125
+RESULT r_ppolyf_u_1x10.73_ohm 4083.57
+RESULT csub_ppolyf_u_3k_1x20_F 8.52945E-16
+RESULT csub_ppolyf_u_3k_1x64.98_F 2.7535E-15
+RESULT csub_ppolyf_u_1x10.73_F 4.50687E-16

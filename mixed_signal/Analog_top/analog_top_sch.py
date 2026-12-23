@@ -1,6 +1,6 @@
 """Write the xschem views of the analog macro: four cells whose comparator
-(comparator_d = ../comparator, the sized core's ten devices + one output
-inverter, plus its bias diode) senses the floating plate bot on inp and vref
+(comparator_d = ../comparator, a PMOS 5T OTA + three skewed inverters, ADR 0033,
+plus its bias diode) senses the floating plate bot on inp and vref
 on inn, so dout FALLS at the decision; the sampling sequencer ../sample_seq
 (ADR 0027) makes the switch controls. These views are the SOURCE of the
 macro netlist: schematic.sh netlists analog_top.sch hierarchically and writes
@@ -19,7 +19,7 @@ every cell's vref pin (S2 level and comparator reference). The cells, the
 bias and the references are v5's (every analog block inside, no block behind
 a wrapper):
 
-  comparator_d.sch / .sym  the comparator WITH its pbias diode, flat: the twelve
+  comparator_d.sch / .sym  the comparator WITH its pbias diode, flat: the eleven
                            devices of ../comparator/comparator.sch
                            (copied from that drawing, positions and S/D
                            geometry as drawn) plus XREFP (pfet 1 / 0.28 um
@@ -448,10 +448,10 @@ def cmp_sheet():
     and wire as drawn there, the device current markers at the macro's bias
     (intent.py -> ../comparator/intent.py); pbias -> ibias (port); the
     no-connect ports clk / nbias removed; XREFP added in the PDK symbol format
-    the other twelve devices use (so it carries the same S/D geometry
+    the other eleven devices use (so it carries the same S/D geometry
     template)."""
     out, ndrop, nmark = [], 0, 0
-    # only the devices comparator.sch draws a marker for (XBUF6: none, 0 uA)
+    # only the devices comparator.sch draws a marker for (XINV2P / XINV3N: none, 0 uA)
     xy2dev = {xy: d for d, xy in INT.CMP.MARKER_XY.items() if INT.CMP.drawn(d)}
     for ch in chunks(SRC_CMP):
         if ch.startswith("C {devices/ipin.sym}") and re.search(r"lab=(clk|nbias)\}", ch):

@@ -1,0 +1,296 @@
+{
+  "gds_sha256": "bf9fbbf27081d2bb",
+  "kpex_5lm_lvs": "match",
+  "mim_m4m5_dedup_ff": {
+    "avss_tap": 18.575,
+    "avss_vrlo": 65.575
+  },
+  "mos_real": 11,
+  "mos_dummies": 9,
+  "mos_fingers_total": 64,
+  "res_real": 55,
+  "res_dummies": 5,
+  "klayout_vs_magic_sd_max_dev": 0.0,
+  "stray_nets": [],
+  "total_wiring_c_magic_ff": 150.609,
+  "total_wiring_c_kpex_ff": 96.6,
+  "rdiv_distributed_c_magic_ff": 32.295,
+  "rdiv_distributed_c_kpex_ff": 17.119,
+  "by_net_magic_ff": {
+    "vrlo": 34.3236,
+    "tap": 21.45,
+    "g": 17.1987,
+    "d1": 14.5553,
+    "ts": 7.7462,
+    "pb": 7.3797,
+    "ib": 2.8336
+  },
+  "by_net_kpex_ff": {
+    "vrlo": 30.2354,
+    "tap": 15.429,
+    "g": 11.5161,
+    "d1": 12.0878,
+    "ts": 7.6219,
+    "pb": 5.0875,
+    "ib": 2.261
+  },
+  "by_net_kpex_poly_ff": {
+    "vrlo": 101.2427,
+    "tap": 39.1924,
+    "g": 21.9847,
+    "d1": 17.2957,
+    "ts": 8.1272,
+    "pb": 10.0047,
+    "ib": 3.3806
+  },
+  "key_pairs": {
+    "avss_vrlo": {
+      "magic_ff": 20.5288,
+      "kpex_ff": 23.1686
+    },
+    "avss_tap": {
+      "magic_ff": 14.2125,
+      "kpex_ff": 11.9858
+    },
+    "avss_g": {
+      "magic_ff": 8.382,
+      "kpex_ff": 4.8169
+    },
+    "avss_d1": {
+      "magic_ff": 7.3689,
+      "kpex_ff": 6.1729
+    },
+    "avdd_ts": {
+      "magic_ff": 0.4317,
+      "kpex_ff": 0.2599
+    },
+    "avdd_pb": {
+      "magic_ff": 3.8025,
+      "kpex_ff": 1.1968
+    },
+    "avdd_tap": {
+      "magic_ff": 2.9769,
+      "kpex_ff": 0.8514
+    },
+    "avdd_vrlo": {
+      "magic_ff": 5.2032,
+      "kpex_ff": 2.8291
+    },
+    "g_vrlo": {
+      "magic_ff": 2.7845,
+      "kpex_ff": 1.8816
+    },
+    "tap_vrlo": {
+      "magic_ff": 1.0348,
+      "kpex_ff": 0.2977
+    },
+    "d1_g": {
+      "magic_ff": 1.8438,
+      "kpex_ff": 1.4388
+    },
+    "d1_ts": {
+      "magic_ff": 2.5337,
+      "kpex_ff": 2.4636
+    },
+    "g_ts": {
+      "magic_ff": 2.6772,
+      "kpex_ff": 2.6135
+    },
+    "avss_ib": {
+      "magic_ff": 2.0617,
+      "kpex_ff": 1.6862
+    },
+    "avss_pb": {
+      "magic_ff": 1.3958,
+      "kpex_ff": 2.3907
+    }
+  },
+  "kpex_rdb_kind_ff": {
+    "vrlo": {
+      "overlap": 66.992,
+      "fringe": 13.603,
+      "sidewall": 15.108
+    },
+    "tap": {
+      "overlap": 19.35,
+      "fringe": 7.985,
+      "sidewall": 6.558
+    },
+    "g": {
+      "overlap": 0.822,
+      "fringe": 3.835,
+      "sidewall": 6.719
+    },
+    "d1": {
+      "overlap": 0.782,
+      "fringe": 4.257,
+      "sidewall": 6.966
+    },
+    "ts": {
+      "overlap": 0.438,
+      "fringe": 1.615,
+      "sidewall": 5.5
+    },
+    "pb": {
+      "overlap": 0.267,
+      "fringe": 2.136,
+      "sidewall": 2.641
+    },
+    "ib": {
+      "overlap": 0.13,
+      "fringe": 1.093,
+      "sidewall": 1.014
+    }
+  },
+  "mos_geometry": {
+    "XMBN": {
+      "model": "nfet_03v3",
+      "L_um": 1.0,
+      "W_um": 1.0,
+      "nf": 1,
+      "ad_p": 0.26,
+      "as_p": 0.26,
+      "pd_u": 1.52,
+      "ps_u": 1.52,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XMBN2": {
+      "model": "nfet_03v3",
+      "L_um": 1.0,
+      "W_um": 1.0,
+      "nf": 1,
+      "ad_p": 0.26,
+      "as_p": 0.26,
+      "pd_u": 1.52,
+      "ps_u": 1.52,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XMBP": {
+      "model": "pfet_03v3",
+      "L_um": 1.0,
+      "W_um": 2.0,
+      "nf": 1,
+      "ad_p": 0.52,
+      "as_p": 0.52,
+      "pd_u": 2.52,
+      "ps_u": 2.52,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XMT": {
+      "model": "pfet_03v3",
+      "L_um": 1.0,
+      "W_um": 4.0,
+      "nf": 2,
+      "ad_p": 1.04,
+      "as_p": 1.04,
+      "pd_u": 5.04,
+      "ps_u": 5.04,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XMK": {
+      "model": "pfet_03v3",
+      "L_um": 1.0,
+      "W_um": 6.0,
+      "nf": 3,
+      "ad_p": 1.56,
+      "as_p": 1.56,
+      "pd_u": 7.56,
+      "ps_u": 7.56,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM1": {
+      "model": "pfet_03v3",
+      "L_um": 0.5,
+      "W_um": 14.0,
+      "nf": 7,
+      "ad_p": 3.64,
+      "as_p": 3.64,
+      "pd_u": 17.64,
+      "ps_u": 17.64,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM2": {
+      "model": "pfet_03v3",
+      "L_um": 0.5,
+      "W_um": 14.0,
+      "nf": 7,
+      "ad_p": 3.64,
+      "as_p": 3.64,
+      "pd_u": 17.64,
+      "ps_u": 17.64,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM3": {
+      "model": "nfet_03v3",
+      "L_um": 1.0,
+      "W_um": 6.0,
+      "nf": 6,
+      "ad_p": 1.56,
+      "as_p": 1.56,
+      "pd_u": 9.12,
+      "ps_u": 9.12,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM4": {
+      "model": "nfet_03v3",
+      "L_um": 1.0,
+      "W_um": 4.0,
+      "nf": 4,
+      "ad_p": 1.04,
+      "as_p": 1.04,
+      "pd_u": 6.08,
+      "ps_u": 6.08,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM5": {
+      "model": "nfet_03v3",
+      "L_um": 1.0,
+      "W_um": 2.0,
+      "nf": 2,
+      "ad_p": 0.52,
+      "as_p": 0.52,
+      "pd_u": 3.04,
+      "ps_u": 3.04,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XMS": {
+      "model": "nfet_03v3",
+      "L_um": 1.0,
+      "W_um": 18.0,
+      "nf": 18,
+      "ad_p": 4.68,
+      "as_p": 4.68,
+      "pd_u": 27.36,
+      "ps_u": 27.36,
+      "magic_sd_diff_pct": 0.0
+    }
+  },
+  "rc_geometric_bound": {
+    "r_vrlo_dump_ohm": 13.11,
+    "ir_dump_1ma_mv": 13.11,
+    "r_tap_ohm": 21.87,
+    "r_tap_pct": 0.00567,
+    "r_ota_ohm": 63.94,
+    "tau_g_ps": 1.1,
+    "tau_d1_ps": 0.931,
+    "r_sup_ohm": 11.16,
+    "ir_sup_15ua_uv": 167.4
+  },
+  "rc_magic_extresist": {
+    "signal_nets_split": [],
+    "by_net": {
+      "avdd": {
+        "count": 29,
+        "min_ohm": 0.996,
+        "max_ohm": 104.61,
+        "sum_ohm": 1581.95
+      },
+      "avss": {
+        "count": 100,
+        "min_ohm": 0.029,
+        "max_ohm": 18939.6,
+        "sum_ohm": 31194.0
+      }
+    }
+  }
+}

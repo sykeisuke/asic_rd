@@ -65,7 +65,7 @@ import subprocess
 import sys
 import tempfile
 
-PDK_SPICE = "/foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.spice"
+PDK_SPICE = (os.environ.get("CT_PDK_ROOT") or "/foss/pdks") + "/gf180mcuD/libs.tech/ngspice/sm141064.spice"   # CT_PDK_ROOT: cell_trannoise/ct.sh
 SECTION = {"typical": "t", "ff": "f", "ss": "s", "fs": "fs", "sf": "sf"}
 DEVICES = (("nfet_03v3", "nmos", 1), ("pfet_03v3", "pmos", -1))
 NUM = re.compile(r"^[-+]?(\d+\.?\d*|\.\d+)([eE][-+]?\d+)?$")

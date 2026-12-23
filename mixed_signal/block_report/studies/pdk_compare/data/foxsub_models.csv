@@ -1,0 +1,19 @@
+file,subckt,old,new
+sm141064.ngspice,npolyf_u,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.ngspice,ppolyf_u,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.ngspice,npolyf_s,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.ngspice,ppolyf_s,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.ngspice,ppolyf_u_1k,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.ngspice,ppolyf_u_2k,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.ngspice,ppolyf_u_1k_6p0,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.ngspice,ppolyf_u_2k_6p0,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.ngspice,ppolyf_u_3k,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.spice,npolyf_u,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.spice,ppolyf_u,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.spice,npolyf_s,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.spice,ppolyf_s,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.spice,ppolyf_u_1k,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.spice,ppolyf_u_2k,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.spice,ppolyf_u_1k_6p0,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.spice,ppolyf_u_2k_6p0,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05
+sm141064.spice,ppolyf_u_3k,.model fox_sub c + cox=8.85e-05,.model fox_sub c cj=8.85e-05

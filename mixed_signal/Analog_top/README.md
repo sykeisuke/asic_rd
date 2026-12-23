@@ -1,6 +1,58 @@
 # Analog_top: the analog macro
 
-## Current design (since 2026-11-17): the comparator with the plate on inp
+## Current design, v9 (since 2026-11-29): the skewed-inverter comparator (ADR 0033)
+
+`comparator_d` is `../comparator` (cell `comparator`, designed as `comp_swap`)
++ the bias diode XREFP: the same PMOS 5T OTA as v8, followed by three plain
+skewed inverters XINV1..3 (outa -> outb -> outc -> dout) instead of v8's
+starved inverter (XBST, XBUF1 / XBUF2) and two inverters (XBUF3..6). The
+plate stays on `inp`, `vref` on `inn`; `dout` falls once at the decision, so
+the latch and Gray capture are unchanged. Everything else is v8's. v8 is
+archived in `../Analog_top_bkp/Analog_top_v8`; its netlist and functional
+record are `data/prev_ref/`.
+
+`check_equiv.py` (v8 -> v9): ports equal; 433 leaf devices = v8's 437 - 28
+(xbst, xbuf1..6 per cell) + 24 (xinv1n/p, xinv2n/p, xinv3n/p per cell); every
+other device and parameter kept; the new chain wired outa -> outb -> outc ->
+dout on the OTA's supplies; all 341 nets outside the chain matched, no rename.
+
+Records: `runs/analog-top/20261130T034858Z` (89/89, typical; after
+`REGEN=1 ... PHASES=schematic`, `runs/analog-top/20261130T034842Z`, 36/36),
+`runs/analog-top-pvt/20261130T083549Z` (45 cells).
+
+| Quantity | v8 | v9 |
+| --- | --- | --- |
+| Codes for 16.5 / 80.5 / 160.5 / 240.5 LSB | 17 / 80 / 159 / 238 | **16 / 79 / 158 / 237** |
+| Transfer residual (gated <= 0.5 LSB) | 0.053 LSB | 0.058 LSB |
+| Trip-count gain error / offset | -1.535 % / +0.697 LSB | -1.530 % / +0.154 LSB |
+| Decision relative to the plate crossing (cells 0..3, 3.25 uA) | +10.43..+10.46 ns | **-17.85..-17.94 ns** (the cell trips ~2 mV below VREF) |
+| Analog crossing vs v8 | | +0.024..+0.040 LSB |
+| Plate error spread (gated <= 0.25 LSB) | 0.041 LSB | 0.043 LSB |
+| Armed margin at TR | 92.7 mV | 92.7 mV |
+| Bottom plate max (cell 0) | 3.038 V | 3.038 V |
+| Power over the ramp: AVDD + DVDD | 716.7 + 60.4 uW | 717.0 + 60.4 uW |
+| Tracking power, AVDD (cells) | 1466.4 uW (1138.3) | **1068.5 uW (740.4)** |
+| PVT, 45 cells | (11 cells) functional PASS, plate 3.333 V | functional PASS at 45/45; codes -1..+1 of typical; plate 3.335 V (sf/85/3.6), > 3.3 V at all 15 cells at 3.6 V |
+
+Reading:
+
+- **The code shift is the comparator's systematic offset, a pedestal.** The
+  new cell's INV1 trips where the OTA output crosses V_GS of its load, which
+  the bench shows as -2.4..+2.1 mV over PVT (`../comparator/README.md`). In
+  the macro the decision comes 17.9 ns before the plate reaches VREF at
+  typical, the same for the four cells within 0.09 ns, and 1.7-69 ns early
+  over PVT. Codes move -0.54 LSB at typical and -1..+1 over PVT;
+  per-cell pedestal calibration (ADR 0013) removes it, but it moves with
+  temperature by about 1 LSB from 0 to 85 C.
+- **Tracking power falls 398 uW** (no starved inverter; each cell's INV1
+  draws its 23 uA crowbar at the balance point). Ramp-window power is
+  unchanged.
+- **Over-voltage is unchanged.** The plate's maximum is set by the ramp's end
+  (count 259) and alpha, not the comparator: 3.038 V at typical in both,
+  3.333 V at ss/0/3.6 in both. The new 45-cell record puts every 3.6 V cell
+  over 3.3 V (worst 3.335 V); open, as for v8.
+
+## v8 (2026-11-17): the comparator with the plate on inp (superseded)
 
 `comparator_d` is `../comparator` (cell `comparator`) + the bias diode XREFP:
 the sized core's ten devices (`comparator_core`) plus one output inverter (XBUF5 / XBUF6,
@@ -65,9 +117,8 @@ Reading:
   turns its own tail off (cell 0 10.7 uW, v7 107 uW). Tracking power is
   unchanged (1466 uW AVDD).
 
-Open for v8: PVT (`analog-top-pvt`), mismatch, the consumers (cell_trannoise, the comparator
-layouts and their PEX, whose LVS reference is this netlist's 11-device v7
-`comparator_d`).
+(v8 was superseded on 2026-11-29 by v9 above; its 12-device comparator is
+in `../comparator_bkp/comparator_12dev`.)
 
 ## v7 (2026-11-01)
 
@@ -87,7 +138,7 @@ after S0 (>= 1.51 x the cell's four-inverter delay, no 10/90 overlap); the
 `sequencer` gate checks exactly that. Codes unchanged, 17 / 81 / 160 / 239:
 `runs/analog-top/20261116T085301Z` (86/86, `./scripts/sim.sh analog-top
 REGEN=1`). The table below is the v7 record of 2026-11-01 (ADR 0027
-sequencer). The macro before
+sequencer); the full history is in `VERIFICATION.md`. The macro before
 ADR 0031 is in `../Analog_top_bkp/Analog_top_v7/` (local).
 
 ## v7: what changed against v6

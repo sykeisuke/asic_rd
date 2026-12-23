@@ -1,0 +1,54 @@
+{
+ "run": "runs/analog-top/20261217T014027Z",
+ "pass": true,
+ "n_pass": 90,
+ "n_fail": 0,
+ "lines": [
+  "PASS: sequencer: in the macro, S2 -> S0 -> S1 gaps >= 1.00 x the cell's four-inverter delay (min 0.258 ns = 1.51 x, delay <= 0.171 ns), no overlap at 10/90 % (min clearance 0.200 ns), S2 opens 0.759 ns at most after its clock edge (<= 2 ns), cells 50 ns apart within 0.0083 ns (<= 0.05), S0 open 18.86 ns before vin moves",
+  "REPORT: sequencer cell 0: S2 opens +0.759 ns after TS0, S0 0.386 ns later, S1 0.258 ns after S0; four-inverter delay 0.171 ns; 10/90 clearance 0.300 / 0.200 ns",
+  "REPORT: sequencer cell 1: S2 opens +0.759 ns after TS1, S0 0.386 ns later, S1 0.258 ns after S0; four-inverter delay 0.171 ns; 10/90 clearance 0.300 / 0.200 ns",
+  "REPORT: sequencer cell 2: S2 opens +0.759 ns after TS2, S0 0.386 ns later, S1 0.258 ns after S0; four-inverter delay 0.171 ns; 10/90 clearance 0.300 / 0.200 ns",
+  "REPORT: sequencer cell 3: S2 opens +0.751 ns after TS3, S0 0.386 ns later, S1 0.258 ns after S0; four-inverter delay 0.170 ns; 10/90 clearance 0.300 / 0.200 ns"
+ ],
+ "cells": [
+  {
+   "ap": 0.758923,
+   "g20": 0.385971,
+   "g01": 0.257607,
+   "t4": 0.170603,
+   "sp": null
+  },
+  {
+   "ap": 0.758967,
+   "g20": 0.385907,
+   "g01": 0.257982,
+   "t4": 0.170537,
+   "sp": 50.0
+  },
+  {
+   "ap": 0.758967,
+   "g20": 0.385782,
+   "g01": 0.257903,
+   "t4": 0.170537,
+   "sp": 50.0
+  },
+  {
+   "ap": 0.750687,
+   "g20": 0.385559,
+   "g01": 0.25774400000000003,
+   "t4": 0.170466,
+   "sp": 49.9917
+  }
+ ],
+ "clr20_min_ns": 0.3,
+ "clr01_min_ns": 0.2,
+ "spacing_err_max_ns": 0.00829999999999842,
+ "pvt": {
+  "run": "runs/analog-top-pvt/20261130T083549Z",
+  "pass": false,
+  "n_pass": 7,
+  "n_fail": 2,
+  "seq_line": "PASS: pvt sequencer: smallest S2 -> S0 / S0 -> S1 gap 1.47 x the cell's four-inverter delay >= 1 (worst sf_85_3.0); smallest gap 0.193 ns (ff_0_3.6); 10/90 clearance in the functional gate (ADR 0031)",
+  "worst_gap_ns": 0.192951
+ }
+}

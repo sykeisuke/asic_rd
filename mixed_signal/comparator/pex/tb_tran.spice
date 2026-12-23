@@ -1,0 +1,50 @@
+* TB_TRAN -- comparator_d (skewed-inverter comparator + XREFP) in the cell's charge
+* path, plate names as in Analog_top: the 54.52 fF MIM, its floating plate
+* bot (MIM terminal 1, = inp) reset to VREF = VDD/2 by an ideal S2 opening at
+* TS, the driven plate top at VIN, moved to VR_LO at TCONN and ramped at the
+* 8-bit slope from TR (ADR 0025 grid: LSB 6.701613 mV, VR_LO = 7/55 VDD,
+* 50 ns count); inn = VREF; dout into 10 fF. bot rises; dout falls once.
+* sim.py reads the CSV: delay from bot crossing the static trip, code offset
+* against the ideal crossing, dout fall, alpha, kick, power.
+* TEMPLATE: sim.py replaces DUT CORNER MIMCORNER VDD TEMP IB LEVEL TRAMP TSTOP.
+.include /foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice @CORNER@
+.lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_@MIMCORNER@
+.include @DUT@
+
+.param VDD=@VDD@
+.temp @TEMP@
+.param IB=@IB@
+.param LSB=6.701613m
+.param TCOUNT=50n
+.param SLOPE='LSB/TCOUNT'
+.param VR_LO='7/55*VDD'
+.param VIN='VR_LO+@LEVEL@*LSB'
+.param TS=300n
+.param TCONN=310n
+.param TR=400n
+.param TEDGE=100p
+
+.options savecurrents reltol=1e-4 gmin=1e-15
+
+VDD_SOURCE vdd 0 {VDD}
+IBIAS ibias 0 {IB}
+VVREF vref 0 {VDD/2}
+VTOP top 0 PWL(0 {VIN} {TCONN} {VIN} {TCONN+TEDGE} {VR_LO} {TR} {VR_LO} {TR+@TRAMP@} {VR_LO+@TRAMP@*SLOPE})
+VS2 s2 0 PWL(0 1 {TS} 1 {TS+TEDGE} 0)
+S2 vref bot s2 0 swideal
+.model swideal sw vt=0.5 vh=0.1 ron=100 roff=1e16
+XCS bot top cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+RLKB bot 0 1e15
+CLOAD dout 0 10f
+XDUT bot vref ibias dout vdd 0 comparator_d
+
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=9
+tran 0.05n @TSTOP@ 0 0.25n
+wrdata tran.csv v(bot) v(top) v(dout) v(xdut.outa) i(VDD_SOURCE)
+quit
+.endc
+.end

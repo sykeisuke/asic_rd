@@ -331,7 +331,7 @@ def latch():
 
 # ------------------------------------------------------------- comparator
 def comparator_d():
-    s = Sym("comparator_d: comparator (12 devices) with its own pbias PMOS diode XREFP, drawn flat in "
+    s = Sym("comparator_d: comparator (11 devices) with its own pbias PMOS diode XREFP, drawn flat in "
             "comparator_d.sch; ibias is a CURRENT input (bias_gen_s sinks icmp_k from it). "
             "Pins: inp inn ibias dout vdd vss. dout falls when inp rises through inn", "XCMP")
     s.poly([(-100, -100), (100, 0), (-100, 100), (-100, -100)])

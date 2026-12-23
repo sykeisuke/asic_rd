@@ -10,22 +10,16 @@ against it before each run (`inputs_manifest_ok = 1`).
 | Sub-folder | What | Copied from | Made by |
 | --- | --- | --- | --- |
 | `digital/` | hardened digital top `asic_digital_top`: GDS, LEF, gate netlist, its SDC, its own metrics and render | `digital/asic_digital_top/physical/final_views/` (+ `physical/physical.sdc`) | `make digital-physical` (LibreLane RTL-to-GDS, `gf180mcu_as_sc_mcu7t3v3`; record `runs/digital-physical/20261023T095022Z`: DRC 0, LVS 0, setup/hold 0) |
-| `analog/` | analog top `wsa_analog_top`: GDS + pin contract (`*.pins.csv`: name, direction, use, status) | `mixed_signal/top_placement/work/macros/wsa_analog_top/` | `mixed_signal/top_placement/analog_macro.py` |
+| `analog/` | analog top `wsa_analog_top`: GDS + pin contract (`*.pins.csv`: name, direction, use, status) | `mixed_signal/analog_layout/Analog_top/build/gds/` | `./scripts/sim.sh analog-top-layout` |
 | `template/` | wafer.space template files: 1x0p5 slot (die, core, pad order), the template's Chip-flow config, PDN script, SDC, render layer colours, top-level Verilog, and the five provider ID cells (`ip/`: QR code, shuttle ID, project ID, marker, logo) | `github.com/wafer-space/gf180mcu-project-template` at `0de7e394337a1f7f5303ac7a3681bf2481b58176` (`COMMIT`; the pin is `config/wafer_space_run3.mk`) | wafer.space (Apache-2.0, `template/LICENSE`) |
 
-## The analog GDS is a placeholder
+## The analog GDS
 
-No `Analog_top` block has layout yet. `wsa_analog_top.gds` comes from the
-generator that `mixed_signal/top_placement` uses. It draws only these:
-
-- the outline (PR boundary on 0/0);
-- the 30 pins of the interface contract;
-- the AVDD/AVSS rings and the bus channel;
-- the ten MIM capacitors that meet the MIM rules.
-
-It has **no transistors and no resistors**. Everything this flow proves
-about the analog macro (KLayout DRC 0, chip LVS) proves the integration,
-not the analog design. When real analog layout exists, replace it:
+`wsa_analog_top.gds` is the wired analog macro of
+`mixed_signal/analog_layout/Analog_top` (record
+`runs/analog-top-layout/20261217T175304Z`: DRC 0, antenna 0, LVS match), with
+its 19-pin contract. Seven of the pins are test-access stubs with no circuit
+behind them (`../README.md`). To replace it:
 
 ```sh
 ANALOG_GDS=/path/analog_top.gds ANALOG_PINS=/path/analog_top.pins.csv \

@@ -1,0 +1,40 @@
+REPORT: grid (ADR 0025) LSB (mV) size_lsb_mv = 6.702
+REPORT: codes over the 0.5-2.0 V window size_window_codes = 223.8
+REPORT: R1 unit MIMs in the ramp capacitor size_n_ramp_units = 73
+PASS: R3 [D] the source at its slowest (2.0 % [A]) on the design slope stays at or above the grid's 0.982 (margin left for the cell, %): size_slow_margin_cell_pct = 0.07067 >= 0
+REPORT: R4 sensed-node maximum VREF + alpha (top - 0.5 V) at the end of the ramp, 3.0 V allocation, 3.3 V devices (V) size_node_max_v = 3.09
+PASS: R8a [A] I x Ron of the reset switch at 1.1x current, ss/85/3.0 (LSB): size_rst_drop_worst_lsb = 0.4419 <= 0.5
+PASS: R8b [D] reset time constant, ss/85/3.0 (ns): size_rst_tau_worst_ns = 20.03 <= 30
+REPORT: R1 the ramp current the I/C source must deliver (uA) size_i_ramp_ua = 0.5452
+REPORT: ... at the MIM ss corner (uA) size_src_i_at_mim_ss_ua = 0.5997
+REPORT: ... at the MIM ff corner (uA) size_src_i_at_mim_ff_ua = 0.4907
+REPORT: R6 the source's output resistance for a 0.05 LSB bow (Gohm) size_src_rout_for_0p05lsb_gohm = 2.038
+REPORT: ... for 0.15 LSB (Gohm) size_src_rout_for_0p15lsb_gohm = 0.6792
+REPORT: R12 reset kT/C on the ramp (LSB) size_ktc_reset_lsb = 0.004769
+REPORT: R6 the switch's junction C(V) (LSB) size_rst_junction_inl_est_lsb = 0.0008283
+PASS: every four-cell macro run converted (0 missing of 56)
+PASS: 32-level transfer on the real ramp monotonic: adc4_coarse_real_monotonic = 1 >= 1
+REPORT: err spread over the 32 coarse levels, raw (LSB; gain not removed) adc4_coarse_real_err_spread_lsb = 3.771
+REPORT: ... on the ideal ramp (the cells' own spread, LSB) adc4_coarse_ideal_err_spread_lsb = 0.042
+PASS: R1/R7 [D] the ramp's gain error in the conversion (real - ideal; the cells' load vs 19 fF each) inside R3's slow margin (%): |adc4_ramp_gain_err_pct| = 1.502 <= 1.8
+PASS: R6 [U] the ramp's INL in the conversion incl. the comparator-ramp interaction (real - ideal ramp, after the line; ADR 0025, LSB): adc4_ramp_inl_lsb = 0.1227 <= 0.3
+REPORT: the ramp's own offset in the conversion (LSB) adc4_ramp_offset_lsb = -0.2721
+PASS: R9 [U] the ramp's share of the trip-kick crosstalk, 3 aggressors 1 LSB away (ADR 0025, LSB): |adc4_xtr_d1_lsb| = 0.0273 <= 0.3
+PASS: R9 [U] ... 4 LSB away: |adc4_xtr_d4_lsb| = 0.1062 <= 0.3
+PASS: R9 [U] ... 16 LSB away: |adc4_xtr_d16_lsb| = 0.2787 <= 0.3
+PASS: R9 [U] ... 24 LSB away: |adc4_xtr_d24_lsb| = 0.2809 <= 0.3
+PASS: R9 [U] ... 32 LSB away: |adc4_xtr_d32_lsb| = 0.2717 <= 0.3
+PASS: R9 [U] ... 64 LSB away (beyond the ~20-count pull): |adc4_xtr_d64_lsb| = 0.187 <= 0.3
+PASS: R9 [U] ... 0.25 LSB away: |adc4_xtr_d0p25_lsb| = 0.0065 <= 0.3
+REPORT: crosstalk without the ramp (ideal ramp: cells, references), 1 LSB (LSB) adc4_xti_d1_lsb = -0.0001
+REPORT: ... 4 LSB (LSB) adc4_xti_d4_lsb = 0.0004
+PASS: R8b/R9 [A] S1-connection crosstalk at code 20, 2 aggressors 0.5 -> 254.5 (LSB): |adc4_xc_v20_lsb| = 0.0523 <= 0.1
+REPORT: S1-connection crosstalk at code 5 (LSB) adc4_xc_v5_lsb = -0.0492
+REPORT: codes for mid-codes 16/80/160/240 on vrlo_ref's 0.5 V level: real ramp 17 83 164 245
+REPORT: cell 0 input-referred error (LSB) adc4_show_r_err_d0_lsb = 0.9871
+REPORT: cell 3 input-referred error (LSB) adc4_show_r_err_d3_lsb = 4.202
+REPORT: pre-roll level: ramp slope error in the macro (%) adc4_showp_r_ramp_slope_err_pct = -1.414
+REPORT: pre-roll level: ramp INL end-point in the macro (LSB) adc4_showp_r_ramp_inl_ep_lsb = 0.1273
+REPORT: R2 pre-roll: codes for levels 0.5/1.5/2.5/4.5 LSB above the 0.42 V reset level: 1 2 3 5 (no dead zone: every level resolved)
+REPORT: R2/R3 pre-roll: codes for VIN = 0.503 / 1.0 / 1.5 / 1.995 V (the whole window, ADR 0025): 13 89 164 240
+PASS: R3 [D] the window's top (1.995 V) converts (code 240 <= 254) with room for the +3 sigma offset

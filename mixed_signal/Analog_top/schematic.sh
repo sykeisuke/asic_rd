@@ -34,10 +34,10 @@
 #        standard-cell instance (nodes, cell name)
 #      - no plate leak resistor (no 1e15, no RLK) and no parameter reference
 #        ({...}) in analog_top.spice: every size is a number
-#      - check_equiv.py: flattened to devices, the macro is the previous
-#        record's (data/prev_ref/analog_top.spice) with, per cell, XCMP's inp / inn
-#        swapped (bot on inp, vref on inn) and the added inverter XBUF5 / XBUF6
-#        on the new internal node outc, nothing else
+#      - check_equiv.py: flattened to devices, the macro is the previous (v8)
+#        record (data/prev_ref/analog_top.spice) with, per cell,
+#        the comparator chain XBST + XBUF1..6 replaced by XINV1..3 (ADR 0033)
+#        on outa -> outb -> outc -> dout, nothing else
 #      - each subcircuit defined once, none referenced undefined, exactly the
 #        expected set, no .include / .lib / .param card
 #   5. xschem netlists tb_analog_top.sch (hierarchically): its top level equals
@@ -102,7 +102,7 @@ fi
 * and the sampling sequencer sample_seq (ADR 0027; shift register + one
 * non-overlapping clock generator per cell since ADR 0029): the twelve switch
 * controls are made inside from the count clock and acq. The comparator
-* is ../comparator (the sized core + one output inverter), the
+* is ../comparator (PMOS 5T OTA + three skewed inverters, ADR 0033), the
 * floating plate on its inp, vref on its inn; dout falls at the decision.
 *
 * GENERATED from analog_top.sch by schematic.sh (xschem, hierarchical: every
@@ -236,10 +236,10 @@ else
     echo "FAIL: schematic: analog_top.spice has $nbrace device line(s) with a {parameter} reference: $(grep -v '^\*' analog_top.spice | grep '[{}]' | head -2 | tr '\n' ' ')"
 fi
 
-# 4d. the macro is the previous record's with the swapped comparator, nothing else
+# 4d. the macro is the previous record (v8) with the new comparator chain, nothing else
 if [ -s "$PREVREF" ]; then
     python3 check_equiv.py "$PREVREF" "$GEN"
-    echo "REPORT: schematic: equiv: compared against the frozen previous netlist $PREVREF (that folder is archived in ../Analog_top_bkp/Analog_top_v7_adr0031)"
+    echo "REPORT: schematic: equiv: compared against the frozen previous netlist $PREVREF (that folder is archived in ../Analog_top_bkp/Analog_top_v8)"
 else
     echo "FAIL: schematic: $PREVREF absent: no previous netlist to compare with"
 fi

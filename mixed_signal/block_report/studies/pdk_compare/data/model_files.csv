@@ -1,0 +1,9 @@
+file,old_lines,new_lines,identical,sha_old,sha_new
+design.ngspice,73,73,True,a8216449c3f0,a8216449c3f0
+sm141064.ngspice,47741,47732,False,3bb272c19ace,1b5ccf733961
+sm141064_mim.ngspice,327,327,True,2118174aa44d,2118174aa44d
+smbb000149.ngspice,794,794,True,b76cac24d245,b76cac24d245
+design.spice,73,73,True,a8216449c3f0,a8216449c3f0
+sm141064.spice,47741,47732,False,3bb272c19ace,1b5ccf733961
+sm141064_mim.spice,327,327,True,2118174aa44d,2118174aa44d
+smbb000149.spice,794,794,True,b76cac24d245,b76cac24d245

@@ -1,0 +1,106 @@
+layer,class,block,conn_1cut,conn_2cut,conn_3cut,conn_4to7,conn_8plus,connections,cuts
+Contact,ALL,ALL,890,2168,150,420,339,3967,14710
+Contact,b block generator,ALL,168,1341,12,420,338,2279,11062
+Contact,b block generator,bias,0,272,0,0,283,555,3574
+Contact,b block generator,cmp0,20,71,2,4,3,100,362
+Contact,b block generator,cmp1,20,71,2,4,3,100,362
+Contact,b block generator,cmp2,20,71,2,4,3,100,362
+Contact,b block generator,cmp3,20,71,2,4,3,100,362
+Contact,b block generator,ic,6,422,4,317,14,763,3531
+Contact,b block generator,midref,58,56,0,55,14,183,911
+Contact,b block generator,ramp,4,3,0,2,1,10,62
+Contact,b block generator,sw0,5,19,0,1,2,27,84
+Contact,b block generator,sw1,5,19,0,1,2,27,84
+Contact,b block generator,sw2,5,19,0,1,2,27,84
+Contact,b block generator,sw3,5,19,0,1,2,27,84
+Contact,b block generator,vrlo,0,228,0,26,6,260,1200
+Contact,c library cell,ALL,722,827,138,0,0,1687,2790
+Contact,c library cell,dig,692,792,132,0,0,1616,2672
+Contact,c library cell,ic,30,35,6,0,0,71,118
+Contact,w island wrapper,ALL,0,0,0,0,1,1,858
+Contact,w island wrapper,dig,0,0,0,0,1,1,858
+Via1,ALL,ALL,24,1173,40,94,14,1345,3002
+Via1,a top wiring,ALL,0,4,0,0,0,4,8
+Via1,a top wiring,top,0,4,0,0,0,4,8
+Via1,b block generator,ALL,0,865,20,94,14,993,2302
+Via1,b block generator,bias,0,210,0,19,4,233,528
+Via1,b block generator,cmp0,0,62,4,1,2,69,156
+Via1,b block generator,cmp1,0,62,4,1,2,69,156
+Via1,b block generator,cmp2,0,62,4,1,2,69,156
+Via1,b block generator,cmp3,0,62,4,1,2,69,156
+Via1,b block generator,ic,0,235,3,44,0,282,655
+Via1,b block generator,midref,0,58,1,11,2,72,203
+Via1,b block generator,ramp,0,3,0,2,0,5,14
+Via1,b block generator,sw0,0,14,0,2,0,16,36
+Via1,b block generator,sw1,0,14,0,2,0,16,36
+Via1,b block generator,sw2,0,14,0,2,0,16,36
+Via1,b block generator,sw3,0,14,0,2,0,16,36
+Via1,b block generator,vrlo,0,55,0,6,0,61,134
+Via1,c library cell,ALL,0,21,0,0,0,21,42
+Via1,c library cell,dig,0,21,0,0,0,21,42
+Via1,r router,ALL,24,283,20,0,0,327,650
+Via1,r router,dig,24,283,20,0,0,327,650
+Via2,ALL,ALL,0,677,32,63,17,789,1886
+Via2,a top wiring,ALL,0,86,8,15,9,118,376
+Via2,a top wiring,top,0,86,8,15,9,118,376
+Via2,b block generator,ALL,0,430,4,48,8,490,1128
+Via2,b block generator,bias,0,131,0,6,0,137,286
+Via2,b block generator,cmp0,0,33,0,1,2,36,86
+Via2,b block generator,cmp1,0,33,0,1,2,36,86
+Via2,b block generator,cmp2,0,33,0,1,2,36,86
+Via2,b block generator,cmp3,0,33,0,1,2,36,86
+Via2,b block generator,ic,0,97,3,7,0,107,231
+Via2,b block generator,midref,0,18,1,13,0,32,91
+Via2,b block generator,ramp,0,1,0,4,0,5,18
+Via2,b block generator,sw0,0,8,0,2,0,10,24
+Via2,b block generator,sw1,0,8,0,2,0,10,24
+Via2,b block generator,sw2,0,8,0,2,0,10,24
+Via2,b block generator,sw3,0,8,0,2,0,10,24
+Via2,b block generator,vrlo,0,19,0,6,0,25,62
+Via2,r router,ALL,0,140,20,0,0,160,340
+Via2,r router,dig,0,140,20,0,0,160,340
+Via2,w island wrapper,ALL,0,21,0,0,0,21,42
+Via2,w island wrapper,dig,0,21,0,0,0,21,42
+Via3,ALL,ALL,0,45,34,49,23,151,772
+Via3,a top wiring,ALL,0,31,12,2,15,60,422
+Via3,a top wiring,top,0,31,12,2,15,60,422
+Via3,b block generator,ALL,0,14,2,47,8,71,290
+Via3,b block generator,bias,0,0,0,10,0,10,40
+Via3,b block generator,cmp0,0,0,0,0,2,2,16
+Via3,b block generator,cmp1,0,0,0,0,2,2,16
+Via3,b block generator,cmp2,0,0,0,0,2,2,16
+Via3,b block generator,cmp3,0,0,0,0,2,2,16
+Via3,b block generator,ic,0,1,2,11,0,14,52
+Via3,b block generator,midref,0,1,0,7,0,8,32
+Via3,b block generator,ramp,0,0,0,3,0,3,12
+Via3,b block generator,sw0,0,3,0,2,0,5,14
+Via3,b block generator,sw1,0,3,0,2,0,5,14
+Via3,b block generator,sw2,0,3,0,2,0,5,14
+Via3,b block generator,sw3,0,3,0,2,0,5,14
+Via3,b block generator,vrlo,0,0,0,8,0,8,34
+Via3,r router,ALL,0,0,20,0,0,20,60
+Via3,r router,dig,0,0,20,0,0,20,60
+Via4,ALL,ALL,0,15,0,33,84,132,1311
+Via4,a top wiring,ALL,0,2,0,0,76,78,802
+Via4,a top wiring,top,0,2,0,0,76,78,802
+Via4,b block generator,ALL,0,13,0,33,8,54,509
+Via4,b block generator,bias,0,0,0,4,2,6,76
+Via4,b block generator,ic,0,1,0,8,1,10,120
+Via4,b block generator,midref,0,0,0,4,1,5,44
+Via4,b block generator,ramp,0,0,0,7,2,9,106
+Via4,b block generator,sw0,0,3,0,1,0,4,13
+Via4,b block generator,sw1,0,3,0,1,0,4,13
+Via4,b block generator,sw2,0,3,0,1,0,4,13
+Via4,b block generator,sw3,0,3,0,1,0,4,13
+Via4,b block generator,vrlo,0,0,0,6,2,8,111
+Via4(MIM top),ALL,ALL,0,0,0,0,175,175,11769
+Via4(MIM top),b block generator,ALL,0,0,0,0,175,175,11769
+Via4(MIM top),b block generator,bias,0,0,0,0,2,2,1682
+Via4(MIM top),b block generator,ic,0,0,0,0,92,92,3312
+Via4(MIM top),b block generator,midref,0,0,0,0,2,2,246
+Via4(MIM top),b block generator,ramp,0,0,0,0,73,73,2628
+Via4(MIM top),b block generator,sw0,0,0,0,0,1,1,36
+Via4(MIM top),b block generator,sw1,0,0,0,0,1,1,36
+Via4(MIM top),b block generator,sw2,0,0,0,0,1,1,36
+Via4(MIM top),b block generator,sw3,0,0,0,0,1,1,36
+Via4(MIM top),b block generator,vrlo,0,0,0,0,2,2,3757

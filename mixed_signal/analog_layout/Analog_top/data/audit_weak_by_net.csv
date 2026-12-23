@@ -1,0 +1,1656 @@
+layer,class,block,lower,net,cuts,second_cut_fits_in_overlap,only_connection_of_net_on_layer,count
+Contact,b block generator,bias,resistor head,$401,2,1,False,2
+Contact,b block generator,bias,resistor head,$402,2,1,False,2
+Contact,b block generator,bias,resistor head,$426,2,1,False,2
+Contact,b block generator,bias,resistor head,$427,2,1,False,2
+Contact,b block generator,bias,gate poly,avdd,2,1,False,9
+Contact,b block generator,bias,gate poly,avdd,2,0,False,3
+Contact,b block generator,bias,gate poly,avss,2,1,False,30
+Contact,b block generator,bias,resistor head,avss,2,1,False,5
+Contact,b block generator,bias,gate poly,avss,2,0,False,2
+Contact,b block generator,bias,gate poly,bias.nb,2,1,False,131
+Contact,b block generator,bias,resistor head,bias.ns,2,1,False,1
+Contact,b block generator,bias,gate poly,bias.pb,2,1,False,78
+Contact,b block generator,bias,gate poly,bias.sb1,2,1,False,1
+Contact,b block generator,bias,gate poly,bias.sb2,2,0,False,1
+Contact,b block generator,bias,gate poly,bias.sb3,2,0,False,1
+Contact,b block generator,bias,gate poly,bias.su,2,0,False,1
+Contact,b block generator,bias,gate poly,bias.su,2,1,False,1
+Contact,b block generator,cmp0,p S/D,avdd,1,0,False,2
+Contact,b block generator,cmp0,p S/D,avdd,2,0,False,8
+Contact,b block generator,cmp0,gate poly,avdd,2,1,False,2
+Contact,b block generator,cmp0,n S/D,avss,1,0,False,9
+Contact,b block generator,cmp0,gate poly,avss,2,1,False,3
+Contact,b block generator,cmp0,gate poly,bot_0,2,1,False,2
+Contact,b block generator,cmp0,n S/D,cmp0.left,1,0,False,1
+Contact,b block generator,cmp0,p S/D,cmp0.left,2,1,False,6
+Contact,b block generator,cmp0,gate poly,cmp0.left,2,1,False,2
+Contact,b block generator,cmp0,n S/D,cmp0.outa,1,0,False,1
+Contact,b block generator,cmp0,p S/D,cmp0.outa,2,0,False,6
+Contact,b block generator,cmp0,gate poly,cmp0.outa,2,1,False,1
+Contact,b block generator,cmp0,n S/D,cmp0.outb,1,0,False,2
+Contact,b block generator,cmp0,p S/D,cmp0.outb,1,0,False,1
+Contact,b block generator,cmp0,gate poly,cmp0.outb,2,1,False,2
+Contact,b block generator,cmp0,n S/D,cmp0.outc,1,0,False,1
+Contact,b block generator,cmp0,p S/D,cmp0.outc,2,0,False,1
+Contact,b block generator,cmp0,gate poly,cmp0.outc,2,1,False,1
+Contact,b block generator,cmp0,p S/D,cmp0.tail,2,1,False,29
+Contact,b block generator,cmp0,gate poly,cmp0.tail,2,1,False,4
+Contact,b block generator,cmp0,n S/D,dout_0,1,0,False,2
+Contact,b block generator,cmp0,p S/D,dout_0,1,0,False,1
+Contact,b block generator,cmp0,p S/D,pbias0,2,1,False,2
+Contact,b block generator,cmp0,gate poly,vref,2,1,False,2
+Contact,b block generator,cmp1,p S/D,avdd,1,0,False,2
+Contact,b block generator,cmp1,p S/D,avdd,2,0,False,8
+Contact,b block generator,cmp1,gate poly,avdd,2,1,False,2
+Contact,b block generator,cmp1,n S/D,avss,1,0,False,9
+Contact,b block generator,cmp1,gate poly,avss,2,1,False,3
+Contact,b block generator,cmp1,gate poly,bot_1,2,1,False,2
+Contact,b block generator,cmp1,n S/D,cmp1.left,1,0,False,1
+Contact,b block generator,cmp1,p S/D,cmp1.left,2,1,False,6
+Contact,b block generator,cmp1,gate poly,cmp1.left,2,1,False,2
+Contact,b block generator,cmp1,n S/D,cmp1.outa,1,0,False,1
+Contact,b block generator,cmp1,p S/D,cmp1.outa,2,0,False,6
+Contact,b block generator,cmp1,gate poly,cmp1.outa,2,1,False,1
+Contact,b block generator,cmp1,n S/D,cmp1.outb,1,0,False,2
+Contact,b block generator,cmp1,p S/D,cmp1.outb,1,0,False,1
+Contact,b block generator,cmp1,gate poly,cmp1.outb,2,1,False,2
+Contact,b block generator,cmp1,n S/D,cmp1.outc,1,0,False,1
+Contact,b block generator,cmp1,p S/D,cmp1.outc,2,0,False,1
+Contact,b block generator,cmp1,gate poly,cmp1.outc,2,1,False,1
+Contact,b block generator,cmp1,p S/D,cmp1.tail,2,1,False,29
+Contact,b block generator,cmp1,gate poly,cmp1.tail,2,1,False,4
+Contact,b block generator,cmp1,n S/D,dout_1,1,0,False,2
+Contact,b block generator,cmp1,p S/D,dout_1,1,0,False,1
+Contact,b block generator,cmp1,p S/D,pbias1,2,1,False,2
+Contact,b block generator,cmp1,gate poly,vref,2,1,False,2
+Contact,b block generator,cmp2,p S/D,avdd,1,0,False,2
+Contact,b block generator,cmp2,p S/D,avdd,2,0,False,8
+Contact,b block generator,cmp2,gate poly,avdd,2,1,False,2
+Contact,b block generator,cmp2,n S/D,avss,1,0,False,9
+Contact,b block generator,cmp2,gate poly,avss,2,1,False,3
+Contact,b block generator,cmp2,gate poly,bot_2,2,1,False,2
+Contact,b block generator,cmp2,n S/D,cmp2.left,1,0,False,1
+Contact,b block generator,cmp2,p S/D,cmp2.left,2,1,False,6
+Contact,b block generator,cmp2,gate poly,cmp2.left,2,1,False,2
+Contact,b block generator,cmp2,n S/D,cmp2.outa,1,0,False,1
+Contact,b block generator,cmp2,p S/D,cmp2.outa,2,0,False,6
+Contact,b block generator,cmp2,gate poly,cmp2.outa,2,1,False,1
+Contact,b block generator,cmp2,n S/D,cmp2.outb,1,0,False,2
+Contact,b block generator,cmp2,p S/D,cmp2.outb,1,0,False,1
+Contact,b block generator,cmp2,gate poly,cmp2.outb,2,1,False,2
+Contact,b block generator,cmp2,n S/D,cmp2.outc,1,0,False,1
+Contact,b block generator,cmp2,p S/D,cmp2.outc,2,0,False,1
+Contact,b block generator,cmp2,gate poly,cmp2.outc,2,1,False,1
+Contact,b block generator,cmp2,p S/D,cmp2.tail,2,1,False,29
+Contact,b block generator,cmp2,gate poly,cmp2.tail,2,1,False,4
+Contact,b block generator,cmp2,n S/D,dout_2,1,0,False,2
+Contact,b block generator,cmp2,p S/D,dout_2,1,0,False,1
+Contact,b block generator,cmp2,p S/D,pbias2,2,1,False,2
+Contact,b block generator,cmp2,gate poly,vref,2,1,False,2
+Contact,b block generator,cmp3,p S/D,avdd,1,0,False,2
+Contact,b block generator,cmp3,p S/D,avdd,2,0,False,8
+Contact,b block generator,cmp3,gate poly,avdd,2,1,False,2
+Contact,b block generator,cmp3,n S/D,avss,1,0,False,9
+Contact,b block generator,cmp3,gate poly,avss,2,1,False,3
+Contact,b block generator,cmp3,gate poly,bot_3,2,1,False,2
+Contact,b block generator,cmp3,n S/D,cmp3.left,1,0,False,1
+Contact,b block generator,cmp3,p S/D,cmp3.left,2,1,False,6
+Contact,b block generator,cmp3,gate poly,cmp3.left,2,1,False,2
+Contact,b block generator,cmp3,n S/D,cmp3.outa,1,0,False,1
+Contact,b block generator,cmp3,p S/D,cmp3.outa,2,0,False,6
+Contact,b block generator,cmp3,gate poly,cmp3.outa,2,1,False,1
+Contact,b block generator,cmp3,n S/D,cmp3.outb,1,0,False,2
+Contact,b block generator,cmp3,p S/D,cmp3.outb,1,0,False,1
+Contact,b block generator,cmp3,gate poly,cmp3.outb,2,1,False,2
+Contact,b block generator,cmp3,n S/D,cmp3.outc,1,0,False,1
+Contact,b block generator,cmp3,p S/D,cmp3.outc,2,0,False,1
+Contact,b block generator,cmp3,gate poly,cmp3.outc,2,1,False,1
+Contact,b block generator,cmp3,p S/D,cmp3.tail,2,1,False,29
+Contact,b block generator,cmp3,gate poly,cmp3.tail,2,1,False,4
+Contact,b block generator,cmp3,n S/D,dout_3,1,0,False,2
+Contact,b block generator,cmp3,p S/D,dout_3,1,0,False,1
+Contact,b block generator,cmp3,p S/D,pbias3,2,1,False,2
+Contact,b block generator,cmp3,gate poly,vref,2,1,False,2
+Contact,b block generator,ic,resistor head,$380,2,1,False,2
+Contact,b block generator,ic,resistor head,$381,2,1,False,2
+Contact,b block generator,ic,resistor head,$382,2,1,False,2
+Contact,b block generator,ic,resistor head,$383,2,1,False,2
+Contact,b block generator,ic,resistor head,$384,2,1,False,2
+Contact,b block generator,ic,resistor head,$385,2,1,False,2
+Contact,b block generator,ic,resistor head,$386,2,1,False,2
+Contact,b block generator,ic,resistor head,$387,2,1,False,2
+Contact,b block generator,ic,resistor head,$388,2,1,False,2
+Contact,b block generator,ic,resistor head,$389,2,1,False,2
+Contact,b block generator,ic,resistor head,$390,2,1,False,2
+Contact,b block generator,ic,resistor head,$391,2,1,False,2
+Contact,b block generator,ic,resistor head,$403,2,1,False,2
+Contact,b block generator,ic,resistor head,$404,2,1,False,2
+Contact,b block generator,ic,resistor head,$405,2,1,False,2
+Contact,b block generator,ic,resistor head,$406,2,1,False,2
+Contact,b block generator,ic,resistor head,$407,2,1,False,2
+Contact,b block generator,ic,resistor head,$408,2,1,False,2
+Contact,b block generator,ic,resistor head,$409,2,1,False,2
+Contact,b block generator,ic,resistor head,$410,2,1,False,2
+Contact,b block generator,ic,resistor head,$411,2,1,False,2
+Contact,b block generator,ic,resistor head,$412,2,1,False,2
+Contact,b block generator,ic,resistor head,$413,2,1,False,2
+Contact,b block generator,ic,resistor head,$414,2,1,False,2
+Contact,b block generator,ic,resistor head,$417,2,1,False,2
+Contact,b block generator,ic,resistor head,$418,2,1,False,2
+Contact,b block generator,ic,resistor head,$419,2,1,False,2
+Contact,b block generator,ic,resistor head,$420,2,1,False,2
+Contact,b block generator,ic,resistor head,$421,2,1,False,2
+Contact,b block generator,ic,resistor head,$422,2,1,False,2
+Contact,b block generator,ic,resistor head,$423,2,1,False,2
+Contact,b block generator,ic,resistor head,$424,2,1,False,2
+Contact,b block generator,ic,resistor head,$425,2,1,False,2
+Contact,b block generator,ic,resistor head,$442,2,1,False,2
+Contact,b block generator,ic,resistor head,$443,2,1,False,2
+Contact,b block generator,ic,resistor head,$444,2,1,False,2
+Contact,b block generator,ic,resistor head,$445,2,1,False,2
+Contact,b block generator,ic,resistor head,$446,2,1,False,2
+Contact,b block generator,ic,resistor head,$447,2,1,False,2
+Contact,b block generator,ic,resistor head,$448,2,1,False,2
+Contact,b block generator,ic,resistor head,$449,2,1,False,2
+Contact,b block generator,ic,resistor head,$450,2,1,False,2
+Contact,b block generator,ic,resistor head,$451,2,1,False,2
+Contact,b block generator,ic,resistor head,$452,2,1,False,2
+Contact,b block generator,ic,resistor head,$453,2,1,False,2
+Contact,b block generator,ic,p S/D,avdd,1,0,False,1
+Contact,b block generator,ic,resistor head,avdd,2,1,False,3
+Contact,b block generator,ic,gate poly,avdd,2,1,False,18
+Contact,b block generator,ic,gate poly,avdd,2,0,False,16
+Contact,b block generator,ic,n S/D,avss,1,0,False,1
+Contact,b block generator,ic,resistor head,avss,2,1,False,15
+Contact,b block generator,ic,gate poly,avss,2,0,False,8
+Contact,b block generator,ic,gate poly,avss,2,1,False,10
+Contact,b block generator,ic,n S/D,ic.a,1,0,False,1
+Contact,b block generator,ic,gate poly,ic.a,2,1,False,28
+Contact,b block generator,ic,n S/D,ic.ct,1,0,True,1
+Contact,b block generator,ic,n S/D,ic.dl,2,1,False,2
+Contact,b block generator,ic,gate poly,ic.dl,2,1,False,8
+Contact,b block generator,ic,n S/D,ic.fh1,2,1,False,2
+Contact,b block generator,ic,n S/D,ic.fh2,2,1,False,2
+Contact,b block generator,ic,gate poly,ic.nb,2,1,False,126
+Contact,b block generator,ic,n S/D,ic.ncm,2,1,False,2
+Contact,b block generator,ic,gate poly,ic.ncm,2,1,False,1
+Contact,b block generator,ic,gate poly,ic.phi1,2,1,False,1
+Contact,b block generator,ic,gate poly,ic.phi2,2,1,False,1
+Contact,b block generator,ic,resistor head,ic.s1,2,1,False,1
+Contact,b block generator,ic,resistor head,ic.s2,2,1,False,1
+Contact,b block generator,ic,p S/D,ic.su,1,0,False,1
+Contact,b block generator,ic,gate poly,ic.su,2,0,False,1
+Contact,b block generator,ic,n S/D,ic.vcasn,2,1,False,2
+Contact,b block generator,ic,gate poly,ic.vcasn,2,1,False,3
+Contact,b block generator,ic,gate poly,ic.vcasp,2,1,False,3
+Contact,b block generator,ic,n S/D,ic.vg,2,1,False,2
+Contact,b block generator,ic,p S/D,ic.vg,1,0,False,1
+Contact,b block generator,ic,gate poly,ic.vg,2,1,False,32
+Contact,b block generator,ic,gate poly,ic.vg,2,0,False,1
+Contact,b block generator,ic,gate poly,ic.vref,2,1,False,28
+Contact,b block generator,ic,resistor head,ic.vref,2,1,False,2
+Contact,b block generator,ic,gate poly,pbias_r,2,1,False,13
+Contact,b block generator,midref,resistor head,$368,2,1,False,2
+Contact,b block generator,midref,resistor head,$369,2,1,False,2
+Contact,b block generator,midref,resistor head,$373,2,1,False,2
+Contact,b block generator,midref,resistor head,$374,2,1,False,2
+Contact,b block generator,midref,resistor head,$375,2,1,False,2
+Contact,b block generator,midref,resistor head,$376,2,1,False,2
+Contact,b block generator,midref,gate poly,avdd,2,1,False,8
+Contact,b block generator,midref,resistor head,avdd,2,1,False,1
+Contact,b block generator,midref,n S/D,avss,2,0,False,5
+Contact,b block generator,midref,resistor head,avss,2,1,False,5
+Contact,b block generator,midref,gate poly,avss,2,1,False,10
+Contact,b block generator,midref,n S/D,ivref,2,0,False,2
+Contact,b block generator,midref,gate poly,ivref,2,1,False,2
+Contact,b block generator,midref,n S/D,midref.a,1,0,False,16
+Contact,b block generator,midref,gate poly,midref.a,2,1,False,1
+Contact,b block generator,midref,n S/D,midref.b,2,0,False,2
+Contact,b block generator,midref,gate poly,midref.b,2,1,False,1
+Contact,b block generator,midref,n S/D,midref.n,2,0,False,2
+Contact,b block generator,midref,n S/D,midref.n,1,0,False,26
+Contact,b block generator,midref,n S/D,midref.pb,2,0,False,2
+Contact,b block generator,midref,gate poly,midref.pb,2,1,False,1
+Contact,b block generator,midref,resistor head,midref.vin,2,1,False,2
+Contact,b block generator,midref,n S/D,vref,1,0,False,16
+Contact,b block generator,ramp,gate poly,avss,2,1,False,2
+Contact,b block generator,ramp,gate poly,ramp_rst,2,1,True,1
+Contact,b block generator,ramp,n S/D,vramp,1,0,False,2
+Contact,b block generator,ramp,n S/D,vrlo,1,0,False,2
+Contact,b block generator,sw0,p S/D,avdd,2,0,False,1
+Contact,b block generator,sw0,n S/D,avss,2,0,False,2
+Contact,b block generator,sw0,n S/D,bot_0,1,0,False,1
+Contact,b block generator,sw0,gate poly,s0_0,2,1,False,2
+Contact,b block generator,sw0,gate poly,s1_0,2,1,False,2
+Contact,b block generator,sw0,gate poly,s2_0,2,1,False,1
+Contact,b block generator,sw0,n S/D,sw0.s0b,1,0,False,1
+Contact,b block generator,sw0,p S/D,sw0.s0b,2,0,False,1
+Contact,b block generator,sw0,gate poly,sw0.s0b,2,1,False,1
+Contact,b block generator,sw0,n S/D,sw0.s1b,1,0,False,1
+Contact,b block generator,sw0,p S/D,sw0.s1b,2,1,False,1
+Contact,b block generator,sw0,gate poly,sw0.s1b,2,1,False,1
+Contact,b block generator,sw0,n S/D,sw0.s2b,1,0,False,1
+Contact,b block generator,sw0,p S/D,sw0.s2b,2,0,False,1
+Contact,b block generator,sw0,n S/D,sw0.top,1,0,False,1
+Contact,b block generator,sw0,p S/D,sw0.top,2,0,False,1
+Contact,b block generator,sw0,n S/D,vin,2,0,False,1
+Contact,b block generator,sw0,p S/D,vin,2,1,False,1
+Contact,b block generator,sw0,n S/D,vramp,2,0,False,1
+Contact,b block generator,sw0,p S/D,vramp,2,1,False,1
+Contact,b block generator,sw0,n S/D,vref,2,0,False,1
+Contact,b block generator,sw1,p S/D,avdd,2,0,False,1
+Contact,b block generator,sw1,n S/D,avss,2,0,False,2
+Contact,b block generator,sw1,n S/D,bot_1,1,0,False,1
+Contact,b block generator,sw1,gate poly,s0_1,2,1,False,2
+Contact,b block generator,sw1,gate poly,s1_1,2,1,False,2
+Contact,b block generator,sw1,gate poly,s2_1,2,1,False,1
+Contact,b block generator,sw1,n S/D,sw1.s0b,1,0,False,1
+Contact,b block generator,sw1,p S/D,sw1.s0b,2,0,False,1
+Contact,b block generator,sw1,gate poly,sw1.s0b,2,1,False,1
+Contact,b block generator,sw1,n S/D,sw1.s1b,1,0,False,1
+Contact,b block generator,sw1,p S/D,sw1.s1b,2,1,False,1
+Contact,b block generator,sw1,gate poly,sw1.s1b,2,1,False,1
+Contact,b block generator,sw1,n S/D,sw1.s2b,1,0,False,1
+Contact,b block generator,sw1,p S/D,sw1.s2b,2,0,False,1
+Contact,b block generator,sw1,n S/D,sw1.top,1,0,False,1
+Contact,b block generator,sw1,p S/D,sw1.top,2,0,False,1
+Contact,b block generator,sw1,n S/D,vin,2,0,False,1
+Contact,b block generator,sw1,p S/D,vin,2,1,False,1
+Contact,b block generator,sw1,n S/D,vramp,2,0,False,1
+Contact,b block generator,sw1,p S/D,vramp,2,1,False,1
+Contact,b block generator,sw1,n S/D,vref,2,0,False,1
+Contact,b block generator,sw2,p S/D,avdd,2,0,False,1
+Contact,b block generator,sw2,n S/D,avss,2,0,False,2
+Contact,b block generator,sw2,n S/D,bot_2,1,0,False,1
+Contact,b block generator,sw2,gate poly,s0_2,2,1,False,2
+Contact,b block generator,sw2,gate poly,s1_2,2,1,False,2
+Contact,b block generator,sw2,gate poly,s2_2,2,1,False,1
+Contact,b block generator,sw2,n S/D,sw2.s0b,1,0,False,1
+Contact,b block generator,sw2,p S/D,sw2.s0b,2,0,False,1
+Contact,b block generator,sw2,gate poly,sw2.s0b,2,1,False,1
+Contact,b block generator,sw2,n S/D,sw2.s1b,1,0,False,1
+Contact,b block generator,sw2,p S/D,sw2.s1b,2,1,False,1
+Contact,b block generator,sw2,gate poly,sw2.s1b,2,1,False,1
+Contact,b block generator,sw2,n S/D,sw2.s2b,1,0,False,1
+Contact,b block generator,sw2,p S/D,sw2.s2b,2,0,False,1
+Contact,b block generator,sw2,n S/D,sw2.top,1,0,False,1
+Contact,b block generator,sw2,p S/D,sw2.top,2,0,False,1
+Contact,b block generator,sw2,n S/D,vin,2,0,False,1
+Contact,b block generator,sw2,p S/D,vin,2,1,False,1
+Contact,b block generator,sw2,n S/D,vramp,2,0,False,1
+Contact,b block generator,sw2,p S/D,vramp,2,1,False,1
+Contact,b block generator,sw2,n S/D,vref,2,0,False,1
+Contact,b block generator,sw3,p S/D,avdd,2,0,False,1
+Contact,b block generator,sw3,n S/D,avss,2,0,False,2
+Contact,b block generator,sw3,n S/D,bot_3,1,0,False,1
+Contact,b block generator,sw3,gate poly,s0_3,2,1,False,2
+Contact,b block generator,sw3,gate poly,s1_3,2,1,False,2
+Contact,b block generator,sw3,gate poly,s2_3,2,1,False,1
+Contact,b block generator,sw3,n S/D,sw3.s0b,1,0,False,1
+Contact,b block generator,sw3,p S/D,sw3.s0b,2,0,False,1
+Contact,b block generator,sw3,gate poly,sw3.s0b,2,1,False,1
+Contact,b block generator,sw3,n S/D,sw3.s1b,1,0,False,1
+Contact,b block generator,sw3,p S/D,sw3.s1b,2,1,False,1
+Contact,b block generator,sw3,gate poly,sw3.s1b,2,1,False,1
+Contact,b block generator,sw3,n S/D,sw3.s2b,1,0,False,1
+Contact,b block generator,sw3,p S/D,sw3.s2b,2,0,False,1
+Contact,b block generator,sw3,n S/D,sw3.top,1,0,False,1
+Contact,b block generator,sw3,p S/D,sw3.top,2,0,False,1
+Contact,b block generator,sw3,n S/D,vin,2,0,False,1
+Contact,b block generator,sw3,p S/D,vin,2,1,False,1
+Contact,b block generator,sw3,n S/D,vramp,2,0,False,1
+Contact,b block generator,sw3,p S/D,vramp,2,1,False,1
+Contact,b block generator,sw3,n S/D,vref,2,0,False,1
+Contact,b block generator,vrlo,resistor head,$10,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$11,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$158,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$159,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$168,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$169,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$186,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$187,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$208,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$209,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$210,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$211,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$230,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$231,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$24,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$25,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$265,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$266,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$267,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$268,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$281,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$282,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$283,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$284,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$285,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$286,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$288,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$289,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$290,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$291,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$292,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$293,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$294,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$295,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$296,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$305,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$306,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$307,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$308,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$325,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$326,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$327,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$328,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$329,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$330,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$334,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$335,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$353,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$8,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$88,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$89,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$94,2,1,False,2
+Contact,b block generator,vrlo,resistor head,$95,2,1,False,2
+Contact,b block generator,vrlo,gate poly,avdd,2,1,False,4
+Contact,b block generator,vrlo,resistor head,avdd,2,1,False,1
+Contact,b block generator,vrlo,n S/D,avss,2,0,False,19
+Contact,b block generator,vrlo,gate poly,avss,2,1,False,8
+Contact,b block generator,vrlo,resistor head,avss,2,1,False,11
+Contact,b block generator,vrlo,n S/D,ivrlo,2,1,False,2
+Contact,b block generator,vrlo,gate poly,ivrlo,2,1,False,2
+Contact,b block generator,vrlo,n S/D,vrlo,2,1,False,12
+Contact,b block generator,vrlo,gate poly,vrlo,2,1,False,7
+Contact,b block generator,vrlo,n S/D,vrlo.d1,2,1,False,6
+Contact,b block generator,vrlo,gate poly,vrlo.d1,2,1,False,10
+Contact,b block generator,vrlo,n S/D,vrlo.g,2,1,False,3
+Contact,b block generator,vrlo,gate poly,vrlo.g,2,1,False,20
+Contact,b block generator,vrlo,n S/D,vrlo.pb,2,1,False,2
+Contact,b block generator,vrlo,gate poly,vrlo.pb,2,1,False,6
+Contact,b block generator,vrlo,gate poly,vrlo.tap,2,1,False,7
+Contact,b block generator,vrlo,resistor head,vrlo.tap,2,1,False,2
+Contact,c library cell,dig,gate poly,acq,1,1,True,1
+Contact,c library cell,dig,gate poly,cnt_clk,1,0,False,8
+Contact,c library cell,dig,n S/D,dig.t0,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.t0,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.t0,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.t0,1,1,False,1
+Contact,c library cell,dig,n S/D,dig.t1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.t1,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.t1,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.t1,1,1,False,1
+Contact,c library cell,dig,n S/D,dig.t2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.t2,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.t2,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.t2,1,1,False,1
+Contact,c library cell,dig,n S/D,dig.t3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.t3,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.t3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc0_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc0_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc0_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc0_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc0_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc0_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc0_xff_a_2187_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc0_xff_a_2187_24,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xc0_xff_a_2187_24,1,0,False,2
+Contact,c library cell,dig,n S/D,dig.xc0_xff_a_28_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc0_xff_a_28_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc0_xff_a_28_68,1,0,False,5
+Contact,c library cell,dig,gate poly,dig.xc0_xff_a_28_68,1,1,False,1
+Contact,c library cell,dig,n S/D,dig.xc0_xff_a_332_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc0_xff_a_332_68,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc0_xff_a_332_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xc0_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc0_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc0_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc1_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc1_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc1_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc1_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc1_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc1_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc1_xff_a_2187_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc1_xff_a_2187_24,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xc1_xff_a_2187_24,1,0,False,2
+Contact,c library cell,dig,n S/D,dig.xc1_xff_a_28_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc1_xff_a_28_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc1_xff_a_28_68,1,1,False,1
+Contact,c library cell,dig,gate poly,dig.xc1_xff_a_28_68,1,0,False,5
+Contact,c library cell,dig,n S/D,dig.xc1_xff_a_332_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc1_xff_a_332_68,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc1_xff_a_332_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xc1_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc1_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc1_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc2_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc2_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc2_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc2_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc2_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc2_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc2_xff_a_2187_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc2_xff_a_2187_24,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xc2_xff_a_2187_24,1,0,False,2
+Contact,c library cell,dig,n S/D,dig.xc2_xff_a_28_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc2_xff_a_28_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc2_xff_a_28_68,1,0,False,5
+Contact,c library cell,dig,gate poly,dig.xc2_xff_a_28_68,1,1,False,1
+Contact,c library cell,dig,n S/D,dig.xc2_xff_a_332_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc2_xff_a_332_68,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc2_xff_a_332_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xc2_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc2_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc2_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc3_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc3_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc3_xff_a_1315_24,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc3_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc3_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc3_xff_a_1709_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xc3_xff_a_2187_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc3_xff_a_2187_24,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xc3_xff_a_2187_24,1,0,False,2
+Contact,c library cell,dig,n S/D,dig.xc3_xff_a_28_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc3_xff_a_28_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc3_xff_a_28_68,1,1,False,1
+Contact,c library cell,dig,gate poly,dig.xc3_xff_a_28_68,1,0,False,5
+Contact,c library cell,dig,n S/D,dig.xc3_xff_a_332_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc3_xff_a_332_68,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc3_xff_a_332_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xc3_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xc3_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xc3_xff_a_853_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf0_a_1315_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf0_a_1315_24,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf0_a_1315_24,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf0_a_1709_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf0_a_1709_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf0_a_1709_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf0_a_2187_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf0_a_2187_24,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xf0_a_2187_24,1,0,False,2
+Contact,c library cell,dig,n S/D,dig.xf0_a_28_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf0_a_28_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf0_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xf0_a_332_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf0_a_332_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf0_a_332_68,1,1,False,1
+Contact,c library cell,dig,gate poly,dig.xf0_a_332_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xf0_a_853_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf0_a_853_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf0_a_853_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf1_a_1315_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf1_a_1315_24,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf1_a_1315_24,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf1_a_1709_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf1_a_1709_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf1_a_1709_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf1_a_2187_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf1_a_2187_24,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xf1_a_2187_24,1,0,False,2
+Contact,c library cell,dig,n S/D,dig.xf1_a_28_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf1_a_28_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf1_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xf1_a_332_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf1_a_332_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf1_a_332_68,1,1,False,1
+Contact,c library cell,dig,gate poly,dig.xf1_a_332_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xf1_a_853_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf1_a_853_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf1_a_853_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf2_a_1315_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf2_a_1315_24,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf2_a_1315_24,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf2_a_1709_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf2_a_1709_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf2_a_1709_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf2_a_2187_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf2_a_2187_24,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xf2_a_2187_24,1,0,False,2
+Contact,c library cell,dig,n S/D,dig.xf2_a_28_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf2_a_28_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf2_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xf2_a_332_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf2_a_332_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf2_a_332_68,1,1,False,1
+Contact,c library cell,dig,gate poly,dig.xf2_a_332_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xf2_a_853_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf2_a_853_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf2_a_853_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf3_a_1315_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf3_a_1315_24,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf3_a_1315_24,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf3_a_1709_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf3_a_1709_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf3_a_1709_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xf3_a_2187_24,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf3_a_2187_24,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xf3_a_2187_24,1,0,False,2
+Contact,c library cell,dig,n S/D,dig.xf3_a_28_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf3_a_28_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf3_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xf3_a_332_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf3_a_332_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf3_a_332_68,1,1,False,1
+Contact,c library cell,dig,gate poly,dig.xf3_a_332_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xf3_a_853_68,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xf3_a_853_68,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xf3_a_853_68,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.a1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.a1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.a1,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.a1,2,1,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.a2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.a2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.a2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.b1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.b1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.b1,2,0,False,2
+Contact,c library cell,dig,n S/D,dig.xg0.b2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.b2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.b2,2,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.clkinb,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.clkinb,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.clkinb,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.clkinb,2,1,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.clkinbb,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.clkinbb,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.clkinbb,2,1,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.k1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.k1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.k1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.k2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.k2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.k2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.k3,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.k3,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.k3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.m1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.m1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.m1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.m2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.m2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.m2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.m3,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.m3,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.m3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.n1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.n1,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.n1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.n2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.n2,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.n2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.n2d,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.n2d,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.n2d,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.x1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.x1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.x1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.x2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.x2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.x2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.xl1.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.xl1.d1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.xl1.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.xl1.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.xl1.d2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.xl1.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.xl1.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.xl1.d3,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.xl1.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.xl2.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.xl2.d1,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.xl2.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.xl2.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.xl2.d2,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.xl2.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.xl2.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.xl2.d3,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.xl2.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.xl3.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.xl3.d1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.xl3.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.xl3.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.xl3.d2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.xl3.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.xl3.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.xl3.d3,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg0.xl3.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.y1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg0.y1,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.y1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0.y1b,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg0.y1b,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg0.y1b,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg0_xn1_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg0_xn2_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg0_xn3_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg1.a1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.a1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.a1,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.a1,2,1,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.a2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.a2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.a2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.b1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.b1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.b1,2,0,False,2
+Contact,c library cell,dig,n S/D,dig.xg1.b2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.b2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.b2,2,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.clkinb,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.clkinb,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.clkinb,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.clkinb,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.clkinbb,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.clkinbb,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.clkinbb,2,1,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.k1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.k1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.k1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.k2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.k2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.k2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.k3,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.k3,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.k3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.m1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.m1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.m1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.m2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.m2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.m2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.m3,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.m3,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.m3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.n1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.n1,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.n1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.n2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.n2,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.n2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.n2d,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.n2d,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.n2d,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.x1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.x1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.x1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.x2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.x2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.x2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.xl1.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.xl1.d1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.xl1.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.xl1.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.xl1.d2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.xl1.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.xl1.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.xl1.d3,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.xl1.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.xl2.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.xl2.d1,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.xl2.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.xl2.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.xl2.d2,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.xl2.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.xl2.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.xl2.d3,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.xl2.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.xl3.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.xl3.d1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.xl3.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.xl3.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.xl3.d2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.xl3.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.xl3.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.xl3.d3,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg1.xl3.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.y1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg1.y1,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.y1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1.y1b,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg1.y1b,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg1.y1b,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg1_xn1_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg1_xn2_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg1_xn3_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg2.a1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.a1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.a1,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.a1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.a2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.a2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.a2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.b1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.b1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.b1,2,0,False,2
+Contact,c library cell,dig,n S/D,dig.xg2.b2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.b2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.b2,2,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.clkinb,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.clkinb,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.clkinb,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.clkinb,2,1,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.clkinbb,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.clkinbb,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.clkinbb,2,1,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.k1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.k1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.k1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.k2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.k2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.k2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.k3,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.k3,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.k3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.m1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.m1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.m1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.m2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.m2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.m2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.m3,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.m3,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.m3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.n1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.n1,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.n1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.n2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.n2,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.n2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.n2d,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.n2d,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.n2d,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.x1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.x1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.x1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.x2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.x2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.x2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.xl1.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.xl1.d1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.xl1.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.xl1.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.xl1.d2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.xl1.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.xl1.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.xl1.d3,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.xl1.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.xl2.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.xl2.d1,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.xl2.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.xl2.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.xl2.d2,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.xl2.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.xl2.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.xl2.d3,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.xl2.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.xl3.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.xl3.d1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.xl3.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.xl3.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.xl3.d2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.xl3.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.xl3.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.xl3.d3,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg2.xl3.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.y1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg2.y1,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.y1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2.y1b,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg2.y1b,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg2.y1b,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg2_xn1_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg2_xn2_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg2_xn3_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg3.a1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.a1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.a1,1,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.a1,2,1,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.a2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.a2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.a2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.b1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.b1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.b1,2,0,False,2
+Contact,c library cell,dig,n S/D,dig.xg3.b2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.b2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.b2,2,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.clkinb,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.clkinb,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.clkinb,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.clkinb,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.clkinbb,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.clkinbb,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.clkinbb,2,1,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.k1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.k1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.k1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.k2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.k2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.k2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.k3,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.k3,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.k3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.m1,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.m1,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.m1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.m2,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.m2,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.m2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.m3,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.m3,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.m3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.n1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.n1,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.n1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.n2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.n2,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.n2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.n2d,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.n2d,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.n2d,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.x1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.x1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.x1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.x2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.x2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.x2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.xl1.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.xl1.d1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.xl1.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.xl1.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.xl1.d2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.xl1.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.xl1.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.xl1.d3,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.xl1.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.xl2.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.xl2.d1,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.xl2.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.xl2.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.xl2.d2,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.xl2.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.xl2.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.xl2.d3,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.xl2.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.xl3.d1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.xl3.d1,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.xl3.d1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.xl3.d2,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.xl3.d2,2,0,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.xl3.d2,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.xl3.d3,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.xl3.d3,2,1,False,1
+Contact,c library cell,dig,gate poly,dig.xg3.xl3.d3,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.y1,1,0,False,1
+Contact,c library cell,dig,p S/D,dig.xg3.y1,1,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.y1,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3.y1b,1,0,False,2
+Contact,c library cell,dig,p S/D,dig.xg3.y1b,2,0,False,2
+Contact,c library cell,dig,gate poly,dig.xg3.y1b,1,0,False,1
+Contact,c library cell,dig,n S/D,dig.xg3_xn1_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg3_xn2_a_28_68,1,0,False,3
+Contact,c library cell,dig,n S/D,dig.xg3_xn3_a_28_68,1,0,False,3
+Contact,c library cell,dig,gate poly,dout_0,1,1,False,1
+Contact,c library cell,dig,gate poly,dout_1,1,1,False,1
+Contact,c library cell,dig,gate poly,dout_2,1,1,False,1
+Contact,c library cell,dig,gate poly,dout_3,1,1,False,1
+Contact,c library cell,dig,p S/D,dvdd,2,0,False,224
+Contact,c library cell,dig,p S/D,dvdd,1,0,False,68
+Contact,c library cell,dig,ptap,dvss,2,0,False,52
+Contact,c library cell,dig,n S/D,dvss,2,0,False,304
+Contact,c library cell,dig,n S/D,dvss,1,0,False,44
+Contact,c library cell,dig,n S/D,q0,1,0,False,1
+Contact,c library cell,dig,p S/D,q0,1,1,False,1
+Contact,c library cell,dig,n S/D,q1,1,0,False,1
+Contact,c library cell,dig,p S/D,q1,1,1,False,1
+Contact,c library cell,dig,n S/D,q2,1,0,False,1
+Contact,c library cell,dig,p S/D,q2,1,1,False,1
+Contact,c library cell,dig,n S/D,q3,1,0,False,1
+Contact,c library cell,dig,p S/D,q3,1,1,False,1
+Contact,c library cell,dig,n S/D,s0_0,1,0,False,4
+Contact,c library cell,dig,p S/D,s0_0,2,1,False,2
+Contact,c library cell,dig,p S/D,s0_0,2,0,False,2
+Contact,c library cell,dig,n S/D,s0_1,1,0,False,4
+Contact,c library cell,dig,p S/D,s0_1,2,0,False,2
+Contact,c library cell,dig,p S/D,s0_1,2,1,False,2
+Contact,c library cell,dig,n S/D,s0_2,1,0,False,4
+Contact,c library cell,dig,p S/D,s0_2,2,1,False,2
+Contact,c library cell,dig,p S/D,s0_2,2,0,False,2
+Contact,c library cell,dig,n S/D,s0_3,1,0,False,4
+Contact,c library cell,dig,p S/D,s0_3,2,1,False,2
+Contact,c library cell,dig,p S/D,s0_3,2,0,False,2
+Contact,c library cell,dig,n S/D,s1_0,1,0,False,2
+Contact,c library cell,dig,p S/D,s1_0,2,0,False,2
+Contact,c library cell,dig,gate poly,s1_0,1,0,False,1
+Contact,c library cell,dig,n S/D,s1_1,1,0,False,2
+Contact,c library cell,dig,p S/D,s1_1,2,0,False,2
+Contact,c library cell,dig,gate poly,s1_1,1,0,False,1
+Contact,c library cell,dig,n S/D,s1_2,1,0,False,2
+Contact,c library cell,dig,p S/D,s1_2,2,0,False,2
+Contact,c library cell,dig,gate poly,s1_2,1,0,False,1
+Contact,c library cell,dig,n S/D,s1_3,1,0,False,2
+Contact,c library cell,dig,p S/D,s1_3,2,0,False,2
+Contact,c library cell,dig,gate poly,s1_3,1,0,False,1
+Contact,c library cell,dig,n S/D,s2_0,1,0,False,2
+Contact,c library cell,dig,p S/D,s2_0,2,0,False,2
+Contact,c library cell,dig,gate poly,s2_0,1,0,False,1
+Contact,c library cell,dig,n S/D,s2_1,1,0,False,2
+Contact,c library cell,dig,p S/D,s2_1,2,0,False,2
+Contact,c library cell,dig,gate poly,s2_1,1,0,False,1
+Contact,c library cell,dig,n S/D,s2_2,1,0,False,2
+Contact,c library cell,dig,p S/D,s2_2,2,0,False,2
+Contact,c library cell,dig,gate poly,s2_2,1,0,False,1
+Contact,c library cell,dig,n S/D,s2_3,1,0,False,2
+Contact,c library cell,dig,p S/D,s2_3,2,0,False,2
+Contact,c library cell,dig,gate poly,s2_3,1,0,False,1
+Contact,c library cell,ic,gate poly,cnt_clk,2,1,False,1
+Contact,c library cell,ic,gate poly,cnt_clk,1,0,False,1
+Contact,c library cell,ic,p S/D,dvdd,2,0,False,10
+Contact,c library cell,ic,p S/D,dvdd,1,0,False,2
+Contact,c library cell,ic,ptap,dvss,2,0,False,6
+Contact,c library cell,ic,n S/D,dvss,2,0,False,10
+Contact,c library cell,ic,n S/D,dvss,1,0,False,6
+Contact,c library cell,ic,n S/D,ic.clkb,1,0,False,1
+Contact,c library cell,ic,p S/D,ic.clkb,2,1,False,1
+Contact,c library cell,ic,gate poly,ic.clkb,2,1,False,1
+Contact,c library cell,ic,n S/D,ic.p1,1,0,False,2
+Contact,c library cell,ic,p S/D,ic.p1,1,0,False,1
+Contact,c library cell,ic,gate poly,ic.p1,1,0,False,1
+Contact,c library cell,ic,n S/D,ic.p1b,1,0,False,1
+Contact,c library cell,ic,p S/D,ic.p1b,2,1,False,1
+Contact,c library cell,ic,gate poly,ic.p1b,1,0,False,1
+Contact,c library cell,ic,n S/D,ic.p2,1,0,False,2
+Contact,c library cell,ic,p S/D,ic.p2,1,0,False,1
+Contact,c library cell,ic,gate poly,ic.p2,1,0,False,1
+Contact,c library cell,ic,n S/D,ic.p2b,1,0,False,1
+Contact,c library cell,ic,p S/D,ic.p2b,2,1,False,1
+Contact,c library cell,ic,gate poly,ic.p2b,1,0,False,1
+Contact,c library cell,ic,n S/D,ic.phi1,1,0,False,1
+Contact,c library cell,ic,p S/D,ic.phi1,2,0,False,1
+Contact,c library cell,ic,gate poly,ic.phi1,2,0,False,1
+Contact,c library cell,ic,n S/D,ic.phi2,1,0,False,1
+Contact,c library cell,ic,p S/D,ic.phi2,2,0,False,1
+Contact,c library cell,ic,gate poly,ic.phi2,2,0,False,1
+Contact,c library cell,ic,p S/D,ic.xnr1_a_28_440,1,0,False,3
+Contact,c library cell,ic,p S/D,ic.xnr2_a_28_440,1,0,False,3
+Via1,a top wiring,top,Metal1,avss,2,1,False,4
+Via1,b block generator,bias,Metal1,avdd,2,1,False,13
+Via1,b block generator,bias,Metal1,avss,2,1,False,19
+Via1,b block generator,bias,Metal1,bias.nb,2,1,False,15
+Via1,b block generator,bias,Metal1,bias.ns,2,1,False,64
+Via1,b block generator,bias,Metal1,bias.pb,2,1,False,46
+Via1,b block generator,bias,Metal1,bias.su,2,1,False,5
+Via1,b block generator,bias,Metal1,ivref,2,1,False,22
+Via1,b block generator,bias,Metal1,ivrlo,2,1,False,6
+Via1,b block generator,bias,Metal1,pbias0,2,1,False,4
+Via1,b block generator,bias,Metal1,pbias1,2,1,False,4
+Via1,b block generator,bias,Metal1,pbias2,2,1,False,4
+Via1,b block generator,bias,Metal1,pbias3,2,1,False,4
+Via1,b block generator,bias,Metal1,pbias_r,2,1,False,4
+Via1,b block generator,cmp0,Metal1,avdd,2,1,False,5
+Via1,b block generator,cmp0,Metal1,avss,2,1,False,4
+Via1,b block generator,cmp0,Metal1,bot_0,2,1,False,2
+Via1,b block generator,cmp0,Metal1,cmp0.left,2,0,False,6
+Via1,b block generator,cmp0,Metal1,cmp0.left,2,1,False,2
+Via1,b block generator,cmp0,Metal1,cmp0.outa,2,0,False,6
+Via1,b block generator,cmp0,Metal1,cmp0.outa,2,1,False,3
+Via1,b block generator,cmp0,Metal1,cmp0.outb,2,1,False,5
+Via1,b block generator,cmp0,Metal1,cmp0.outc,2,0,False,1
+Via1,b block generator,cmp0,Metal1,cmp0.outc,2,1,False,3
+Via1,b block generator,cmp0,Metal1,cmp0.tail,2,0,False,10
+Via1,b block generator,cmp0,Metal1,cmp0.tail,2,1,False,7
+Via1,b block generator,cmp0,Metal1,dout_0,2,1,False,3
+Via1,b block generator,cmp0,Metal1,pbias0,2,1,False,3
+Via1,b block generator,cmp0,Metal1,vref,2,1,False,2
+Via1,b block generator,cmp1,Metal1,avdd,2,1,False,5
+Via1,b block generator,cmp1,Metal1,avss,2,1,False,4
+Via1,b block generator,cmp1,Metal1,bot_1,2,1,False,2
+Via1,b block generator,cmp1,Metal1,cmp1.left,2,0,False,6
+Via1,b block generator,cmp1,Metal1,cmp1.left,2,1,False,2
+Via1,b block generator,cmp1,Metal1,cmp1.outa,2,0,False,6
+Via1,b block generator,cmp1,Metal1,cmp1.outa,2,1,False,3
+Via1,b block generator,cmp1,Metal1,cmp1.outb,2,1,False,5
+Via1,b block generator,cmp1,Metal1,cmp1.outc,2,0,False,1
+Via1,b block generator,cmp1,Metal1,cmp1.outc,2,1,False,3
+Via1,b block generator,cmp1,Metal1,cmp1.tail,2,0,False,10
+Via1,b block generator,cmp1,Metal1,cmp1.tail,2,1,False,7
+Via1,b block generator,cmp1,Metal1,dout_1,2,1,False,3
+Via1,b block generator,cmp1,Metal1,pbias1,2,1,False,3
+Via1,b block generator,cmp1,Metal1,vref,2,1,False,2
+Via1,b block generator,cmp2,Metal1,avdd,2,1,False,5
+Via1,b block generator,cmp2,Metal1,avss,2,1,False,4
+Via1,b block generator,cmp2,Metal1,bot_2,2,1,False,2
+Via1,b block generator,cmp2,Metal1,cmp2.left,2,0,False,6
+Via1,b block generator,cmp2,Metal1,cmp2.left,2,1,False,2
+Via1,b block generator,cmp2,Metal1,cmp2.outa,2,0,False,6
+Via1,b block generator,cmp2,Metal1,cmp2.outa,2,1,False,3
+Via1,b block generator,cmp2,Metal1,cmp2.outb,2,1,False,5
+Via1,b block generator,cmp2,Metal1,cmp2.outc,2,0,False,1
+Via1,b block generator,cmp2,Metal1,cmp2.outc,2,1,False,3
+Via1,b block generator,cmp2,Metal1,cmp2.tail,2,1,False,7
+Via1,b block generator,cmp2,Metal1,cmp2.tail,2,0,False,10
+Via1,b block generator,cmp2,Metal1,dout_2,2,1,False,3
+Via1,b block generator,cmp2,Metal1,pbias2,2,1,False,3
+Via1,b block generator,cmp2,Metal1,vref,2,1,False,2
+Via1,b block generator,cmp3,Metal1,avdd,2,1,False,5
+Via1,b block generator,cmp3,Metal1,avss,2,1,False,4
+Via1,b block generator,cmp3,Metal1,bot_3,2,1,False,2
+Via1,b block generator,cmp3,Metal1,cmp3.left,2,0,False,6
+Via1,b block generator,cmp3,Metal1,cmp3.left,2,1,False,2
+Via1,b block generator,cmp3,Metal1,cmp3.outa,2,0,False,6
+Via1,b block generator,cmp3,Metal1,cmp3.outa,2,1,False,3
+Via1,b block generator,cmp3,Metal1,cmp3.outb,2,1,False,5
+Via1,b block generator,cmp3,Metal1,cmp3.outc,2,0,False,1
+Via1,b block generator,cmp3,Metal1,cmp3.outc,2,1,False,3
+Via1,b block generator,cmp3,Metal1,cmp3.tail,2,1,False,7
+Via1,b block generator,cmp3,Metal1,cmp3.tail,2,0,False,10
+Via1,b block generator,cmp3,Metal1,dout_3,2,1,False,3
+Via1,b block generator,cmp3,Metal1,pbias3,2,1,False,3
+Via1,b block generator,cmp3,Metal1,vref,2,1,False,2
+Via1,b block generator,ic,Metal1,$417,2,1,False,2
+Via1,b block generator,ic,Metal1,$418,2,1,False,2
+Via1,b block generator,ic,Metal1,$419,2,1,False,2
+Via1,b block generator,ic,Metal1,$421,2,1,False,2
+Via1,b block generator,ic,Metal1,$422,2,1,False,2
+Via1,b block generator,ic,Metal1,$442,2,1,False,2
+Via1,b block generator,ic,Metal1,$444,2,1,False,2
+Via1,b block generator,ic,Metal1,$446,2,1,False,2
+Via1,b block generator,ic,Metal1,$448,2,1,False,2
+Via1,b block generator,ic,Metal1,avdd,2,1,False,3
+Via1,b block generator,ic,Metal1,avss,2,1,False,2
+Via1,b block generator,ic,Metal1,cnt_clk,2,0,False,1
+Via1,b block generator,ic,Metal1,cnt_clk,2,1,False,1
+Via1,b block generator,ic,Metal1,ic.a,2,1,False,3
+Via1,b block generator,ic,Metal1,ic.clkb,2,1,False,1
+Via1,b block generator,ic,Metal1,ic.clkb,2,0,False,1
+Via1,b block generator,ic,Metal1,ic.ct,2,0,True,1
+Via1,b block generator,ic,Metal1,ic.d1,2,1,False,10
+Via1,b block generator,ic,Metal1,ic.d2,2,1,False,8
+Via1,b block generator,ic,Metal1,ic.dl,2,1,False,1
+Via1,b block generator,ic,Metal1,ic.fh1,2,1,False,29
+Via1,b block generator,ic,Metal1,ic.fh2,2,1,False,28
+Via1,b block generator,ic,Metal1,ic.nb,2,1,False,26
+Via1,b block generator,ic,Metal1,ic.ncm,2,1,False,2
+Via1,b block generator,ic,Metal1,ic.p1,2,1,False,2
+Via1,b block generator,ic,Metal1,ic.p1b,2,1,False,1
+Via1,b block generator,ic,Metal1,ic.p1b,2,0,False,1
+Via1,b block generator,ic,Metal1,ic.p2,2,1,False,2
+Via1,b block generator,ic,Metal1,ic.p2b,2,0,False,1
+Via1,b block generator,ic,Metal1,ic.p2b,2,1,False,1
+Via1,b block generator,ic,Metal1,ic.pcm,2,1,False,3
+Via1,b block generator,ic,Metal1,ic.phi1,2,0,False,2
+Via1,b block generator,ic,Metal1,ic.phi1,2,1,False,1
+Via1,b block generator,ic,Metal1,ic.phi2,2,0,False,2
+Via1,b block generator,ic,Metal1,ic.phi2,2,1,False,1
+Via1,b block generator,ic,Metal1,ic.s1,2,1,False,7
+Via1,b block generator,ic,Metal1,ic.s2,2,1,False,7
+Via1,b block generator,ic,Metal1,ic.sl1,2,1,False,2
+Via1,b block generator,ic,Metal1,ic.sl2,2,1,False,3
+Via1,b block generator,ic,Metal1,ic.ts,2,1,False,26
+Via1,b block generator,ic,Metal1,ic.vcasn,2,1,False,3
+Via1,b block generator,ic,Metal1,ic.vcasp,2,1,False,21
+Via1,b block generator,ic,Metal1,ic.vg,2,1,False,1
+Via1,b block generator,ic,Metal1,ic.vref,2,1,False,4
+Via1,b block generator,ic,Metal1,pbias_r,2,1,False,7
+Via1,b block generator,ic,Metal1,vramp,2,1,False,2
+Via1,b block generator,midref,Metal1,$369,2,1,False,2
+Via1,b block generator,midref,Metal1,$373,2,1,False,2
+Via1,b block generator,midref,Metal1,$374,2,1,False,2
+Via1,b block generator,midref,Metal1,avdd,2,1,False,1
+Via1,b block generator,midref,Metal1,midref.a,2,1,False,1
+Via1,b block generator,midref,Metal1,midref.a,2,0,False,2
+Via1,b block generator,midref,Metal1,midref.b,2,0,False,10
+Via1,b block generator,midref,Metal1,midref.b,2,1,False,2
+Via1,b block generator,midref,Metal1,midref.n,2,1,False,5
+Via1,b block generator,midref,Metal1,midref.p,2,0,False,28
+Via1,b block generator,midref,Metal1,midref.pb,2,1,False,2
+Via1,b block generator,midref,Metal1,midref.vin,2,1,False,1
+Via1,b block generator,ramp,Metal1,ramp_rst,2,0,True,1
+Via1,b block generator,ramp,Metal1,vramp,2,1,False,1
+Via1,b block generator,ramp,Metal1,vrlo,2,1,False,1
+Via1,b block generator,sw0,Metal1,bot_0,2,1,False,1
+Via1,b block generator,sw0,Metal1,s0_0,2,1,False,2
+Via1,b block generator,sw0,Metal1,s1_0,2,1,False,2
+Via1,b block generator,sw0,Metal1,s2_0,2,1,False,1
+Via1,b block generator,sw0,Metal1,sw0.s0b,2,1,False,2
+Via1,b block generator,sw0,Metal1,sw0.s1b,2,1,False,2
+Via1,b block generator,sw0,Metal1,sw0.top,2,1,True,1
+Via1,b block generator,sw0,Metal1,vin,2,1,False,1
+Via1,b block generator,sw0,Metal1,vramp,2,1,False,1
+Via1,b block generator,sw0,Metal1,vref,2,1,False,1
+Via1,b block generator,sw1,Metal1,bot_1,2,1,False,1
+Via1,b block generator,sw1,Metal1,s0_1,2,1,False,2
+Via1,b block generator,sw1,Metal1,s1_1,2,1,False,2
+Via1,b block generator,sw1,Metal1,s2_1,2,1,False,1
+Via1,b block generator,sw1,Metal1,sw1.s0b,2,1,False,2
+Via1,b block generator,sw1,Metal1,sw1.s1b,2,1,False,2
+Via1,b block generator,sw1,Metal1,sw1.top,2,1,True,1
+Via1,b block generator,sw1,Metal1,vin,2,1,False,1
+Via1,b block generator,sw1,Metal1,vramp,2,1,False,1
+Via1,b block generator,sw1,Metal1,vref,2,1,False,1
+Via1,b block generator,sw2,Metal1,bot_2,2,1,False,1
+Via1,b block generator,sw2,Metal1,s0_2,2,1,False,2
+Via1,b block generator,sw2,Metal1,s1_2,2,1,False,2
+Via1,b block generator,sw2,Metal1,s2_2,2,1,False,1
+Via1,b block generator,sw2,Metal1,sw2.s0b,2,1,False,2
+Via1,b block generator,sw2,Metal1,sw2.s1b,2,1,False,2
+Via1,b block generator,sw2,Metal1,sw2.top,2,1,True,1
+Via1,b block generator,sw2,Metal1,vin,2,1,False,1
+Via1,b block generator,sw2,Metal1,vramp,2,1,False,1
+Via1,b block generator,sw2,Metal1,vref,2,1,False,1
+Via1,b block generator,sw3,Metal1,bot_3,2,1,False,1
+Via1,b block generator,sw3,Metal1,s0_3,2,1,False,2
+Via1,b block generator,sw3,Metal1,s1_3,2,1,False,2
+Via1,b block generator,sw3,Metal1,s2_3,2,1,False,1
+Via1,b block generator,sw3,Metal1,sw3.s0b,2,1,False,2
+Via1,b block generator,sw3,Metal1,sw3.s1b,2,1,False,2
+Via1,b block generator,sw3,Metal1,sw3.top,2,1,True,1
+Via1,b block generator,sw3,Metal1,vin,2,1,False,1
+Via1,b block generator,sw3,Metal1,vramp,2,1,False,1
+Via1,b block generator,sw3,Metal1,vref,2,1,False,1
+Via1,b block generator,vrlo,Metal1,avdd,2,1,False,2
+Via1,b block generator,vrlo,Metal1,avss,2,1,False,1
+Via1,b block generator,vrlo,Metal1,ivrlo,2,1,False,3
+Via1,b block generator,vrlo,Metal1,vrlo,2,1,False,16
+Via1,b block generator,vrlo,Metal1,vrlo.d1,2,1,False,10
+Via1,b block generator,vrlo,Metal1,vrlo.g,2,1,False,8
+Via1,b block generator,vrlo,Metal1,vrlo.pb,2,1,False,4
+Via1,b block generator,vrlo,Metal1,vrlo.tap,2,1,False,3
+Via1,b block generator,vrlo,Metal1,vrlo.ts,2,1,False,8
+Via1,c library cell,dig,Metal1,dig.xc0_xff_a_28_68,2,0,False,1
+Via1,c library cell,dig,Metal1,dig.xc0_xff_a_28_68,2,1,False,1
+Via1,c library cell,dig,Metal1,dig.xc0_xff_a_332_68,2,0,False,2
+Via1,c library cell,dig,Metal1,dig.xc1_xff_a_332_68,2,0,False,2
+Via1,c library cell,dig,Metal1,dig.xc2_xff_a_28_68,2,0,False,1
+Via1,c library cell,dig,Metal1,dig.xc2_xff_a_28_68,2,1,False,1
+Via1,c library cell,dig,Metal1,dig.xc2_xff_a_332_68,2,0,False,2
+Via1,c library cell,dig,Metal1,dig.xc3_xff_a_332_68,2,0,False,1
+Via1,c library cell,dig,Metal1,dig.xf0_a_28_68,2,0,False,2
+Via1,c library cell,dig,Metal1,dig.xf0_a_332_68,2,1,False,1
+Via1,c library cell,dig,Metal1,dig.xf1_a_28_68,2,0,False,1
+Via1,c library cell,dig,Metal1,dig.xf1_a_332_68,2,0,False,1
+Via1,c library cell,dig,Metal1,dig.xf1_a_332_68,2,1,False,1
+Via1,c library cell,dig,Metal1,dig.xf2_a_28_68,2,0,False,1
+Via1,c library cell,dig,Metal1,dig.xf2_a_332_68,2,1,False,1
+Via1,c library cell,dig,Metal1,dig.xf3_a_28_68,2,0,False,1
+Via1,c library cell,dig,Metal1,dig.xf3_a_332_68,2,1,False,1
+Via1,r router,dig,Metal1,acq,2,0,True,1
+Via1,r router,dig,Metal1,cnt_clk,2,0,False,8
+Via1,r router,dig,Metal1,dig.t0,2,1,False,2
+Via1,r router,dig,Metal1,dig.t0,2,0,False,1
+Via1,r router,dig,Metal1,dig.t1,2,1,False,2
+Via1,r router,dig,Metal1,dig.t1,2,0,False,1
+Via1,r router,dig,Metal1,dig.t2,2,1,False,2
+Via1,r router,dig,Metal1,dig.t2,2,0,False,1
+Via1,r router,dig,Metal1,dig.t3,2,1,False,2
+Via1,r router,dig,Metal1,dig.xc1_xff_a_28_68,2,0,False,1
+Via1,r router,dig,Metal1,dig.xc1_xff_a_28_68,2,1,False,1
+Via1,r router,dig,Metal1,dig.xc3_xff_a_28_68,2,0,False,1
+Via1,r router,dig,Metal1,dig.xc3_xff_a_28_68,2,1,False,1
+Via1,r router,dig,Metal1,dig.xc3_xff_a_332_68,2,0,False,1
+Via1,r router,dig,Metal1,dig.xf0_a_332_68,2,0,False,1
+Via1,r router,dig,Metal1,dig.xf1_a_28_68,2,0,False,1
+Via1,r router,dig,Metal1,dig.xf2_a_28_68,2,0,False,1
+Via1,r router,dig,Metal1,dig.xf2_a_332_68,2,0,False,1
+Via1,r router,dig,Metal1,dig.xf3_a_28_68,2,0,False,1
+Via1,r router,dig,Metal1,dig.xf3_a_332_68,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.a1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg0.a1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.a1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.a2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.a2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg0.b1,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg0.b1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.b2,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg0.clkinb,2,0,False,3
+Via1,r router,dig,Metal1,dig.xg0.clkinbb,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.k1,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg0.k2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg0.k2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.k3,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg0.m1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.m1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg0.m2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg0.m2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.m3,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg0.m3,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.n1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.n2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg0.n2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.n2d,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.x1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.x2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.xl1.d1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.xl1.d2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.xl1.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.xl2.d1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.xl2.d2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.xl2.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.xl3.d1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.xl3.d1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.xl3.d2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg0.xl3.d2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.xl3.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg0.y1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg0.y1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.y1b,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg0.y1b,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg1.a1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg1.a1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.a1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.a2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg1.a2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.b1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.b1,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg1.b2,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg1.clkinb,2,0,False,3
+Via1,r router,dig,Metal1,dig.xg1.clkinbb,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.k1,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg1.k2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg1.k2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.k3,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg1.m1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.m1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg1.m2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.m2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg1.m3,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.m3,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg1.n1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.n2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg1.n2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.n2d,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.x1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.x2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.xl1.d1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.xl1.d2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.xl1.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.xl2.d1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.xl2.d2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.xl2.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.xl3.d1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.xl3.d1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.xl3.d2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg1.xl3.d2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.xl3.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg1.y1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg1.y1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.y1b,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg1.y1b,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.a1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg2.a1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.a1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.a2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg2.a2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.b1,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg2.b1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.b2,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg2.clkinb,2,0,False,3
+Via1,r router,dig,Metal1,dig.xg2.clkinbb,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.k1,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg2.k2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg2.k2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.k3,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg2.m1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg2.m1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.m2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg2.m2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.m3,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg2.m3,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.n1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.n2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.n2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg2.n2d,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.x1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.x2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.xl1.d1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.xl1.d2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.xl1.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.xl2.d1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.xl2.d2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.xl2.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.xl3.d1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg2.xl3.d1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.xl3.d2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.xl3.d2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg2.xl3.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg2.y1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg2.y1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.y1b,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg2.y1b,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.a1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg3.a1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.a1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.a2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.a2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg3.b1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.b1,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg3.b2,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg3.clkinb,2,0,False,3
+Via1,r router,dig,Metal1,dig.xg3.clkinbb,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.k1,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg3.k2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.k2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg3.k3,2,1,False,2
+Via1,r router,dig,Metal1,dig.xg3.m1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg3.m1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.m2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg3.m2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.m3,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.m3,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg3.n1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.n2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg3.n2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.n2d,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.x1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.x2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.xl1.d1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.xl1.d2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.xl1.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.xl2.d1,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.xl2.d2,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.xl2.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.xl3.d1,1,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.xl3.d1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.xl3.d2,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg3.xl3.d2,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.xl3.d3,2,0,False,2
+Via1,r router,dig,Metal1,dig.xg3.y1,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg3.y1,2,0,False,1
+Via1,r router,dig,Metal1,dig.xg3.y1b,2,1,False,1
+Via1,r router,dig,Metal1,dig.xg3.y1b,2,0,False,1
+Via1,r router,dig,Metal1,dout_0,2,0,False,1
+Via1,r router,dig,Metal1,dout_1,2,0,False,1
+Via1,r router,dig,Metal1,dout_2,2,0,False,1
+Via1,r router,dig,Metal1,dout_3,2,0,False,1
+Via1,r router,dig,Metal1,q0,2,0,True,1
+Via1,r router,dig,Metal1,q1,2,0,True,1
+Via1,r router,dig,Metal1,q2,2,0,True,1
+Via1,r router,dig,Metal1,q3,2,0,True,1
+Via1,r router,dig,Metal1,s0_0,2,0,False,1
+Via1,r router,dig,Metal1,s0_1,2,0,False,1
+Via1,r router,dig,Metal1,s0_2,2,0,False,1
+Via1,r router,dig,Metal1,s0_3,2,0,False,1
+Via1,r router,dig,Metal1,s1_0,2,1,False,1
+Via1,r router,dig,Metal1,s1_0,2,0,False,1
+Via1,r router,dig,Metal1,s1_1,2,0,False,1
+Via1,r router,dig,Metal1,s1_1,2,1,False,1
+Via1,r router,dig,Metal1,s1_2,2,1,False,1
+Via1,r router,dig,Metal1,s1_2,2,0,False,1
+Via1,r router,dig,Metal1,s1_3,2,0,False,1
+Via1,r router,dig,Metal1,s1_3,2,1,False,1
+Via1,r router,dig,Metal1,s2_0,2,0,False,2
+Via1,r router,dig,Metal1,s2_1,2,0,False,2
+Via1,r router,dig,Metal1,s2_2,2,0,False,2
+Via1,r router,dig,Metal1,s2_3,2,0,False,2
+Via2,a top wiring,top,Metal2,avss,2,1,False,5
+Via2,a top wiring,top,Metal2,cnt_clk,2,1,False,1
+Via2,a top wiring,top,Metal2,ivref,2,1,False,2
+Via2,a top wiring,top,Metal2,ivrlo,2,1,False,4
+Via2,a top wiring,top,Metal2,pbias0,2,1,False,4
+Via2,a top wiring,top,Metal2,pbias1,2,1,False,4
+Via2,a top wiring,top,Metal2,pbias2,2,1,False,4
+Via2,a top wiring,top,Metal2,pbias3,2,1,False,4
+Via2,a top wiring,top,Metal2,pbias_r,2,1,False,2
+Via2,a top wiring,top,Metal2,ramp_rst,2,1,False,1
+Via2,a top wiring,top,Metal2,s0_0,2,1,False,3
+Via2,a top wiring,top,Metal2,s0_1,2,1,False,3
+Via2,a top wiring,top,Metal2,s0_2,2,1,False,3
+Via2,a top wiring,top,Metal2,s0_3,2,1,False,3
+Via2,a top wiring,top,Metal2,s1_0,2,1,False,3
+Via2,a top wiring,top,Metal2,s1_1,2,1,False,3
+Via2,a top wiring,top,Metal2,s1_2,2,1,False,3
+Via2,a top wiring,top,Metal2,s1_3,2,1,False,3
+Via2,a top wiring,top,Metal2,s2_0,2,1,False,3
+Via2,a top wiring,top,Metal2,s2_1,2,1,False,3
+Via2,a top wiring,top,Metal2,s2_2,2,1,False,3
+Via2,a top wiring,top,Metal2,s2_3,2,1,False,3
+Via2,a top wiring,top,Metal2,vin,2,1,False,4
+Via2,a top wiring,top,Metal2,vramp,2,1,False,6
+Via2,a top wiring,top,Metal2,vref,2,1,False,8
+Via2,a top wiring,top,Metal2,vrlo,2,1,False,1
+Via2,b block generator,bias,Metal2,avdd,2,1,False,13
+Via2,b block generator,bias,Metal2,avss,2,1,False,19
+Via2,b block generator,bias,Metal2,bias.nb,2,1,False,16
+Via2,b block generator,bias,Metal2,bias.ns,2,1,False,20
+Via2,b block generator,bias,Metal2,bias.pb,2,1,False,32
+Via2,b block generator,bias,Metal2,bias.su,2,1,False,3
+Via2,b block generator,bias,Metal2,ivref,2,1,False,4
+Via2,b block generator,bias,Metal2,ivrlo,2,1,False,4
+Via2,b block generator,bias,Metal2,pbias0,2,1,False,4
+Via2,b block generator,bias,Metal2,pbias1,2,1,False,4
+Via2,b block generator,bias,Metal2,pbias2,2,1,False,4
+Via2,b block generator,bias,Metal2,pbias3,2,1,False,4
+Via2,b block generator,bias,Metal2,pbias_r,2,1,False,4
+Via2,b block generator,cmp0,Metal2,avdd,2,1,False,2
+Via2,b block generator,cmp0,Metal2,avss,2,1,False,4
+Via2,b block generator,cmp0,Metal2,bot_0,2,1,False,2
+Via2,b block generator,cmp0,Metal2,cmp0.left,2,1,False,4
+Via2,b block generator,cmp0,Metal2,cmp0.outa,2,1,False,4
+Via2,b block generator,cmp0,Metal2,cmp0.outb,2,1,False,4
+Via2,b block generator,cmp0,Metal2,cmp0.outc,2,1,False,4
+Via2,b block generator,cmp0,Metal2,cmp0.tail,2,1,False,3
+Via2,b block generator,cmp0,Metal2,dout_0,2,1,False,2
+Via2,b block generator,cmp0,Metal2,pbias0,2,1,False,2
+Via2,b block generator,cmp0,Metal2,vref,2,1,False,2
+Via2,b block generator,cmp1,Metal2,avdd,2,1,False,2
+Via2,b block generator,cmp1,Metal2,avss,2,1,False,4
+Via2,b block generator,cmp1,Metal2,bot_1,2,1,False,2
+Via2,b block generator,cmp1,Metal2,cmp1.left,2,1,False,4
+Via2,b block generator,cmp1,Metal2,cmp1.outa,2,1,False,4
+Via2,b block generator,cmp1,Metal2,cmp1.outb,2,1,False,4
+Via2,b block generator,cmp1,Metal2,cmp1.outc,2,1,False,4
+Via2,b block generator,cmp1,Metal2,cmp1.tail,2,1,False,3
+Via2,b block generator,cmp1,Metal2,dout_1,2,1,False,2
+Via2,b block generator,cmp1,Metal2,pbias1,2,1,False,2
+Via2,b block generator,cmp1,Metal2,vref,2,1,False,2
+Via2,b block generator,cmp2,Metal2,avdd,2,1,False,2
+Via2,b block generator,cmp2,Metal2,avss,2,1,False,4
+Via2,b block generator,cmp2,Metal2,bot_2,2,1,False,2
+Via2,b block generator,cmp2,Metal2,cmp2.left,2,1,False,4
+Via2,b block generator,cmp2,Metal2,cmp2.outa,2,1,False,4
+Via2,b block generator,cmp2,Metal2,cmp2.outb,2,1,False,4
+Via2,b block generator,cmp2,Metal2,cmp2.outc,2,1,False,4
+Via2,b block generator,cmp2,Metal2,cmp2.tail,2,1,False,3
+Via2,b block generator,cmp2,Metal2,dout_2,2,1,False,2
+Via2,b block generator,cmp2,Metal2,pbias2,2,1,False,2
+Via2,b block generator,cmp2,Metal2,vref,2,1,False,2
+Via2,b block generator,cmp3,Metal2,avdd,2,1,False,2
+Via2,b block generator,cmp3,Metal2,avss,2,1,False,4
+Via2,b block generator,cmp3,Metal2,bot_3,2,1,False,2
+Via2,b block generator,cmp3,Metal2,cmp3.left,2,1,False,4
+Via2,b block generator,cmp3,Metal2,cmp3.outa,2,1,False,4
+Via2,b block generator,cmp3,Metal2,cmp3.outb,2,1,False,4
+Via2,b block generator,cmp3,Metal2,cmp3.outc,2,1,False,4
+Via2,b block generator,cmp3,Metal2,cmp3.tail,2,1,False,3
+Via2,b block generator,cmp3,Metal2,dout_3,2,1,False,2
+Via2,b block generator,cmp3,Metal2,pbias3,2,1,False,2
+Via2,b block generator,cmp3,Metal2,vref,2,1,False,2
+Via2,b block generator,ic,Metal2,avdd,2,1,False,2
+Via2,b block generator,ic,Metal2,avss,2,1,False,2
+Via2,b block generator,ic,Metal2,cnt_clk,2,1,False,2
+Via2,b block generator,ic,Metal2,ic.a,2,1,False,7
+Via2,b block generator,ic,Metal2,ic.ct,2,1,True,1
+Via2,b block generator,ic,Metal2,ic.d1,2,1,False,2
+Via2,b block generator,ic,Metal2,ic.d2,2,1,False,2
+Via2,b block generator,ic,Metal2,ic.dl,2,1,False,3
+Via2,b block generator,ic,Metal2,ic.fh1,2,1,False,5
+Via2,b block generator,ic,Metal2,ic.fh2,2,1,False,5
+Via2,b block generator,ic,Metal2,ic.nb,2,1,False,9
+Via2,b block generator,ic,Metal2,ic.ncm,2,1,False,2
+Via2,b block generator,ic,Metal2,ic.p1,2,1,False,3
+Via2,b block generator,ic,Metal2,ic.p1,2,0,False,1
+Via2,b block generator,ic,Metal2,ic.p2,2,0,False,1
+Via2,b block generator,ic,Metal2,ic.p2,2,1,False,3
+Via2,b block generator,ic,Metal2,ic.phi1,2,1,False,3
+Via2,b block generator,ic,Metal2,ic.phi1,2,0,False,1
+Via2,b block generator,ic,Metal2,ic.phi2,2,1,False,3
+Via2,b block generator,ic,Metal2,ic.phi2,2,0,False,1
+Via2,b block generator,ic,Metal2,ic.s1,2,1,False,4
+Via2,b block generator,ic,Metal2,ic.s2,2,1,False,3
+Via2,b block generator,ic,Metal2,ic.sl1,2,1,False,2
+Via2,b block generator,ic,Metal2,ic.sl2,2,1,False,2
+Via2,b block generator,ic,Metal2,ic.ts,2,1,False,3
+Via2,b block generator,ic,Metal2,ic.vcasn,2,1,False,9
+Via2,b block generator,ic,Metal2,ic.vcasp,2,1,False,5
+Via2,b block generator,ic,Metal2,ic.vg,2,1,False,5
+Via2,b block generator,ic,Metal2,ic.vref,2,1,False,2
+Via2,b block generator,ic,Metal2,pbias_r,2,1,False,2
+Via2,b block generator,ic,Metal2,vramp,2,1,False,2
+Via2,b block generator,midref,Metal2,avdd,2,1,False,1
+Via2,b block generator,midref,Metal2,midref.a,2,1,False,3
+Via2,b block generator,midref,Metal2,midref.b,2,1,False,2
+Via2,b block generator,midref,Metal2,midref.n,2,1,False,5
+Via2,b block generator,midref,Metal2,midref.pb,2,1,False,2
+Via2,b block generator,midref,Metal2,midref.vin,2,1,False,5
+Via2,b block generator,ramp,Metal2,ramp_rst,2,1,False,1
+Via2,b block generator,sw0,Metal2,bot_0,2,1,False,1
+Via2,b block generator,sw0,Metal2,s0_0,2,1,False,1
+Via2,b block generator,sw0,Metal2,s1_0,2,1,False,1
+Via2,b block generator,sw0,Metal2,s2_0,2,1,False,1
+Via2,b block generator,sw0,Metal2,sw0.top,2,1,True,1
+Via2,b block generator,sw0,Metal2,vin,2,1,False,1
+Via2,b block generator,sw0,Metal2,vramp,2,1,False,1
+Via2,b block generator,sw0,Metal2,vref,2,1,False,1
+Via2,b block generator,sw1,Metal2,bot_1,2,1,False,1
+Via2,b block generator,sw1,Metal2,s0_1,2,1,False,1
+Via2,b block generator,sw1,Metal2,s1_1,2,1,False,1
+Via2,b block generator,sw1,Metal2,s2_1,2,1,False,1
+Via2,b block generator,sw1,Metal2,sw1.top,2,1,True,1
+Via2,b block generator,sw1,Metal2,vin,2,1,False,1
+Via2,b block generator,sw1,Metal2,vramp,2,1,False,1
+Via2,b block generator,sw1,Metal2,vref,2,1,False,1
+Via2,b block generator,sw2,Metal2,bot_2,2,1,False,1
+Via2,b block generator,sw2,Metal2,s0_2,2,1,False,1
+Via2,b block generator,sw2,Metal2,s1_2,2,1,False,1
+Via2,b block generator,sw2,Metal2,s2_2,2,1,False,1
+Via2,b block generator,sw2,Metal2,sw2.top,2,1,True,1
+Via2,b block generator,sw2,Metal2,vin,2,1,False,1
+Via2,b block generator,sw2,Metal2,vramp,2,1,False,1
+Via2,b block generator,sw2,Metal2,vref,2,1,False,1
+Via2,b block generator,sw3,Metal2,bot_3,2,1,False,1
+Via2,b block generator,sw3,Metal2,s0_3,2,1,False,1
+Via2,b block generator,sw3,Metal2,s1_3,2,1,False,1
+Via2,b block generator,sw3,Metal2,s2_3,2,1,False,1
+Via2,b block generator,sw3,Metal2,sw3.top,2,1,True,1
+Via2,b block generator,sw3,Metal2,vin,2,1,False,1
+Via2,b block generator,sw3,Metal2,vramp,2,1,False,1
+Via2,b block generator,sw3,Metal2,vref,2,1,False,1
+Via2,b block generator,vrlo,Metal2,avdd,2,1,False,2
+Via2,b block generator,vrlo,Metal2,avss,2,1,False,1
+Via2,b block generator,vrlo,Metal2,ivrlo,2,1,False,1
+Via2,b block generator,vrlo,Metal2,vrlo,2,1,False,4
+Via2,b block generator,vrlo,Metal2,vrlo.d1,2,1,False,2
+Via2,b block generator,vrlo,Metal2,vrlo.g,2,1,False,3
+Via2,b block generator,vrlo,Metal2,vrlo.pb,2,1,False,2
+Via2,b block generator,vrlo,Metal2,vrlo.tap,2,1,False,2
+Via2,b block generator,vrlo,Metal2,vrlo.ts,2,1,False,2
+Via2,r router,dig,Metal2,acq,2,0,False,1
+Via2,r router,dig,Metal2,cnt_clk,2,0,False,8
+Via2,r router,dig,Metal2,dig.t0,2,0,False,3
+Via2,r router,dig,Metal2,dig.t1,2,0,False,3
+Via2,r router,dig,Metal2,dig.t2,2,0,False,3
+Via2,r router,dig,Metal2,dig.t3,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg0.a1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg0.a2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg0.b1,2,0,False,3
+Via2,r router,dig,Metal2,dig.xg0.b2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg0.clkinb,2,0,False,3
+Via2,r router,dig,Metal2,dig.xg0.k1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg0.k3,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg0.m1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg0.n1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg0.xl3.d1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg0.xl3.d2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg0.y1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg1.a1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg1.a2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg1.b1,2,0,False,3
+Via2,r router,dig,Metal2,dig.xg1.b2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg1.clkinb,2,0,False,3
+Via2,r router,dig,Metal2,dig.xg1.k1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg1.k3,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg1.m1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg1.n1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg1.xl3.d1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg1.xl3.d2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg1.y1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg2.a1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg2.a2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg2.b1,2,0,False,3
+Via2,r router,dig,Metal2,dig.xg2.b2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg2.clkinb,2,0,False,3
+Via2,r router,dig,Metal2,dig.xg2.k1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg2.k3,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg2.m1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg2.n1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg2.xl3.d1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg2.xl3.d2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg2.y1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg3.a1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg3.a2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg3.b1,2,0,False,3
+Via2,r router,dig,Metal2,dig.xg3.b2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg3.clkinb,2,0,False,3
+Via2,r router,dig,Metal2,dig.xg3.k1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg3.k3,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg3.m1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg3.n1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg3.xl3.d1,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg3.xl3.d2,2,0,False,2
+Via2,r router,dig,Metal2,dig.xg3.y1,2,0,False,2
+Via2,r router,dig,Metal2,q0,2,0,False,2
+Via2,r router,dig,Metal2,q1,2,0,False,2
+Via2,r router,dig,Metal2,q2,2,0,False,2
+Via2,r router,dig,Metal2,q3,2,0,False,2
+Via2,r router,dig,Metal2,s1_0,2,0,False,2
+Via2,r router,dig,Metal2,s1_1,2,0,False,2
+Via2,r router,dig,Metal2,s1_2,2,0,False,2
+Via2,r router,dig,Metal2,s1_3,2,0,False,2
+Via2,w island wrapper,dig,Metal2,acq,2,1,False,1
+Via2,w island wrapper,dig,Metal2,cnt_clk,2,1,False,4
+Via2,w island wrapper,dig,Metal2,dout_0,2,1,False,1
+Via2,w island wrapper,dig,Metal2,dout_1,2,1,False,1
+Via2,w island wrapper,dig,Metal2,dout_2,2,1,False,1
+Via2,w island wrapper,dig,Metal2,dout_3,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s0_0,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s0_1,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s0_2,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s0_3,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s1_0,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s1_1,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s1_2,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s1_3,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s2_0,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s2_1,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s2_2,2,1,False,1
+Via2,w island wrapper,dig,Metal2,s2_3,2,1,False,1
+Via3,a top wiring,top,Metal3,avss,2,1,False,26
+Via3,a top wiring,top,Metal3,cnt_clk,2,1,False,3
+Via3,a top wiring,top,Metal3,ramp_rst,2,1,False,2
+Via3,b block generator,ic,Metal3,ic.ct,2,1,True,1
+Via3,b block generator,midref,Metal3,avdd,2,1,False,1
+Via3,b block generator,sw0,Metal3,bot_0,2,1,False,2
+Via3,b block generator,sw0,Metal3,sw0.top,2,1,True,1
+Via3,b block generator,sw1,Metal3,bot_1,2,1,False,2
+Via3,b block generator,sw1,Metal3,sw1.top,2,1,True,1
+Via3,b block generator,sw2,Metal3,bot_2,2,1,False,2
+Via3,b block generator,sw2,Metal3,sw2.top,2,1,True,1
+Via3,b block generator,sw3,Metal3,bot_3,2,1,False,2
+Via3,b block generator,sw3,Metal3,sw3.top,2,1,True,1
+Via4,a top wiring,top,Metal4,ramp_rst,2,1,False,2
+Via4,b block generator,ic,Metal4,ic.ct,2,1,True,1
+Via4,b block generator,sw0,Metal4,bot_0,2,1,False,2
+Via4,b block generator,sw0,Metal4,sw0.top,2,1,False,1
+Via4,b block generator,sw1,Metal4,bot_1,2,1,False,2
+Via4,b block generator,sw1,Metal4,sw1.top,2,1,False,1
+Via4,b block generator,sw2,Metal4,bot_2,2,1,False,2
+Via4,b block generator,sw2,Metal4,sw2.top,2,1,False,1
+Via4,b block generator,sw3,Metal4,bot_3,2,1,False,2
+Via4,b block generator,sw3,Metal4,sw3.top,2,1,False,1

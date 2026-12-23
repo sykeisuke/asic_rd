@@ -1,0 +1,289 @@
+{
+  "variant": "pex",
+  "n_checks": 39,
+  "n_pass": 39,
+  "n_fail": 0,
+  "metrics": {
+    "op_hr_xmt_min_v": 1.0687,
+    "op_hr_xmk_min_v": 2.4039,
+    "op_hr_xm1_min_v": 0.6887,
+    "op_hr_xm2_min_v": 0.6777,
+    "op_hr_xm5_min_v": 0.4236,
+    "op_hr_xms_min_v": 0.2938,
+    "op_err_typ_mv": 0.9745,
+    "op_err_min_mv": -1.5034,
+    "op_err_max_mv": 7.0786,
+    "op_err_worst_mv": 7.0786,
+    "op_err_worst_cell": "ss/85 C/3 V",
+    "op_ireg_typ_ua": 11.1379,
+    "op_power_typ_uw": 36.755,
+    "op_ireg_max_ua": 18.766,
+    "op_vg_typ_v": 0.6869,
+    "opdev_v_vrlo_v": 0.42097,
+    "opdev_v_tap_v": 0.42,
+    "opdev_v_g_v": 0.68685,
+    "opdev_v_d1_v": 0.68383,
+    "opdev_v_ts_v": 1.70779,
+    "opdev_v_pb_v": 2.32008,
+    "opdev_v_ib_v": 0.79672,
+    "opdev_dummy_max_id_pa": 0.0,
+    "tran_start_worst_mv": 0.001,
+    "tran_start_worst_cell": "ss/27 C/3 V",
+    "tran_kick_worst_mv": 0.104,
+    "tran_kick_worst_cell": "ss/85 C/3 V",
+    "tran_rec_worst_mv": 0.275,
+    "tran_rec_worst_cell": "ss/85 C/3 V",
+    "tran_rep_worst_mv": 0.125,
+    "tran_rep_worst_cell": "ss/85 C/3 V",
+    "tran_err_worst_mv": 7.07882,
+    "tran_err_worst_cell": "ss/85 C/3 V",
+    "tran_kick_total_worst_lsb": 0.01775,
+    "tran_kick_switch_worst_lsb": 0.0,
+    "tran_vr_pk_max_v": 1.2452,
+    "tran_vr_pk_max_cell": "ff/85 C/3.6 V",
+    "tran_power_max_uw": 61.928,
+    "tran_typ_start_mv": 0.0,
+    "tran_typ_kick_mv": 0.007,
+    "tran_typ_rec_mv": 0.158,
+    "tran_typ_rep_mv": 0.058,
+    "tran_typ_err_mv": 0.974,
+    "tran_typ_vp_q_v": 0.422649,
+    "tran_typ_vr_pk_v": 1.1783,
+    "loop_reset_pm_min_deg": 80.41,
+    "loop_reset_pm_min_cell": "ff/0 C/3.6 V",
+    "loop_reset_ugb_min_mhz": 3.121,
+    "loop_reset_ugb_max_mhz": 8.445,
+    "loop_reset_typ_pm_deg": 85.45,
+    "loop_reset_typ_ugb_mhz": 4.856,
+    "loop_reset_typ_t0_db": 55.44,
+    "loop_ramp_pm_min_deg": 52.29,
+    "loop_ramp_pm_min_cell": "ff/0 C/3.6 V",
+    "loop_ramp_ugb_min_mhz": 5.989,
+    "loop_ramp_ugb_max_mhz": 14.159,
+    "loop_ramp_typ_pm_deg": 59.08,
+    "loop_ramp_typ_ugb_mhz": 8.977,
+    "loop_ramp_typ_t0_db": 56.08,
+    "ramp_start_worst_mv": 0.0,
+    "ramp_start_worst_cell": "typical/27 C/3.3 V",
+    "ramp_kick_worst_mv": 0.007,
+    "ramp_kick_worst_cell": "typical/27 C/3.3 V",
+    "ramp_rec_worst_mv": 0.142,
+    "ramp_rec_worst_cell": "typical/27 C/3.3 V",
+    "ramp_rep_worst_mv": 0.071,
+    "ramp_rep_worst_cell": "ss/0 C/3 V",
+    "ramp_err_worst_mv": 6.31818,
+    "ramp_err_worst_cell": "ff/85 C/3.6 V",
+    "ramp_kick_total_worst_lsb": 0.00119,
+    "ramp_kick_switch_worst_lsb": 0.0,
+    "ramp_vr_pk_max_v": 1.2796,
+    "ramp_vr_pk_max_cell": "ff/85 C/3.6 V",
+    "ramp_power_max_uw": 42.929,
+    "ramp_typ_start_mv": 0.0,
+    "ramp_typ_kick_mv": 0.007,
+    "ramp_typ_rec_mv": 0.142,
+    "ramp_typ_rep_mv": 0.052,
+    "ramp_typ_err_mv": 0.974,
+    "ramp_typ_vp_q_v": 0.422649,
+    "ramp_typ_vr_pk_v": 1.1312,
+    "ramp_typ_vp_td_v": 2.0497,
+    "noise_typical_27_3p3_lsb": 0.02317,
+    "noise_typical_27_3p3_uv": 135.79,
+    "noise_typical_27_3p3_low1k_uv": 24.979,
+    "noise_typical_27_3p3_vramp_uv": 116.606,
+    "psr_typ_10hz": 0.12698,
+    "psr_typ_1000hz": 0.12698,
+    "psr_typ_100000hz": 0.12266,
+    "psr_typ_1000000hz": 0.0415,
+    "psr_typ_10000000hz": 0.00617,
+    "noise_ss_85_3_lsb": 0.02353,
+    "noise_ss_85_3_uv": 137.872,
+    "noise_ss_85_3_low1k_uv": 28.877,
+    "noise_ss_85_3_vramp_uv": 116.009,
+    "noise_ff_0_3p6_lsb": 0.02354,
+    "noise_ff_0_3p6_uv": 137.947,
+    "noise_ff_0_3p6_low1k_uv": 22.667,
+    "noise_ff_0_3p6_vramp_uv": 120.48,
+    "mc_n": 200,
+    "mc_sigma_mv": 4.5925,
+    "mc_sigma_lsb": 0.7838,
+    "mc_mean_mv": 0.3284,
+    "mc_nom_mv": 0.9745,
+    "mc_vramp_sigma_mv": 4.5977,
+    "macro_shift_lsb": -0.14824,
+    "macro_spread_lsb": 0.00127,
+    "macro_code0_ideal": 17,
+    "macro_code0_real": 17,
+    "macro_code1_ideal": 79,
+    "macro_code1_real": 79,
+    "macro_code2_ideal": 157,
+    "macro_code2_real": 157,
+    "macro_code3_ideal": 235,
+    "macro_code3_real": 235,
+    "macro_kick_lsb": -0.00068,
+    "macro_block_kick_ratio": 1.75,
+    "macro_rep_real_max_lsb": 0.0042,
+    "macro_rep_ideal_max_lsb": 0.0,
+    "macro_rep_diff_max_lsb": 0.0042,
+    "macro_vrlo_pk_v": 1.1405,
+    "wave_vrlo_tr_v": 0.420838,
+    "wave_vrlo_pk_v": 1.1599
+  },
+  "checks": [
+    [
+      "PASS",
+      "[pex] op: 45 of 45 PVT cells and 4 of 4 span points solved"
+    ],
+    [
+      "PASS",
+      "[pex] op headroom XMT: worst +1.069 V at ss/0 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] op headroom XMK: worst +2.404 V at ss/85 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] op headroom XM1: worst +0.689 V at sf/0 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] op headroom XM2: worst +0.678 V at sf/85 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] op headroom XM5: worst +0.424 V at ff/85 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] op |vrlo - 7/55 AVDD| worst +7.079 mV at ss/85 C/3 V (bound 11.72 mV)"
+    ],
+    [
+      "PASS",
+      "[pex] opdev dummies off: max |Id| = 0 pA (< 1 pA)"
+    ],
+    [
+      "PASS",
+      "[pex] tran start: 49/49 <= 0.293 mV; worst 0.0010 mV (0.0002 LSB) at ss/27 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] tran kick: 49/49 <= 0.293 mV; worst 0.1040 mV (0.0177 LSB) at ss/85 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] tran rec: 49/49 <= 0.293 mV; worst 0.2750 mV (0.0469 LSB) at ss/85 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] tran rep: 49/49 <= 0.293 mV; worst 0.1250 mV (0.0213 LSB) at ss/85 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] tran err: 49/49 <= 11.719 mV; worst 7.0788 mV (1.2081 LSB) at ss/85 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] loop reset: PM >= 45 deg at 49/49 cells; worst 80.41 deg at ff/0 C/3.6 V"
+    ],
+    [
+      "PASS",
+      "[pex] loop ramp: PM >= 45 deg at 49/49 cells; worst 52.29 deg at ff/0 C/3.6 V"
+    ],
+    [
+      "PASS",
+      "[pex] ramp start: 3/3 <= 0.293 mV; worst 0.0000 mV (0.0000 LSB) at typical/27 C/3.3 V"
+    ],
+    [
+      "PASS",
+      "[pex] ramp kick: 3/3 <= 0.293 mV; worst 0.0070 mV (0.0012 LSB) at typical/27 C/3.3 V"
+    ],
+    [
+      "PASS",
+      "[pex] ramp rec: 3/3 <= 0.293 mV; worst 0.1420 mV (0.0242 LSB) at typical/27 C/3.3 V"
+    ],
+    [
+      "PASS",
+      "[pex] ramp rep: 3/3 <= 0.293 mV; worst 0.0710 mV (0.0121 LSB) at ss/0 C/3 V"
+    ],
+    [
+      "PASS",
+      "[pex] ramp err: 3/3 <= 11.719 mV; worst 6.3182 mV (1.0783 LSB) at ff/85 C/3.6 V"
+    ],
+    [
+      "PASS",
+      "[pex] ramp vs forced rec at typical/27 C/3.3 V: diff 0.0160 mV (<= 0.293 mV)"
+    ],
+    [
+      "PASS",
+      "[pex] ramp vs forced rep at typical/27 C/3.3 V: diff 0.0060 mV (<= 0.293 mV)"
+    ],
+    [
+      "PASS",
+      "[pex] ramp vs forced rec at ss/0 C/3 V: diff 0.0490 mV (<= 0.293 mV)"
+    ],
+    [
+      "PASS",
+      "[pex] ramp vs forced rep at ss/0 C/3 V: diff 0.0240 mV (<= 0.293 mV)"
+    ],
+    [
+      "PASS",
+      "[pex] ramp vs forced rec at ff/85 C/3.6 V: diff 0.0080 mV (<= 0.293 mV)"
+    ],
+    [
+      "PASS",
+      "[pex] ramp vs forced rep at ff/85 C/3.6 V: diff 0.0010 mV (<= 0.293 mV)"
+    ],
+    [
+      "PASS",
+      "[pex] noise typical/27C/3.3V: 135.79 uV rms = 0.0232 LSB (<= 0.04)"
+    ],
+    [
+      "PASS",
+      "[pex] noise ss/85C/3V: 137.87 uV rms = 0.0235 LSB (<= 0.04)"
+    ],
+    [
+      "PASS",
+      "[pex] noise ff/0C/3.6V: 137.95 uV rms = 0.0235 LSB (<= 0.04)"
+    ],
+    [
+      "PASS",
+      "[pex] mc: 200 of 200 draws solved"
+    ],
+    [
+      "PASS",
+      "[pex] mc: draws 0-10 seed reproducibility"
+    ],
+    [
+      "PASS",
+      "[pex] mc: nonzero mismatch spread"
+    ],
+    [
+      "PASS",
+      "[pex] mc: sigma(vrlo) = 4.593 mV = 0.7838 LSB (<= 1.0 LSB)"
+    ],
+    [
+      "PASS",
+      "[pex] macro pedestal spread 0.0013 LSB (<= 0.05), shift -0.1482 LSB"
+    ],
+    [
+      "PASS",
+      "[pex] macro codes: ideal [17, 79, 157, 235], real [17, 79, 157, 235]"
+    ],
+    [
+      "PASS",
+      "[pex] macro kick residual -0.0040 mV = -0.0007 LSB (<= 0.05 LSB)"
+    ],
+    [
+      "PASS",
+      "[pex] macro S1 model conservative: block 0.0070 mV >= macro 0.0040 mV"
+    ],
+    [
+      "PASS",
+      "[pex] macro two-record repeat diff max 0.0042 LSB (<= 0.05)"
+    ],
+    [
+      "PASS",
+      "[pex] wave_nom: vrlo(TR)=0.42084 V, pk=1.1599 V"
+    ]
+  ]
+}

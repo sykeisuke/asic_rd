@@ -1,0 +1,23 @@
+[pex] MC (100 draws): mean=+4.505%, sigma=0.487% (3sig=1.461%), parts(loop/mir/sc)=0.343/0.277/0.012%, t_start med=25.09 max=50.94 us
+
+=== [PEX] check-ic.awk: 17 PASS / 3 FAIL ===
+  FAIL: R1 [A] current vs C_UNIT x V_REF x F_CLK at typical (%): |nom_i_err_pct| = 4.478 <= 1.5
+  PASS: R1 [A] the regulated node vs V_REF (mV): |nom_va_err_mv| = 1.335 <= 2
+  PASS: R2 [A] tracking: current error change at the MIM corners (%): op_mim_track_err_pct = 0.5277 <= 1
+  PASS: R3 [C] output resistance at the ramp node over its span (0.420..2.156 V, ADR 0025; Gohm): op_rout_gohm = 124 >= 2
+  PASS: R8 [A] headroom of every loop and pass device with the ramp at its top, typical + ss/85/3.0, ff/85/3.0, ff/0/3.6 (mV): op_hr_top_min_mv = 123.2 >= 0
+  PASS: R4 [C] 20 MHz ripple at the ramp node (LSB): op_ripple_ramp_lsb = 0.01006 <= 0.05
+  PASS: R7 [U] settled within 1 % from a cold supply, typical (us): nom_t_start_us = 25.08 <= 60
+  PASS: R8 [A] headroom V_DS - Vdsat of every loop and pass device, typical (mV): nom_hr_min_mv = 326.5 >= 0
+  PASS: R9 [A] current per clock duty, 45..55 % (% per %): op_duty_sens_pct_per_pct = 0.1464 <= 0.2
+  PASS: R10 [A] ratiometric: current error change at AVDD 3.0 / 3.6 V (%): op_vdd_dev_pct = 0.02992 <= 0.5
+  PASS: R12 [A] power AVDD + DVDD incl. the bias diode and the phase generator (uW): op_p_total_uw = 56.48 <= 80
+  PASS: R6 [A] loop phase margin (deg): loophi_pm_deg = 64.09 >= 60
+  FAIL: R6 [A] loop phase margin (deg): loopff_pm_deg = 57.92 >= 60
+  PASS: R6 [A] loop phase margin (deg): loopss_pm_deg = 69.12 >= 60
+  PASS: R6 [A] loop phase margin (deg): loop_pm_deg = 64.09 >= 60
+  PASS: R5 [C] current noise through the ramp's 13.8 us kernel at code 255 (LSB): noise_noise_code255_lsb = 0.02186 <= 0.11
+  PASS: R2/R7/R8 [A] PVT: 45 of 45 cells (5 corners x 3 T x 3 AVDD) pass current within 1.0 % of the mean, headroom >= 0, start <= 60 us
+  PASS: R7 [U] every mismatch draw settled within the limit, before its 65-70 us window (us): mc_t_start_max_us = 50.94 <= 60
+  PASS: R13 [A] mismatch: 3 sigma of the current (%): mc_i_3sigma_pct = 1.461 <= 2
+  FAIL: R3 (ramp) [A] slowest current: mismatch 3 sigma + PVT below the mean + a 2 % clock duty error, inside the ramp's 2.0 % allocation (ADR 0025, %): slow_total_pct = 2.293 <= 2
