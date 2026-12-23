@@ -1,0 +1,20 @@
+layer,class,block,only_dummies_or_taps_cut_off,single_cut_bridges
+Contact,b block generator,cmp0,0,18
+Contact,b block generator,cmp0,1,2
+Contact,b block generator,cmp1,0,18
+Contact,b block generator,cmp1,1,2
+Contact,b block generator,cmp2,0,18
+Contact,b block generator,cmp2,1,2
+Contact,b block generator,cmp3,0,18
+Contact,b block generator,cmp3,1,2
+Contact,b block generator,ic,0,6
+Contact,b block generator,midref,0,54
+Contact,b block generator,midref,1,4
+Contact,b block generator,ramp,0,2
+Contact,b block generator,ramp,1,2
+Contact,b block generator,sw0,0,5
+Contact,b block generator,sw1,0,5
+Contact,b block generator,sw2,0,5
+Contact,b block generator,sw3,0,5
+Contact,c library cell,dig,0,691
+Contact,c library cell,ic,0,30

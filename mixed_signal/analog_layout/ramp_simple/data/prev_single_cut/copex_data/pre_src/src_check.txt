@@ -1,0 +1,25 @@
+REPORT: grid (ADR 0025) LSB (mV) size_lsb_mv = 6.702
+REPORT: codes over the 0.5-2.0 V window size_window_codes = 223.8
+REPORT: R1 unit MIMs in the ramp capacitor size_n_ramp_units = 73
+PASS: R3 [D] the source at its slowest (2.0 % [A]) on the design slope stays at or above the grid's 0.982 (margin left for the cell, %): size_slow_margin_cell_pct = 0.07067 >= 0
+REPORT: R4 sensed-node maximum VREF + alpha (top - 0.5 V) at the end of the ramp, 3.0 V allocation, 3.3 V devices (V) size_node_max_v = 3.09
+PASS: R8a [A] I x Ron of the reset switch at 1.1x current, ss/85/3.0 (LSB): size_rst_drop_worst_lsb = 0.4419 <= 0.5
+PASS: R8b [D] reset time constant, ss/85/3.0 (ns): size_rst_tau_worst_ns = 20.03 <= 30
+REPORT: R1 the ramp current the I/C source must deliver (uA) size_i_ramp_ua = 0.5452
+REPORT: ... at the MIM ss corner (uA) size_src_i_at_mim_ss_ua = 0.5997
+REPORT: ... at the MIM ff corner (uA) size_src_i_at_mim_ff_ua = 0.4907
+REPORT: R6 the source's output resistance for a 0.05 LSB bow (Gohm) size_src_rout_for_0p05lsb_gohm = 2.038
+REPORT: ... for 0.15 LSB (Gohm) size_src_rout_for_0p15lsb_gohm = 0.6792
+REPORT: R12 reset kT/C on the ramp (LSB) size_ktc_reset_lsb = 0.004769
+REPORT: R6 the switch's junction C(V) (LSB) size_rst_junction_inl_est_lsb = 0.0008283
+PASS: every macro run on the real I/C source converted (0 missing of 23)
+PASS: 32-level transfer on the real I/C source monotonic: adc4_src_monotonic = 1 >= 1
+PASS: R3 [D] the real I/C source's ramp in the conversion not slower than 1.8 % against the ideal one (real - ideal codes per volt; positive = slower, %): adc4_src_gain_err_pct = -0.8833 <= 1.8
+REPORT: the real source's offset in the conversion (LSB) adc4_src_offset_lsb = -0.1664
+PASS: R6 [U] INL in the conversion on the real I/C source (incl. its 20 MHz ripple and the comparator-ramp interaction, LSB): adc4_src_inl_lsb = 0.1213 <= 0.3
+PASS: R9 [U] trip-kick crosstalk on the real I/C source, 3 aggressors 24 LSB away (LSB): |adc4_xts_d24_lsb| = 0.2796 <= 0.3
+REPORT: real source: ramp slope against the grid in the macro (%) adc4_showp_s_ramp_slope_err_pct = 0.9559
+REPORT: real source: ramp INL end-point in the macro (LSB) adc4_showp_s_ramp_inl_ep_lsb = 0.1373
+PASS: R3 [D] real source: VIN = 0.503 / 1.0 / 1.5 / 1.995 V read 13 87 161 234; the window's top converts with room for the offset margin
+REPORT: R2 real source: levels 0.5/1.5/2.5/4.5 LSB above the reset read 1 2 3 5
+REPORT: real source: quarter-LSB staircase at 127 reads 127 127 128 128 (err spread 0.0054 LSB)

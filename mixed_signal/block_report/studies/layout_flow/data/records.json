@@ -1,0 +1,323 @@
+{
+ "opt12_layout": {
+  "stamp": "20261120T195710Z",
+  "checks": [
+   "PASS: comparator_opt12 drawn with gdsfactory and rendered: 64 fingers, 26.570 x 19.490 um (517.8 um^2)",
+   "PASS: comparator_opt12: every finger on its device's nets, W and L of analog_top.spice (13 devices, 15 dummies declared)",
+   "PASS: comparator_opt12 pins inp,inn,ibias,dout,vdd,vss",
+   "PASS: comparator_opt12 KLayout DRC clean (gf180mcu.drc, density apart)",
+   "PASS: comparator_opt12 KLayout LVS matches misc/build/comparator_opt12.spice",
+   "PASS: comparator_opt12 nets by name: 21 extracted devices on their reference nets",
+   "PASS: control of comparator_opt12 with inp/inn swapped rejected by the name check (2 devices off their nets; topological LVS: mismatch)"
+  ],
+  "reports": [
+   "REPORT: comparator_opt12 die-density rules not met at cell level: 8 (DCF.1b,M1.4,M2.4,M3.4,M4.4,M5.4,MT.3,PL.8)",
+   "REPORT: comparator_opt12 via cuts [via1, via2, via3] [79, 40, 4], S/D contacts per finger at least [N, P] [1, 2], side tap contacts 62, levels {'N': (3, 1), 'PB': (3, 0), 'PA': (3, 0), 'P2': (2, 2)}",
+   "REPORT: comparator_opt12 shared tracks (um) {'outa': 10.42}; verticals (um) {'inp': 13.34, 'inn': 12.07, 'outa': 8.26, 'outb': 8.26, 'outc': 8.26, 'left': 10.08, 'tail': 9.52, 'dout': 9.49}; inp (plate) / inn from the pair centre (um) [-1.9, 1.9]"
+  ],
+  "metrics": {
+   "comparator_opt12_side_tap_contacts": 62,
+   "comparator_opt12_shared_levels": 1,
+   "comparator_opt12_devices": 64,
+   "comparator_opt12_devices_expected": 64,
+   "comparator_opt12_pins": 6,
+   "comparator_opt12_pins_expected": 6,
+   "comparator_opt12_width_um": 26.57,
+   "comparator_opt12_height_um": 19.49,
+   "comparator_opt12_area_um2": 517.8,
+   "comparator_opt12_gds_bytes": 67566,
+   "comparator_opt12_render_bytes": 203406,
+   "comparator_opt12_ref_devices": 13,
+   "comparator_opt12_ref_dummies": 15,
+   "comparator_opt12_finger_mismatches": 0,
+   "comparator_opt12_drc_violations": 0,
+   "comparator_opt12_density_violations": 8,
+   "comparator_opt12_drc_report": 1,
+   "comparator_opt12_lvs_match": 1,
+   "comparator_opt12_names_devices": 21,
+   "comparator_opt12_names_unmatched": 0,
+   "comparator_opt12_names_short": 0,
+   "comparator_opt12_ctl_swapped_labels": 2,
+   "comparator_opt12_ctl_names_devices": 21,
+   "comparator_opt12_ctl_names_unmatched": 2,
+   "comparator_opt12_ctl_names_short": 2
+  },
+  "passed": true
+ },
+ "opt12_pex": {
+  "stamp": "20261120T195807Z",
+  "checks": [
+   "PASS: opt12 extraction: kpex LVS match, 64 fingers onto 13 devices + 8 dummy groups, 58 capacitors",
+   "PASS: opt12 RC bound 6.60 ps (R <= 434 ohm x C of tail) <= 125 ps",
+   "PASS: pre tt: trip, AC/noise and 4 transients with one dout fall each",
+   "PASS: pre tt: noise at the pins 158 uV < 1.2 mV",
+   "PASS: pre tt: code offset spread over 4 levels 0.0002 LSB <= 0.1",
+   "PASS: pre tt (3.25 uA): delay from the static trip 9.99 ns <= 12.5 ns",
+   "PASS: pre ss: trip, AC/noise and 4 transients with one dout fall each",
+   "PASS: pre ss: noise at the pins 167 uV < 1.2 mV",
+   "PASS: pre ss: code offset spread over 4 levels 0.0009 LSB <= 0.1",
+   "PASS: pre ff: trip, AC/noise and 4 transients with one dout fall each",
+   "PASS: pre ff: noise at the pins 154 uV < 1.2 mV",
+   "PASS: pre ff: code offset spread over 4 levels 0.0002 LSB <= 0.1",
+   "PASS: pre tti: trip, AC/noise and 4 transients with one dout fall each",
+   "PASS: pre tti: noise at the pins 164 uV < 1.2 mV",
+   "PASS: pre tti: code offset spread over 4 levels 0.0009 LSB <= 0.1",
+   "PASS: opt12 tt: trip, AC/noise and 4 transients with one dout fall each",
+   "PASS: opt12 tt: noise at the pins 143 uV < 1.2 mV",
+   "PASS: opt12 tt: code offset spread over 4 levels 0.0002 LSB <= 0.1",
+   "FAIL: opt12 tt (3.25 uA): delay from the static trip 13.75 ns > 12.5 ns",
+   "PASS: opt12 ss: trip, AC/noise and 4 transients with one dout fall each",
+   "PASS: opt12 ss: noise at the pins 152 uV < 1.2 mV",
+   "PASS: opt12 ss: code offset spread over 4 levels 0.0003 LSB <= 0.1",
+   "PASS: opt12 ff: trip, AC/noise and 4 transients with one dout fall each",
+   "PASS: opt12 ff: noise at the pins 138 uV < 1.2 mV",
+   "PASS: opt12 ff: code offset spread over 4 levels 0.0005 LSB <= 0.1",
+   "PASS: opt12 tti: trip, AC/noise and 4 transients with one dout fall each",
+   "PASS: opt12 tti: noise at the pins 151 uV < 1.2 mV",
+   "PASS: opt12 tti: code offset spread over 4 levels 0.0003 LSB <= 0.1",
+   "PASS: 8 figures in pex/assets/"
+  ],
+  "passed": false
+ },
+ "layouts": [
+  {
+   "name": "comparator_d",
+   "key": "hand",
+   "router": "generator",
+   "cell": "11-device",
+   "area": 549.9,
+   "delay": 15.74,
+   "drc": 0,
+   "lvs": 1,
+   "names_unmatched": 0
+  },
+  {
+   "name": "comparator_pnr",
+   "key": "pnr",
+   "router": "LibreLane",
+   "cell": "11-device",
+   "area": 2028.4,
+   "delay": 13.15,
+   "drc": 0,
+   "lvs": 1,
+   "names_unmatched": 0
+  },
+  {
+   "name": "comparator_pnrc",
+   "key": "pnrc",
+   "router": "LibreLane",
+   "cell": "11-device",
+   "area": 732.9,
+   "delay": 14.68,
+   "drc": 0,
+   "lvs": 1,
+   "names_unmatched": 0
+  },
+  {
+   "name": "comparator_pnr2",
+   "key": "pnr2",
+   "router": "LibreLane",
+   "cell": "11-device",
+   "area": 612.1,
+   "delay": 16.46,
+   "drc": 0,
+   "lvs": 1,
+   "names_unmatched": 0
+  },
+  {
+   "name": "comparator_pnr1",
+   "key": "pnr1",
+   "router": "LibreLane",
+   "cell": "11-device",
+   "area": 1043.7,
+   "delay": null,
+   "note": "FAIL: pnr1 tt: dc 1 ac 1 tran 4 single falls 0",
+   "drc": 0,
+   "lvs": 1,
+   "names_unmatched": 0
+  },
+  {
+   "name": "comparator_opt",
+   "key": "opt",
+   "router": "generator",
+   "cell": "11-device",
+   "area": 485.7,
+   "delay": 12.47,
+   "drc": 0,
+   "lvs": 1,
+   "names_unmatched": 0
+  },
+  {
+   "name": "comparator_opt12",
+   "key": "opt12",
+   "router": "generator",
+   "cell": "12-device",
+   "area": 517.8,
+   "delay": 13.75,
+   "drc": 0,
+   "lvs": 1,
+   "names_unmatched": 0
+  }
+ ],
+ "pre_delay_11dev": 8.34,
+ "pre_delay_12dev": 9.99,
+ "pex_all5": "20261113T094422Z",
+ "pex_opt": "20261115T011534Z",
+ "steps_opt12": [
+  {
+   "label": "1 port opt, plate rules on inp",
+   "layout": "20261120T190249Z",
+   "pex": "20261120T193417Z",
+   "kept": true,
+   "area": 498.4,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 14.86
+  },
+  {
+   "label": "2 outb/outc straps 0/2, bst track inner",
+   "layout": "20261120T193927Z",
+   "pex": "20261120T194008Z",
+   "kept": true,
+   "area": 498.4,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 14.63
+  },
+  {
+   "label": "3 inp pin to the bottom edge",
+   "layout": "20261120T194457Z",
+   "pex": "20261120T194555Z",
+   "kept": true,
+   "area": 498.4,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 13.84
+  },
+  {
+   "label": "4 drop outb/outc shield",
+   "layout": "20261120T194829Z",
+   "pex": "20261120T194927Z",
+   "kept": false,
+   "area": 498.4,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 13.98
+  },
+  {
+   "label": "5 shield back, buffer gap 2.0 um",
+   "layout": "20261120T195110Z",
+   "pex": "20261120T195205Z",
+   "kept": true,
+   "area": 517.8,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 13.75
+  },
+  {
+   "label": "6 drop vss shield beside outa",
+   "layout": "20261120T195406Z",
+   "pex": "20261120T195503Z",
+   "kept": false,
+   "area": 517.8,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 13.76
+  },
+  {
+   "label": "final (= 5, committed generator)",
+   "layout": "20261120T195710Z",
+   "pex": "20261120T195807Z",
+   "kept": true,
+   "area": 517.8,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 13.75
+  }
+ ],
+ "steps_opt": [
+  {
+   "label": "1 pair in two rows, four shared tracks",
+   "layout": "20261115T001857Z",
+   "pex": "20261115T002054Z",
+   "kept": true,
+   "area": 504.4,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 14.9
+  },
+  {
+   "label": "2 rows aligned, tail over diffusion",
+   "layout": "20261115T003003Z",
+   "pex": "20261115T003109Z",
+   "kept": true,
+   "area": 505.6,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 14.53
+  },
+  {
+   "label": "3 dout pin to the bottom edge",
+   "layout": "20261115T003737Z",
+   "pex": "20261115T003833Z",
+   "kept": true,
+   "area": 525.6,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 14.14
+  },
+  {
+   "label": "4 one outa track between left tracks",
+   "layout": "20261115T004445Z",
+   "pex": "20261115T004539Z",
+   "kept": true,
+   "area": 495.7,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 14.21
+  },
+  {
+   "label": "5 left over diffusion, two M3 shields",
+   "layout": "20261115T005103Z",
+   "pex": "20261115T005157Z",
+   "kept": true,
+   "area": 495.7,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 13.72
+  },
+  {
+   "label": "6 outa alone between the rows",
+   "layout": "20261115T005610Z",
+   "pex": "20261115T005707Z",
+   "kept": true,
+   "area": 485.7,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 13.64
+  },
+  {
+   "label": "7 grounded M3 between outa / outb",
+   "layout": "20261115T010352Z",
+   "pex": "20261115T010446Z",
+   "kept": true,
+   "area": 485.7,
+   "drc": 0,
+   "lvs": 1,
+   "delay": 12.47
+  }
+ ],
+ "caught": {
+  "stamp": "20261115T001702Z",
+  "passed": false,
+  "checks": [
+   "PASS: comparator_opt drawn with gdsfactory and rendered: 60 fingers, 24.920 x 20.240 um (504.4 um^2)",
+   "PASS: comparator_opt: every finger on its device's nets, W and L of analog_top.spice (11 devices, 13 dummies declared)",
+   "PASS: comparator_opt pins inp,inn,ibias,dout,vdd,vss",
+   "FAIL: comparator_opt has 8 KLayout DRC violations: M2.2a:6,M3.2a:2",
+   "PASS: comparator_opt KLayout LVS matches misc/build/comparator_opt.spice",
+   "PASS: comparator_opt nets by name: 19 extracted devices on their reference nets",
+   "PASS: control of comparator_opt with inp/inn swapped rejected by the name check (2 devices off their nets; topological LVS: mismatch)"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+block,file,rows,values,max_abs_diff,max_rel_diff,byte_identical,old_producer,new_producer
+bias_gen,verify_op.csv,135,2160,0.0,0.0,True,/root/asic_rd_pdk792/runs/bias-gen/20261105T164455Z,/root/github/asic_rd/runs/bias-gen/20261106T045549Z
+bias_gen,verify_cmp.csv,135,810,0.0,0.0,True,/root/asic_rd_pdk792/runs/bias-gen/20261105T164455Z,/root/github/asic_rd/runs/bias-gen/20261106T045549Z
+bias_gen,verify_startup.csv,183,915,0.0,0.0,True,/root/asic_rd_pdk792/runs/bias-gen/20261105T164455Z,/root/github/asic_rd/runs/bias-gen/20261106T045549Z
+bias_gen,verify_mc.csv,201,1809,0.0,0.0,True,/root/asic_rd_pdk792/runs/bias-gen/20261105T164455Z,/root/github/asic_rd/runs/bias-gen/20261106T045549Z
+bias_gen,verify_noise.csv,161,483,0.0,0.0,True,/root/asic_rd_pdk792/runs/bias-gen/20261105T164455Z,/root/github/asic_rd/runs/bias-gen/20261106T045549Z
+bias_gen,op_passives.csv,11,11,0.0,0.0,True,/root/asic_rd_pdk792/runs/bias-gen/20261105T164455Z,/root/github/asic_rd/runs/bias-gen/20261106T045549Z
+midrail_ref,verify_kick.json,94,752,0.0,0.0,True,/root/asic_rd_pdk792/runs/midrail-ref/20261105T040116Z,/root/github/asic_rd/runs/midrail-ref/20261106T045524Z
+midrail_ref,mc_typ.csv,201,402,0.0,0.0,True,/root/asic_rd_pdk792/runs/midrail-ref/20261105T040116Z,/root/github/asic_rd/runs/midrail-ref/20261106T045524Z
+midrail_ref,op_passives.csv,9,9,0.0,0.0,True,/root/asic_rd_pdk792/runs/midrail-ref/20261105T040116Z,/root/github/asic_rd/runs/midrail-ref/20261106T045524Z
+vrlo_ref,verify_tran.json,49,490,0.0,0.0,True,/root/asic_rd_pdk792/runs/vrlo-ref/20261105T040447Z,/root/github/asic_rd/runs/vrlo-ref/20261106T045742Z
+vrlo_ref,verify_loop.json,98,294,0.0,0.0,True,/root/asic_rd_pdk792/runs/vrlo-ref/20261105T040447Z,/root/github/asic_rd/runs/vrlo-ref/20261106T045742Z
+vrlo_ref,verify_ramp.json,3,30,0.0,0.0,True,/root/asic_rd_pdk792/runs/vrlo-ref/20261105T040447Z,/root/github/asic_rd/runs/vrlo-ref/20261106T045742Z
+vrlo_ref,mc_typ.csv,201,603,0.0,0.0,True,/root/asic_rd_pdk792/runs/vrlo-ref/20261105T040447Z,/root/github/asic_rd/runs/vrlo-ref/20261106T045742Z
+vrlo_ref,macro.json,1,0,0.0,0.0,True,/root/asic_rd_pdk792/runs/vrlo-ref/20261105T040447Z,/root/github/asic_rd/runs/vrlo-ref/20261106T045742Z
+ramp_simple,pvt.csv,135,720,0.0,0.0,True,/root/asic_rd_pdk792/runs/ramp-simple/20261105T040841Z,/root/github/asic_rd/runs/ramp-simple/20261106T051310Z
+ramp_simple,adc4_levels.csv,32,224,0.0,0.0,True,/root/asic_rd_pdk792/runs/ramp-simple/20261105T040841Z,/root/github/asic_rd/runs/ramp-simple/20261106T051310Z
+ic_source,pvt.csv,45,1485,0.0,0.0,True,/root/asic_rd_pdk792/runs/ic-source/20261113T163345Z,/root/github/asic_rd/runs/ic-source/20261106T052524Z
+ic_source,mc.csv,100,100,0.0,0.0,True,/root/asic_rd_pdk792/runs/ic-source/20261113T163345Z,/root/github/asic_rd/runs/ic-source/20261106T052524Z
+ic_source,op.csv,14,462,0.0,0.0,True,/root/asic_rd_pdk792/runs/ic-source/20261113T163345Z,/root/github/asic_rd/runs/ic-source/20261106T052524Z
+ic_source,pvt.csv (2026-10-29 record),45,1485,0.0,0.0,True,"main tree under the image's f6eeac7d, before ADR 0028 (mtime 20261029T0550Z; runs/ic-source/20261029T052948Z)",/root/github/asic_rd/runs/ic-source/20261106T052524Z
+ic_source,mc.csv (2026-10-29 record),100,100,0.0,0.0,True,"main tree under the image's f6eeac7d, before ADR 0028 (mtime 20261029T0627Z; runs/ic-source/20261029T052948Z)",/root/github/asic_rd/runs/ic-source/20261106T052524Z

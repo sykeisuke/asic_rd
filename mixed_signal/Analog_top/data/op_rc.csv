@@ -16,7 +16,7 @@ cap,XCS xc0,"hold capacitor C_S, every cell (bot = terminal 1, top = terminal 2)
 cap,XCR xramp,"ramp capacitor, 73 unit MIMs (ramp_simple, one instance m = 73)",,3.97978e-12,,,3.97967e-12
 cap,XCP xbg,bias_gen_s pb decap to vdd,,1.01635e-12,,,1.01632e-12
 cap,XCN xbg,bias_gen_s nb decap to vss,,1.01635e-12,,,1.01632e-12
-cap,XCT xdiv,midref_div tap decap,,4.31475e-14,,,4.31462e-14
+cap,XCT xdiv,"midref_div tap decap (the MIMTM.8a minimum, the unit MIM)",,5.45176e-14,,,5.4516e-14
 cap,XCD xvref,XVREF output decap,,2.83572e-13,,,2.83564e-13
 cap,XCT xvrlo,vrlo_ref divider tap filter,,1.01988e-12,,,1.01985e-12
 cap,XCD xvrlo,vrlo_ref vrlo decap,,3.46694e-12,,,3.46684e-12

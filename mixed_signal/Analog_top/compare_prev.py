@@ -4,9 +4,9 @@
 
     python3 compare_prev.py
 
-The previous record is data/prev_ref (runs/analog-top/20261116T085301Z, before the
-comparator swap); the comparator
-is ../comparator with the plate on inp; its delay from the plate crossing
+The previous record is data/prev_ref (v8, runs/analog-top/20261118T210652Z: the 12-device
+comparator of ADR 0032); the comparator
+is now ../comparator of ADR 0033 (skewed inverters); its delay from the plate crossing
 changes, the analog crossing should not. Per cell the comparator delay
 (t_dout - t_bot) of both records and its difference in counts are printed
 (cmp_prev_delay<k>_ns), so a code shift can be traced to it.

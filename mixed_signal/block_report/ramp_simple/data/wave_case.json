@@ -1,0 +1,22 @@
+{
+ "ncell": 4,
+ "vkick": 2.0,
+ "vddx": 1.0,
+ "i_factor": 1.0,
+ "i_ramp": 5.45176e-07,
+ "vrlo": "real",
+ "corner": "typical",
+ "rcorner": "res_typical",
+ "mim": "typical",
+ "temp": 27.0,
+ "kick3": 0,
+ "vr_lo": 0.41999999999999993,
+ "vdd": 3.3,
+ "tconn": 3.3e-06,
+ "tr": 3.6000000000000003e-06,
+ "te": 1.655e-05,
+ "trst2": 1.66e-05,
+ "tstop": 1.81e-05,
+ "qkick": 1.264e-13,
+ "k_lo": 11
+}

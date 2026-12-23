@@ -12,7 +12,7 @@ set -eu
 
 mkdir -p "$EDA_TOOLS_DIR/pdk"
 
-"$DOCKER_CLI" run --rm \
+"$DOCKER_REAL" run --rm \
     --entrypoint /bin/bash \
     -v "$PROJECT_ROOT:/foss/designs:rw" \
     "$EDA_IMAGE" -lc "

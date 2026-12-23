@@ -1,0 +1,456 @@
+{
+ "cell": "wsa_analog_top",
+ "width_um": 260.0,
+ "height_um": 198.0,
+ "units": "um, macro frame",
+ "routed": true,
+ "blocks": [
+  {
+   "name": "dig",
+   "cell": "atop_dig",
+   "kind": "layout",
+   "x": 22.5,
+   "y": 9.5,
+   "w": 175.92,
+   "h": 28.28,
+   "orientation": "R0",
+   "source": "atop_dig/build/gds/atop_dig.gds"
+  },
+  {
+   "name": "sw0",
+   "cell": "atop_sw",
+   "kind": "layout",
+   "x": 16.78,
+   "y": 43.3,
+   "w": 11.3,
+   "h": 16.8,
+   "orientation": "R0",
+   "source": "atop_sw/build/gds/atop_sw.gds"
+  },
+  {
+   "name": "cmp0",
+   "cell": "comparator_sk",
+   "kind": "layout",
+   "x": 29.78,
+   "y": 46.3,
+   "w": 26.77,
+   "h": 19.49,
+   "orientation": "R0",
+   "source": "misc/build/gds/comparator_sk.gds"
+  },
+  {
+   "name": "sw1",
+   "cell": "atop_sw",
+   "kind": "layout",
+   "x": 57.78,
+   "y": 43.3,
+   "w": 11.3,
+   "h": 16.8,
+   "orientation": "R0",
+   "source": "atop_sw/build/gds/atop_sw.gds"
+  },
+  {
+   "name": "cmp1",
+   "cell": "comparator_sk",
+   "kind": "layout",
+   "x": 70.78,
+   "y": 46.3,
+   "w": 26.77,
+   "h": 19.49,
+   "orientation": "R0",
+   "source": "misc/build/gds/comparator_sk.gds"
+  },
+  {
+   "name": "sw2",
+   "cell": "atop_sw",
+   "kind": "layout",
+   "x": 98.78,
+   "y": 43.3,
+   "w": 11.3,
+   "h": 16.8,
+   "orientation": "R0",
+   "source": "atop_sw/build/gds/atop_sw.gds"
+  },
+  {
+   "name": "cmp2",
+   "cell": "comparator_sk",
+   "kind": "layout",
+   "x": 111.78,
+   "y": 46.3,
+   "w": 26.77,
+   "h": 19.49,
+   "orientation": "R0",
+   "source": "misc/build/gds/comparator_sk.gds"
+  },
+  {
+   "name": "sw3",
+   "cell": "atop_sw",
+   "kind": "layout",
+   "x": 139.78,
+   "y": 43.3,
+   "w": 11.3,
+   "h": 16.8,
+   "orientation": "R0",
+   "source": "atop_sw/build/gds/atop_sw.gds"
+  },
+  {
+   "name": "cmp3",
+   "cell": "comparator_sk",
+   "kind": "layout",
+   "x": 152.78,
+   "y": 46.3,
+   "w": 26.77,
+   "h": 19.49,
+   "orientation": "R0",
+   "source": "misc/build/gds/comparator_sk.gds"
+  },
+  {
+   "name": "midref",
+   "cell": "midref",
+   "kind": "layout",
+   "x": 73.0,
+   "y": 92.4,
+   "w": 50.8,
+   "h": 23.4,
+   "orientation": "R0",
+   "source": "midrail_ref/build/gds/midref.gds"
+  },
+  {
+   "name": "ramp",
+   "cell": "ramp_simple",
+   "kind": "layout",
+   "x": 131.8,
+   "y": 92.4,
+   "w": 99.8,
+   "h": 38.4,
+   "orientation": "R0",
+   "source": "ramp_simple/build/gds/ramp_simple.gds"
+  },
+  {
+   "name": "bias",
+   "cell": "bias_gen_s",
+   "kind": "layout",
+   "x": 131.8,
+   "y": 137.3,
+   "w": 87.24,
+   "h": 51.2,
+   "orientation": "R0",
+   "source": "bias_gen_s/build/gds/bias_gen_s.gds"
+  },
+  {
+   "name": "ic",
+   "cell": "ic_source",
+   "kind": "layout",
+   "x": 14.7,
+   "y": 118.8,
+   "w": 109.1,
+   "h": 69.5,
+   "orientation": "MY (mirrored in x)",
+   "source": "ic_source/build/gds/ic_source.gds"
+  },
+  {
+   "name": "vrlo",
+   "cell": "vrlo_ref",
+   "kind": "layout",
+   "x": 202.7,
+   "y": 9.0,
+   "w": 48.8,
+   "h": 79.0,
+   "orientation": "transposed (x <-> y)",
+   "source": "vrlo_ref/build/gds/vrlo_ref.gds"
+  }
+ ],
+ "pins": [
+  {
+   "name": "vin",
+   "direction": "INPUT",
+   "use": "SIGNAL",
+   "layer": "Metal3",
+   "rect": [
+    0.0,
+    29.64,
+    2.0,
+    31.64
+   ],
+   "status": "core"
+  },
+  {
+   "name": "ext_ramp",
+   "direction": "INPUT",
+   "use": "SIGNAL",
+   "layer": "Metal3",
+   "rect": [
+    0.0,
+    49.16,
+    2.0,
+    51.16
+   ],
+   "status": "planned"
+  },
+  {
+   "name": "amon",
+   "direction": "OUTPUT",
+   "use": "SIGNAL",
+   "layer": "Metal3",
+   "rect": [
+    0.0,
+    63.69,
+    2.0,
+    65.69
+   ],
+   "status": "planned"
+  },
+  {
+   "name": "cmp_out",
+   "direction": "OUTPUT",
+   "use": "SIGNAL",
+   "layer": "Metal3",
+   "rect": [
+    0.0,
+    78.22,
+    2.0,
+    80.22
+   ],
+   "status": "planned"
+  },
+  {
+   "name": "acq",
+   "direction": "INPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    26.75,
+    0.0,
+    27.25,
+    2.0
+   ],
+   "status": "core"
+  },
+  {
+   "name": "ramp_rst",
+   "direction": "INPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    200.31,
+    0.0,
+    200.81,
+    2.0
+   ],
+   "status": "core"
+  },
+  {
+   "name": "cnt_clk",
+   "direction": "INPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    51.23,
+    0.0,
+    51.73,
+    2.0
+   ],
+   "status": "core"
+  },
+  {
+   "name": "q0",
+   "direction": "OUTPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    62.43,
+    0.0,
+    62.93,
+    2.0
+   ],
+   "status": "core"
+  },
+  {
+   "name": "q1",
+   "direction": "OUTPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    103.43,
+    0.0,
+    103.93,
+    2.0
+   ],
+   "status": "core"
+  },
+  {
+   "name": "q2",
+   "direction": "OUTPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    144.43,
+    0.0,
+    144.93,
+    2.0
+   ],
+   "status": "core"
+  },
+  {
+   "name": "q3",
+   "direction": "OUTPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    185.43,
+    0.0,
+    185.93,
+    2.0
+   ],
+   "status": "core"
+  },
+  {
+   "name": "ramp_sel",
+   "direction": "INPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    152.05,
+    0.0,
+    152.55,
+    2.0
+   ],
+   "status": "planned"
+  },
+  {
+   "name": "amon_sel0",
+   "direction": "INPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    170.95,
+    0.0,
+    171.45,
+    2.0
+   ],
+   "status": "planned"
+  },
+  {
+   "name": "amon_sel1",
+   "direction": "INPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    189.85,
+    0.0,
+    190.35,
+    2.0
+   ],
+   "status": "planned"
+  },
+  {
+   "name": "cmp_sa_en",
+   "direction": "INPUT",
+   "use": "SIGNAL",
+   "layer": "Metal2",
+   "rect": [
+    208.75,
+    0.0,
+    209.25,
+    2.0
+   ],
+   "status": "planned"
+  },
+  {
+   "name": "dvss",
+   "direction": "INOUT",
+   "use": "GROUND",
+   "layer": "Metal4",
+   "rect": [
+    8.5,
+    190.0,
+    18.5,
+    198.0
+   ],
+   "status": "core"
+  },
+  {
+   "name": "dvdd",
+   "direction": "INOUT",
+   "use": "POWER",
+   "layer": "Metal4",
+   "rect": [
+    19.5,
+    190.0,
+    29.5,
+    198.0
+   ],
+   "status": "core"
+  },
+  {
+   "name": "avss",
+   "direction": "INOUT",
+   "use": "GROUND",
+   "layer": "Metal4",
+   "rect": [
+    189.0,
+    190.0,
+    199.0,
+    198.0
+   ],
+   "status": "core"
+  },
+  {
+   "name": "avdd",
+   "direction": "INOUT",
+   "use": "POWER",
+   "layer": "Metal4",
+   "rect": [
+    203.0,
+    190.0,
+    213.0,
+    198.0
+   ],
+   "status": "core"
+  }
+ ],
+ "routed_nets": [
+  "acq",
+  "avdd",
+  "avss",
+  "bot_0",
+  "bot_1",
+  "bot_2",
+  "bot_3",
+  "cnt_clk",
+  "dout_0",
+  "dout_1",
+  "dout_2",
+  "dout_3",
+  "dvdd",
+  "dvss",
+  "ivref",
+  "ivrlo",
+  "pbias0",
+  "pbias1",
+  "pbias2",
+  "pbias3",
+  "pbias_r",
+  "q0",
+  "q1",
+  "q2",
+  "q3",
+  "ramp_rst",
+  "s0_0",
+  "s0_1",
+  "s0_2",
+  "s0_3",
+  "s1_0",
+  "s1_1",
+  "s1_2",
+  "s1_3",
+  "s2_0",
+  "s2_1",
+  "s2_2",
+  "s2_3",
+  "vin",
+  "vramp",
+  "vref",
+  "vrlo"
+ ]
+}

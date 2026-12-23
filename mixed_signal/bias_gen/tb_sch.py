@@ -22,7 +22,7 @@ sheet, simulates it and compares its figures with the hand deck's (data/xtb.csv)
 | tb_startup.sch | startup_deck ramp100n and dead                 | both cases from one sheet (alter in .control)   |
 | tb_mc.sch      | mc_deck (phase mc)                             | draw k = 1, .options seed = SEED_BASE + 1       |
 | tb_noise.sch   | phase_noise "new" deck                         | noise v(lr), 1 Hz - 100 MHz                     |
-| tb_cmp.sch     | phase_cmp (tb_sel_dc + tb_sel on icmp0)        | static trip, then the plateau level 40.5 LSB    |
+| tb_cmp.sch     | phase_cmp (tb_dc + tb_tran on icmp0)           | static trip, then the plateau level 40.5 LSB    |
 | tb_xtalk.sch   | XT_DECK (phase xtalk)                          | case a, then case q by alterparam               |
 
 The midref bench (phase midref) places the frozen ref/midref_prev cells,
@@ -303,15 +303,6 @@ def tb_noise():
     return s.write()
 
 
-def cmp_design():
-    S3 = V.cmp_module()
-    sel = json.load(open(os.path.join(V.CMP_BLOCK, "data", "sizing.json")))
-    s = {k: sel[k] for k in S3.VARS}
-    for k in ("nf_in", "nf_ld", "nf_tail", "nf_st"):
-        s[k] = int(s[k])
-    return S3, s
-
-
 def gen_diodes(s, x0, y, outs, vdd):
     """verify_bg.gen_lines' diodes on the generator outputs a foreign bench does
     not use: XGDgc1..3 (comparator diodes, on vdd), XGDR (ramp), XGDV / XGDB
@@ -322,9 +313,10 @@ def gen_diodes(s, x0, y, outs, vdd):
 
 
 def tb_cmp():
-    S3, sz = cmp_design()
+    CB = V.cmp_bench()                         # ../comparator/bench.py: REFP, grid, TCOUNT
     s = Sch("cmp")
     lvl = 40.5
+    lsb, vrlo = CB.grid(("typical", 27.0, 3.3))
     s.title("TB_CMP  -  comparator on icmp0 of bias_gen: static trip, then delay on the charge path")
     # row 1: supplies, levels, the zero ideal currents and their diodes (the bench's bias parts)
     for i, (name, val, net) in enumerate([("VDD_SOURCE", "{VDD}", "vdd"), ("VDD_BIAS", "{VDD}", "vddb"),
@@ -334,7 +326,7 @@ def tb_cmp():
     s.isrc("IREFN", 120, -900, "{IREF}", "vddb", "nbias")
     s.mos("XREFN nbias nbias 0 0 nfet_03v3 L=1u W=20u nf=10 m=1", 320, -900)
     s.isrc("IREFP", 480, -900, "{IREF}", "pbias", "0")
-    s.mos(S3.ref_line(sz, 0.0)[0], 680, -900)
+    s.mos(CB.REFP, 680, -900)
     s.T("IREF 0: pbias from the generator", 60, -1010, 0.3, 4)
     s.T("STATIC TRIP", 1400, -1290, 0.4)
     s.part("cmp", 1500, -1080, "name=XDC", {"inp": "vdc", "inn": "vref", "clk": "clk", "nbias": "nbias",
@@ -355,24 +347,24 @@ def tb_cmp():
     s.part("cmp", 1380, -100, "name=XDUT", {"inp": "top", "inn": "vref", "clk": "clk", "nbias": "nbias",
                                             "pbias": "pbias", "dout": "dout", "vdd": "vdd", "vss": "0"})
     s.part("capa", 1620, -100, "name=CLOAD value=1e-14 m=1", {"p": "dout", "m": "0"})
-    vin = S3.VR_LO + lvl * S3.LSB
-    tstop = 400e-9 + lvl * S3.TCOUNT + 400e-9
+    vin = vrlo + lvl * lsb
+    tstop = 400e-9 + lvl * CB.TCOUNT + 400e-9
     code = (HEAD + "\n.model swideal sw vt=0.5 vh=0.1 ron=100 roff=1e16\n"
             ".param VDD=3.3\n.temp 27\n.param IREF=0\n"
-            f".param VIN={vin:.9g}\n.param VR_LO=0.5\n.param LSB=0.005859375\n.param TCOUNT=50n\n"
+            f".param VIN={vin:.9g}\n.param VR_LO={vrlo:.9g}\n.param LSB={lsb:.9g}\n.param TCOUNT=50n\n"
             ".param SLOPE='LSB/TCOUNT'\n.param TS=300n\n.param TCONN=310n\n.param TR=400n\n.param TEDGE=100p\n"
             ".param VEND='VR_LO+14u*SLOPE'\n"
             ".csparam cs_vdd={VDD}\n.csparam cs_tr={TR}\n.csparam cs_tconn={TCONN}\n"
             ".csparam cs_tideal={TR+(VIN-VR_LO)/SLOPE}\n"
             ".options savecurrents reltol=1e-4 gmin=1e-15\n"
             ".control\nset num_threads=1\n"
-            "* static trip (tb_sel_dc): inp swept through inn = VREF\n"
+            "* static trip (tb_dc): inp swept through inn = VREF\n"
             "dc VDC 1.6 1.7 25u\n"
             "meas dc vtrip when v(doutdc)=1.65 fall=1\n"
             "let vtr6 = floor(vtrip * 1e6 + 0.5) / 1e6\n"
             "set numdgt=10\n"
             "set vtrip_s = $&vtr6\n"
-            "* charge path (tb_sel), plateau level: delay from the trip crossing\n"
+            "* charge path (tb_tran), plateau level: delay from the trip crossing\n"
             "set wr_singlescale\n"
             f"tran 0.25n {tstop:.6g} 0 0.5n\n"
             "let half = $&cs_vdd / 2\n"
@@ -410,7 +402,6 @@ def xt_levels():
 
 
 def tb_xtalk():
-    S3, sz = cmp_design()
     s = Sch("xtalk")
     vvic, vagg, vq, vend = xt_levels()
     s.title("TB_XTALK  -  four comparators on bias_gen, aggressors 1..3 decide one LSB before the victim")

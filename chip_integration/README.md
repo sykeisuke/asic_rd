@@ -52,7 +52,7 @@ chip_integration/
 ├── flow/          the flow figure (copied from mixed_signal/cpad_talk/fig_updt)
 ├── inputs/        the three inputs, copied, with MANIFEST.sha256 (inputs/README.md)
 │   ├── digital/     asic_digital_top: GDS, LEF, gate netlist, SDC
-│   ├── analog/      wsa_analog_top: GDS + pin contract (PLACEHOLDER layout, no transistors)
+│   ├── analog/      wsa_analog_top: GDS + pin contract (the wired analog macro)
 │   └── template/    wafer.space template @ 0de7e394: slot, config, PDN, ID cells (ip/)
 ├── src/           chip_top.sv (pad ring), chip_core.sv (pad map + glue), black box of the digital top
 ├── librelane/     the LibreLane Chip-flow configuration and its Tcl hooks
@@ -93,39 +93,73 @@ generator's LEF (REPORT.md). It also draws a picture of every step. The
 LibreLane configuration and the Tcl hooks started as copies of
 `top_placement`'s, with paths moved to `inputs/`.
 
-## Known limits
+## The 19 macro pins at chip level
 
-Each is repeated in REPORT.md with its consequence:
+| Macro pin | Side, layer | Connects to | How |
+| --- | --- | --- | --- |
+| `vin` | west, Metal3 | pad `analog[3]` (VIN, `asig_5p0`) | drawn wire, straight |
+| `ext_ramp` | west, Metal3 | pad `analog[2]` (EXT_RAMP, `bi_a` ANA) | drawn wire; **stub in the macro** |
+| `amon` | west, Metal3 | pad `analog[1]` (AMON, `bi_a` ANA) | drawn wire; **stub in the macro** |
+| `cmp_out` | west, Metal3 | pad `analog[0]` (CMP_OUT, `bi_a` ANA) | drawn wire; **stub in the macro** |
+| `acq` | south, Metal2 | digital top `acq` (also out on `bidir[8]`) | routed |
+| `ramp_rst` | south, Metal2 | digital top `ramp_rst` (also out on `bidir[10]`) | routed |
+| `cnt_clk` | south, Metal2 | digital top `cnt_clk` | routed |
+| `q0`..`q3` | south, Metal2 | digital top `q[0..3]` through the `test_mode` mux (`test_mode ? ext_q : q`); the mux output also on `bidir[11..14]` | routed |
+| `ramp_sel` | south, Metal2 | pad `bidir[23]` (input) | routed; **stub in the macro** |
+| `amon_sel0`, `amon_sel1` | south, Metal2 | pads `bidir[24]`, `bidir[25]` (inputs) | routed; **stub in the macro** |
+| `cmp_sa_en` | south, Metal2 | pad `bidir[26]` (input) | routed; **stub in the macro** |
+| `dvdd` | north, Metal4 | core `VDD` grid | drawn strap to the VDD Metal5 strap at y 1582.11 |
+| `dvss` | north, Metal4 | core `VSS` grid | drawn strap to the VSS Metal5 strap at y 1513.11 |
+| `avdd` | north, Metal4 | `AVDD`: `avdd_pad` (template `bidir[45]`), own net, `brk5` on both sides of the pad | drawn strap, never on the core grid |
+| `avss` | north, Metal4 | `VSS`: own strap from `avss_pad` (template `bidir[44]`) | drawn strap; ground is common with the core |
 
-- the analog macro is a placeholder;
-- its pin contract is the v5 interface: twelve S0/S1/S2 pins, driven
-  from pads gated by `acquire`. `Analog_top` v7 replaced those pins with
-  one `acq` pin and an internal `sample_seq` (ADR 0027), so the contract
-  and `chip_core.sv` must change when the real macro arrives;
-- no CDM secondary protection;
-- the brk5 rail-break cells have not been seen by the provider precheck.
+No macro pin is left open at chip level. Seven of them (`ext_ramp`,
+`amon`, `cmp_out`, `ramp_sel`, `amon_sel0`, `amon_sel1`, `cmp_sa_en`) are
+test-access pins with no circuit behind them: inside the macro each is
+7.6 um of metal connected to nothing, so three analog pads and four
+input pads reach the macro and end there. `mixed_signal/Analog_top/PIN_LIST.md` §4 lists the
+test access as proposed and under partly different names (`ATEST`,
+`CMP_SA_OUT`, `BIAS_EN`); the chip follows the macro's contract
+(`cmp_out`, `cmp_sa_en`), and the pad map has to be settled with the test
+access design.
 
-## Verified baseline
+## Result (2026-12-23, wired analog macro + main's digital top)
 
-The recorded run (2026-11-02, 18/18 PASS, REPORT.md) used:
+Record: `runs/chip-integration/20261223T024239Z` (18 / 18, one run of all stages, clean checkout).
+PDK `792ef670`, template `0de7e394` (`main` pins `d99f6e1b` in `config/wafer_space_run3.mk`; this chip was not rebuilt on it).
 
-| Item | Version |
+| Item | Result |
 | --- | --- |
-| PDK | `gf180mcuD` at Ciel `f6eeac7d` |
-| Template | `0de7e394` |
-| Container | IIC-OSIC-TOOLS `2026.07` |
-| Digital views | `inputs/digital`, copied from the 8-bit digital top of 2026-10-23 |
+| Analog macro | `wsa_analog_top.gds` of `mixed_signal/analog_layout/Analog_top` (`runs/analog-top-layout/20261217T175304Z`: DRC 0, antenna 0, LVS match), 19 of 19 pins |
+| Digital macro | `digital/asic_digital_top/physical/final_views`, 239.44 x 257.36 um |
+| Chip | route DRC 0, KLayout `gf180mcu.drc` 0, XOR 0, antenna 0, density after fill 0, disconnected pins 0 |
+| Reported, not gates | Netgen LVS 0 errors **with both macros as black boxes**; setup / hold violations 0, worst slack +6.20 / +0.566 ns |
+| Limit reports, all at the pads | 100 capacitance (the 0.2 pF limit of inner wires applied to pads), 14 slew (1.18 ns against 1.0 ns, ss corner), 3 fan-out |
 
-Since then `main` has moved the PDK to `792ef670` and the template pin to
-release `d99f6e1b` (PR #23). It also changed the digital top's
-Analog_top interface: synchronous q capture, and the sampling sequence
-generated on chip (ADR 0010). This flow has **not** been re-run on those
-yet.
+REPORT.md describes the steps on the earlier place-holder build of 2026-11-02.
 
-The copies in `inputs/` keep the verified state reproducible. To move to
-the new baseline:
+## Limits
 
-1. Run `scripts/fetch_inputs.sh`; it reads the template pin from
-   `config/wafer_space_run3.mk`.
-2. Port `src/chip_core.sv` and the pad map to the new digital interface.
-3. Re-run the flow and record the new result.
+- **Chip LVS does not look inside the analog macro.** Both macros are
+  black boxes: the chip LVS proves pads, glue and the two macros' pins
+  are connected as `chip_core.sv` says; the macro's contents are proved
+  by its own KLayout LVS (`analog-top-layout`). A chip LVS with the
+  macro's devices would need the macro's reference netlist in the chip's
+  LVS netlist and an extraction of its devices by the chip's extractor
+  (Magic + Netgen here, against the KLayout deck the macro was signed
+  off with: MIMs, poly resistors and finger combining have to match in a
+  second tool), or a flat KLayout LVS of the whole chip. Neither is
+  built.
+- **Seven test-access pins end on stubs** (table above); test access,
+  the CDM stage and decoupling are not designed.
+- No post-layout simulation of the chip-level wires (the VIN pad wire,
+  the AVDD strap) was run; chip timing has no arcs through the analog
+  macro (its liberty has pin directions and a load only), so `cnt_clk`,
+  `acq`, `ramp_rst` and `q0..3` are not timed at the macro.
+- The dvdd strap reaches the second VDD Metal5 strap above the macro
+  (y 1582.11); the first one is cut by the macro.
+- The controller releases the ramp 10 clocks after `acq` falls (the macro needs >= 10);
+  the controller with the macro's real crossing times is not simulated.
+  The provider precheck is open.
+- no CDM secondary protection; the brk5 rail-break cells have not been
+  seen by the provider precheck.

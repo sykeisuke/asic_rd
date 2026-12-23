@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""check_equiv.py -- the current macro netlist is the previous one with the swapped
-comparator (../comparator) in every cell, apart from nothing else.
+"""check_equiv.py -- the current macro netlist is the previous one (v8, the
+12-device comparator) with the comparator's output chain replaced by the
+skewed-inverter chain of ../comparator (ADR 0033) in every cell, nothing else.
 
     python3 check_equiv.py <previous analog_top.spice> <current analog_top.spice>
 
@@ -12,24 +13,25 @@ each terminal.
 
 Declared previous -> current differences (nothing else may differ):
   * ports: none (analog_top's port list is the previous record's, in its order)
-  * devices: per cell k, xc<k>.xcmp.xbuf5 / xbuf6 are new (the comparator's
-    added output inverter); each has the model and every parameter of
-    xbuf3 / xbuf4 (they are copies); every previous device keeps its path, model and
-    every parameter
-  * comparator inputs: per cell, XCMP's inp / inn are swapped at the instance:
-    the gate of xc<k>.xcmp.xinp is on the previous record's xinn gate net (the plate xc<k>.bot)
-    and xinn's on the previous record's xinp gate net (vref)
-  * new internal node xc<k>.xcmp.outc: the drains of xbuf3 / xbuf4 (on
-    xc<k>.dout in the previous record) and the gates of xbuf5 / xbuf6, nothing else; the
-    drains of xbuf5 / xbuf6 are on xc<k>.dout, their source / bulk on
-    xbuf3's / xbuf4's
+  * devices: per cell k, xc<k>.xcmp.xbst and xbuf1..xbuf6 are gone (the
+    starved inverter, its current source and the two inverters) and
+    xinv1n/p, xinv2n/p, xinv3n/p are new; every other device keeps its path,
+    model and every parameter (the OTA, XREFP, everything outside the comparator),
+    except the declared size changes of DECLARED_PARAMS: midref_div's tap MIM
+    xdiv.xct, c_width / c_length 4.423u -> 5u (MIMTM.8a, 2026-12-16), checked
+    to be exactly that
+  * the new chain: xinv1 gate on outa (xinn's drain) -> outb -> xinv2 ->
+    outc -> xinv3 -> the cell's dout; NMOS source / bulk on the OTA's vss,
+    PMOS on its vdd; outb / outc carry nothing else; no bst node
+  * comparator inputs: unchanged (plate on inp, vref on inn)
 Connectivity is compared WITHOUT trusting names: every net is the set of
-(device, terminal) pins on it. With the new devices' pins taken out, the
-xinp / xinn gate pins exchanged and outc folded into dout, each previous net must
-have exactly one current net with the same pins, and the same name.
+(device, terminal) pins on it. With the chain devices of both sides taken out
+(nets left empty dropped), each previous net must have exactly one current net
+with the same pins, and the same name.
 
 One PASS:/FAIL: line per check, REPORT: lines with details; exit 1 on FAIL.
-(the earlier version of this script, the sequencer change, is in
+(the earlier versions of this script: the comparator swap in
+../Analog_top_bkp/Analog_top_v8/check_equiv.py, the sequencer change in
 ../Analog_top_bkp/Analog_top_v7_adr0031/check_equiv.py.)
 """
 import re
@@ -149,10 +151,27 @@ CELLS = ["xc%d" % k for k in range(4)]
 D, G, S, B = 0, 1, 2, 3
 
 
+OLD_CHAIN = ("xbst", "xbuf1", "xbuf2", "xbuf3", "xbuf4", "xbuf5", "xbuf6")
+NEW_CHAIN = ("xinv1n", "xinv1p", "xinv2n", "xinv2p", "xinv3n", "xinv3p")
+#- the new chain: device -> (gate net, drain net), cell-local; N on vss, P on vdd
+CHAIN_WIRING = {"xinv1n": ("outa", "outb"), "xinv1p": ("outa", "outb"),
+                "xinv2n": ("outb", "outc"), "xinv2p": ("outb", "outc"),
+                "xinv3n": ("outc", "dout"), "xinv3p": ("outc", "dout")}
+
+
+#- declared size changes of a common device: path -> {parameter: (previous, current)}.
+#- xdiv.xct: midref_div's tap MIM at the MIM minimum area (MIMTM.8a, 5 um square), as its layout draws it
+DECLARED_PARAMS = {"xdiv.xct": {"c_width": ("4.423u", "5u"), "c_length": ("4.423u", "5u")}}
+
+
 def main():
-    v7p, v8p = sys.argv[1], sys.argv[2]
-    d7, p7 = flatten(parse(v7p))
-    d8, p8 = flatten(parse(v8p))
+    prevp, curp = sys.argv[1], sys.argv[2]
+    for k in DECLARED_PARAMS:
+        if k not in flatten(parse(prevp))[0] or k not in flatten(parse(curp))[0]:
+            print("FAIL: equiv: declared size change on %s, which is not a device of both netlists" % k)
+            return 1
+    d7, p7 = flatten(parse(prevp))
+    d8, p8 = flatten(parse(curp))
     st = 0
 
     def fail(msg):
@@ -165,20 +184,35 @@ def main():
         fail("analog_top ports: current %s, previous %s" % (" ".join(p8), " ".join(p7)))
     else:
         print("PASS: equiv: analog_top ports = the previous record's (%d, same order)" % len(p8))
-    # ---- devices
-    new = {"%s.xcmp.%s" % (c, x) for c in CELLS for x in ("xbuf5", "xbuf6")}
+    # ---- devices: the comparator's chain replaced in each cell, nothing else
+    gone = {"%s.xcmp.%s" % (c, x) for c in CELLS for x in OLD_CHAIN}
+    new = {"%s.xcmp.%s" % (c, x) for c in CELLS for x in NEW_CHAIN}
     miss = sorted(set(d7) - set(d8))
     extra = sorted(set(d8) - set(d7))
-    if not miss and extra == sorted(new):
-        print("PASS: equiv: %d leaf devices in the current netlist = the previous record's %d + 8 declared (xbuf5 / xbuf6 in each of the four "
-              "comparators); every previous device path kept" % (len(d8), len(d7)))
+    if miss == sorted(gone) and extra == sorted(new):
+        print("PASS: equiv: %d leaf devices in the current netlist = the previous record's %d - 28 declared removed (xbst, "
+              "xbuf1..6 in each of the four comparators) + 24 declared new (xinv1n/p, xinv2n/p, xinv3n/p in each); every "
+              "other previous device path kept" % (len(d8), len(d7)))
     else:
-        fail("devices: %d previous devices missing in current [%s]; current devices not in previous [%s], declared [%s]"
-             % (len(miss), " ".join(miss[:8]), " ".join(extra[:10]), " ".join(sorted(new))))
+        fail("devices: previous devices missing in current [%s] (declared [%s]); current devices not in previous [%s] "
+             "(declared [%s])" % (" ".join(miss[:10]), " ".join(sorted(gone)[:7]), " ".join(extra[:10]),
+                                  " ".join(sorted(new)[:6])))
     # ---- models and parameters of the common devices
     bad = []
     for k in sorted(set(d7) & set(d8)):
         a, b = d7[k], d8[k]
+        if k in DECLARED_PARAMS:
+            # a declared size change: exactly these parameters, exactly these values, nothing else
+            want = {q: (norm(o), norm(n)) for q, (o, n) in DECLARED_PARAMS[k].items()}
+            got = {q: (a["params"].get(q), b["params"].get(q)) for q in set(a["params"]) | set(b["params"])
+                   if a["params"].get(q) != b["params"].get(q)}
+            if a["model"] == b["model"] and len(a["nets"]) == len(b["nets"]) and got == want:
+                print("PASS: equiv: %s carries the declared size change and no other (%s)" % (
+                    k, ", ".join("%s %s -> %s" % (q, DECLARED_PARAMS[k][q][0], DECLARED_PARAMS[k][q][1])
+                                 for q in sorted(DECLARED_PARAMS[k]))))
+            else:
+                fail("%s: declared size change %s, found %s (model %s / %s)" % (k, want, got, a["model"], b["model"]))
+            continue
         if a["model"] != b["model"] or a["params"] != b["params"] or len(a["nets"]) != len(b["nets"]):
             bad.append(k)
             if len(bad) <= 6:
@@ -189,62 +223,53 @@ def main():
     if bad:
         fail("%d devices differ in model or parameters [%s]" % (len(bad), " ".join(bad[:6])))
     else:
-        print("PASS: equiv: every previous device has its model and every parameter in the current netlist (%d MOS outside the "
-              "standard cells: L W nf m and S/D geometry; R, C, V values)" % nmos)
-    # ---- the added inverter: copies of xbuf3 / xbuf4, wired outc -> dout
+        print("PASS: equiv: every other common device has its model and every parameter of the previous record (%d MOS outside "
+              "the standard cells: L W nf m and S/D geometry; R, C, V values)" % nmos)
+    # ---- the new chain: wired outa -> outb -> outc -> dout, N on the OTA's vss, P on its vdd
     nb = []
     for c in CELLS:
         x = "%s.xcmp." % c
-        dout, outc = "%s.dout" % c, "%s.xcmp.outc" % c
-        for newd, old in (("xbuf5", "xbuf3"), ("xbuf6", "xbuf4")):
-            n, o = d8.get(x + newd), d8.get(x + old)
-            o7 = d7.get(x + old)
-            if not (n and o and o7):
-                nb.append("%s%s missing" % (x, newd))
+        vss = d8.get(x + "xloadd", {}).get("nets", [None] * 4)[S]
+        vdd = d8.get(x + "xtail", {}).get("nets", [None] * 4)[S]
+        outa = d8.get(x + "xinn", {}).get("nets", [None])[D]
+        dout = "%s.dout" % c
+        local = {"outa": outa, "outb": x + "outb", "outc": x + "outc", "dout": dout}
+        for dev, (g, dr) in CHAIN_WIRING.items():
+            n = d8.get(x + dev)
+            if not n:
+                nb.append(x + dev + " missing")
                 continue
-            if n["model"] != o["model"] or n["params"] != o["params"]:
-                nb.append("%s%s is not a copy of %s (%s / %s)" % (x, newd, old, n["model"], o["model"]))
-            want = [dout, outc, o["nets"][S], o["nets"][B]]
+            sup = vss if dev.endswith("n") else vdd
+            want = [local[dr], local[g], sup, sup]
             if n["nets"] != want:
-                nb.append("%s%s nets %s, expected %s" % (x, newd, n["nets"], want))
-            if o7["nets"][D] != dout or o["nets"][D] != outc or o["nets"][1:] != o7["nets"][1:]:
-                nb.append("%s%s drain previous %s -> current %s (expected %s -> %s), other terminals %s -> %s"
-                          % (x, old, o7["nets"][D], o["nets"][D], dout, outc, o7["nets"][1:], o["nets"][1:]))
-        on = sorted((k, i) for k, dd in d8.items() for i, nn in enumerate(dd["nets"]) if nn == outc)
-        won = sorted([(x + "xbuf3", D), (x + "xbuf4", D), (x + "xbuf5", G), (x + "xbuf6", G)])
-        if on != won:
-            nb.append("%s pins %s, expected %s" % (outc, on, won))
+                nb.append("%s%s nets %s, expected %s" % (x, dev, n["nets"], want))
+            if n["model"] != ("nfet_03v3" if dev.endswith("n") else "pfet_03v3"):
+                nb.append("%s%s model %s" % (x, dev, n["model"]))
+        if outa != d7.get(x + "xinn", {}).get("nets", [None])[D]:
+            nb.append("%s: outa previous %s, current %s" % (c, d7.get(x + "xinn", {}).get("nets"), outa))
+        for nn in ("outb", "outc"):
+            on = sorted(k for k, dd in d8.items() for nt in dd["nets"] if nt == x + nn)
+            if any(not k.startswith(x + "xinv") for k in on):
+                nb.append("%s%s also on %s" % (x, nn, [k for k in on if not k.startswith(x + "xinv")]))
+        if any(x + "bst" in dd["nets"] for dd in d8.values()):
+            nb.append(x + "bst still present")
     if nb:
-        fail("added inverter: " + "; ".join(nb[:6]))
+        fail("new inverter chain: " + "; ".join(nb[:6]))
     else:
-        print("PASS: equiv: in each cell xbuf5 / xbuf6 have xbuf3's / xbuf4's model and every parameter, drains on "
-              "dout, gates on the new node xcmp.outc (= the drains of xbuf3 / xbuf4, nothing else), source / bulk "
-              "on xbuf3's / xbuf4's")
-    # ---- the input swap at the instance
-    sw = []
-    for c in CELLS:
-        x = "%s.xcmp." % c
-        g7p, g7n = d7[x + "xinp"]["nets"][G], d7[x + "xinn"]["nets"][G]
-        g8p, g8n = d8[x + "xinp"]["nets"][G], d8[x + "xinn"]["nets"][G]
-        if not (g8p == g7n == "%s.bot" % c and g8n == g7p):
-            sw.append("%s: xinp gate previous %s -> current %s, xinn gate previous %s -> current %s" % (c, g7p, g8p, g7n, g8n))
-        else:
-            ref = g8n
+        print("PASS: equiv: in each cell the chain is xinv1 (gate outa = xinn's drain) -> outb -> xinv2 -> outc -> xinv3 "
+              "-> the cell's dout, NMOS source / bulk on the OTA's vss, PMOS on its vdd; outb / outc carry only the chain; "
+              "no bst node left")
+    # ---- the comparator's inputs: unchanged against the previous record (plate on inp)
+    sw = [c for c in CELLS for dv in ("xinp", "xinn")
+          if d8["%s.xcmp.%s" % (c, dv)]["nets"][G] != d7["%s.xcmp.%s" % (c, dv)]["nets"][G]]
     if sw:
-        fail("input swap: " + "; ".join(sw))
+        fail("comparator inputs changed in %s" % " ".join(sw))
     else:
-        print("PASS: equiv: in each cell the comparator's inputs are swapped at the instance: xinp's gate on the "
-              "plate xc<k>.bot (previous: xinn's), xinn's gate on %s (previous: xinp's)" % ref)
-    # ---- connectivity by pin sets, declared changes undone on the current side
-    s7, s8 = pinsets(d7, set()), pinsets(d8, new)
-    swap = {}
-    for c in CELLS:
-        swap[("%s.xcmp.xinp" % c, G)] = ("%s.xcmp.xinn" % c, G)
-        swap[("%s.xcmp.xinn" % c, G)] = ("%s.xcmp.xinp" % c, G)
-    s8 = {n: {swap.get(p, p) for p in s} for n, s in s8.items()}
-    for c in CELLS:
-        outc = "%s.xcmp.outc" % c
-        s8.setdefault("%s.dout" % c, set()).update(s8.pop(outc, set()))
+        print("PASS: equiv: in each cell xinp's gate is on the plate xc<k>.bot and xinn's on vref, as in the previous record")
+    # ---- connectivity by pin sets, the chain devices of both sides taken out
+    s7, s8 = pinsets(d7, gone), pinsets(d8, new)
+    s7 = {n: s for n, s in s7.items() if s}
+    s8 = {n: s for n, s in s8.items() if s}
     inv8 = {}
     for n, s in s8.items():
         inv8.setdefault(frozenset(s), []).append(n)
@@ -260,16 +285,17 @@ def main():
         fail("connectivity: %d previous nets have no current net with their pins [%s]; %d current nets not in previous [%s]"
              % (len(unmatched), " ".join(sorted(unmatched)[:8]), len(left), " ".join(left[:6])))
     else:
-        print("PASS: equiv: connectivity: all %d previous nets match the current netlist's one-to-one by their (device, terminal) pins, "
-              "with the declared changes undone (new devices out, xinp / xinn gates exchanged, outc folded "
-              "into dout)" % len(pairs))
+        print("PASS: equiv: connectivity: all %d previous nets with a pin outside the chain match the current netlist's "
+              "one-to-one by their (device, terminal) pins, the chain devices of both sides taken out" % len(pairs))
     ren = {a: b for a, b in pairs.items() if a != b}
     if ren:
         fail("net names: undeclared renames %s" % dict(list(ren.items())[:6]))
     else:
-        print("PASS: equiv: net names equal to the previous record's (0 renames); one new net per cell, xc<k>.xcmp.outc")
+        print("PASS: equiv: net names equal to the previous record's (0 renames); per cell xcmp.bst is gone and "
+              "xcmp.outb / xcmp.outc are the chain's own nodes")
     print("equiv_n_devices = %d" % len(d8))
     print("equiv_n_new_devices = %d" % len(set(d8) - set(d7)))
+    print("equiv_n_removed_devices = %d" % len(set(d7) - set(d8)))
     print("equiv_n_nets = %d" % len(pinsets(d8, set())))
     return st
 

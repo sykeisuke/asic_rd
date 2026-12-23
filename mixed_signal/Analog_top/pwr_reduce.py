@@ -208,8 +208,8 @@ def main():
         ax[0].legend(loc="upper right", fontsize=8, ncol=3)
         for k in range(4):
             c = "c%d" % k
-            ax[1].plot(mid, binned("br_%s_xbst" % c) * 1e6, color=cols[4 + k], lw=1, label="cell %d starved inv (XBST)" % k)
-            ax[1].plot(mid, binned("br_%s_xbuf4" % c) * 1e6, color=cols[4 + k], lw=1, ls="--", label="cell %d out inv (XBUF4)" % k)
+            ax[1].plot(mid, binned("br_%s_xinv1p" % c) * 1e6, color=cols[4 + k], lw=1, label="cell %d INV1 (XINV1P)" % k)
+            ax[1].plot(mid, binned("br_%s_xinv2p" % c) * 1e6, color=cols[4 + k], lw=1, ls="--", label="cell %d INV2 (XINV2P)" % k)
             ax[2].plot(mid, binned("br_%s_xtail" % c) * 1e6, color=cols[4 + k], lw=1, label="cell %d tail" % k)
             for a in ax:
                 a.axvline(td[k] * 1e6, color=cols[4 + k], lw=0.6, ls=":")

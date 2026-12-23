@@ -38,17 +38,12 @@ N 580 -360 860 -360 {}
 N 620 -680 700 -680 {}
 N 680 -640 680 -600 {}
 N 680 -600 800 -600 {}
-N 780 -800 820 -800 {}
 N 800 -680 800 -600 {}
 N 800 -680 820 -680 {}
 N 800 -600 800 -520 {}
 N 800 -520 820 -520 {}
-N 860 -880 860 -830 {}
+N 860 -880 860 -710 {}
 N 860 -880 1080 -880 {}
-N 860 -800 900 -800 {}
-N 860 -770 860 -740 {}
-N 860 -740 860 -710 {}
-N 860 -740 920 -740 {}
 N 860 -680 900 -680 {}
 N 860 -650 860 -600 {}
 N 860 -600 860 -550 {}
@@ -86,20 +81,20 @@ N 1300 -600 1420 -600 {}
 N 1300 -520 1340 -520 {}
 N 1300 -490 1300 -360 {}
 N 1300 -360 1460 -360 {}
-T {COMPARATOR  -  continuous-time comparator, plate on inp, currents at I_B = 3.25 uA} 160 -1000 0 0 0.7 0.7 {}
+T {COMPARATOR  -  comparator, plate on inp, skewed inverters, currents at I_B = 3.25 uA} 160 -1000 0 0 0.7 0.7 {}
 T {layout: XINP / XINN and XLOADD / XLOADM interdigitated, common centroid, dummies at both ends} 160 -950 0 0 0.4 0.4 {}
 T {33 uA} 235 -850 0 0 0.28 0.28 {layer=4}
-T {16 uA*} 615 -850 0 0 0.28 0.28 {layer=4}
 T {16.5 uA} 130 -630 0 0 0.28 0.28 {layer=4}
 T {16.5 uA} 625 -722 0 0 0.28 0.28 {layer=4}
 T {16.5 uA} 150 -452 0 0 0.28 0.28 {layer=4}
 T {16.5 uA} 600 -452 0 0 0.28 0.28 {layer=4}
-T {37 uA*} 1100 -760 0 0 0.28 0.28 {layer=4}
+T {23 uA*} 880 -470 0 0 0.28 0.28 {layer=4}
 T {(plate VBOT)} 150 -660 0 0 0.3 0.3 {}
 T {(VREF, VDD/2)} 705 -662 0 0 0.3 0.3 {}
-T {PMOS 5T OTA} 320 -412 0 0 0.4 0.4 {}
-T {starved inverter} 760 -412 0 0 0.4 0.4 {}
-T {output inverters} 1080 -412 0 0 0.4 0.4 {}
+T {PMOS 5T OTA} 320 -345 0 0 0.4 0.4 {}
+T {INV1 strong N} 770 -345 0 0 0.4 0.4 {}
+T {INV2 strong P} 990 -345 0 0 0.4 0.4 {}
+T {INV3 strong N} 1210 -345 0 0 0.4 0.4 {}
 T {clk, nbias: not connected} 290 -296 0 0 0.35 0.35 {}
 C {symbols/pfet_03v3.sym} 340 -680 0 0 {name=INP
 L=0.32u W=12u nf=12 m=1
@@ -141,56 +136,48 @@ as="'int((nf+2)/2) * W/nf * 0.18u'"
 ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
 nrd="'0.18u / W'" nrs="'0.18u / W'"
 sa=0 sb=0 sd=0 model=pfet_03v3 spiceprefix=X}
-C {symbols/pfet_03v3.sym} 840 -800 0 0 {name=BST
-L=0.28u W=5u nf=5 m=1
-ad="'int((nf+1)/2) * W/nf * 0.18u'"
-pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
-as="'int((nf+2)/2) * W/nf * 0.18u'"
-ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
-nrd="'0.18u / W'" nrs="'0.18u / W'"
-sa=0 sb=0 sd=0 model=pfet_03v3 spiceprefix=X}
-C {symbols/nfet_03v3.sym} 840 -520 0 0 {name=BUF1
-L=0.36u W=0.5u nf=1 m=1
+C {symbols/nfet_03v3.sym} 840 -520 0 0 {name=INV1N
+L=0.36u W=1.5u nf=3 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
 ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
 nrd="'0.18u / W'" nrs="'0.18u / W'"
 sa=0 sb=0 sd=0 model=nfet_03v3 spiceprefix=X}
-C {symbols/pfet_03v3.sym} 840 -680 0 0 {name=BUF2
-L=0.36u W=1u nf=1 m=1
+C {symbols/pfet_03v3.sym} 840 -680 0 0 {name=INV1P
+L=0.36u W=0.22u nf=1 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
 ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
 nrd="'0.18u / W'" nrs="'0.18u / W'"
 sa=0 sb=0 sd=0 model=pfet_03v3 spiceprefix=X}
-C {symbols/nfet_03v3.sym} 1060 -520 0 0 {name=BUF3
-L=0.36u W=0.5u nf=1 m=1
+C {symbols/nfet_03v3.sym} 1060 -520 0 0 {name=INV2N
+L=0.36u W=0.22u nf=1 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
 ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
 nrd="'0.18u / W'" nrs="'0.18u / W'"
 sa=0 sb=0 sd=0 model=nfet_03v3 spiceprefix=X}
-C {symbols/pfet_03v3.sym} 1060 -680 0 0 {name=BUF4
-L=0.36u W=1u nf=1 m=1
+C {symbols/pfet_03v3.sym} 1060 -680 0 0 {name=INV2P
+L=0.36u W=2u nf=2 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
 ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
 nrd="'0.18u / W'" nrs="'0.18u / W'"
 sa=0 sb=0 sd=0 model=pfet_03v3 spiceprefix=X}
-C {symbols/nfet_03v3.sym} 1280 -520 0 0 {name=BUF5
-L=0.36u W=0.5u nf=1 m=1
+C {symbols/nfet_03v3.sym} 1280 -520 0 0 {name=INV3N
+L=0.36u W=1.5u nf=3 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
 ps="'2*int((nf+2)/2) * (W/nf + 0.18u)'"
 nrd="'0.18u / W'" nrs="'0.18u / W'"
 sa=0 sb=0 sd=0 model=nfet_03v3 spiceprefix=X}
-C {symbols/pfet_03v3.sym} 1280 -680 0 0 {name=BUF6
-L=0.36u W=1u nf=1 m=1
+C {symbols/pfet_03v3.sym} 1280 -680 0 0 {name=INV3P
+L=0.36u W=0.22u nf=1 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"
@@ -210,17 +197,14 @@ C {devices/lab_pin.sym} 300 -560 0 0 {name=l5 sig_type=std_logic lab=left}
 C {devices/lab_pin.sym} 320 -480 0 0 {name=l6 sig_type=std_logic lab=vss}
 C {devices/lab_pin.sym} 620 -480 0 1 {name=l7 sig_type=std_logic lab=vss}
 C {devices/lab_pin.sym} 680 -640 0 0 {name=l8 sig_type=std_logic lab=outa}
-C {devices/lab_pin.sym} 920 -740 0 1 {name=l9 sig_type=std_logic lab=bst}
-C {devices/lab_pin.sym} 780 -800 0 0 {name=l10 sig_type=std_logic lab=pbias}
-C {devices/lab_pin.sym} 900 -800 0 1 {name=l11 sig_type=std_logic lab=vdd}
-C {devices/lab_pin.sym} 900 -680 0 1 {name=l12 sig_type=std_logic lab=vdd}
-C {devices/lab_pin.sym} 900 -520 0 1 {name=l13 sig_type=std_logic lab=vss}
-C {devices/lab_pin.sym} 960 -640 0 0 {name=l14 sig_type=std_logic lab=outb}
-C {devices/lab_pin.sym} 1120 -680 0 1 {name=l15 sig_type=std_logic lab=vdd}
-C {devices/lab_pin.sym} 1120 -520 0 1 {name=l16 sig_type=std_logic lab=vss}
-C {devices/lab_pin.sym} 1180 -640 0 0 {name=l17 sig_type=std_logic lab=outc}
-C {devices/lab_pin.sym} 1340 -680 0 1 {name=l18 sig_type=std_logic lab=vdd}
-C {devices/lab_pin.sym} 1340 -520 0 1 {name=l19 sig_type=std_logic lab=vss}
+C {devices/lab_pin.sym} 900 -680 0 1 {name=l9 sig_type=std_logic lab=vdd}
+C {devices/lab_pin.sym} 900 -520 0 1 {name=l10 sig_type=std_logic lab=vss}
+C {devices/lab_pin.sym} 960 -640 0 0 {name=l11 sig_type=std_logic lab=outb}
+C {devices/lab_pin.sym} 1120 -680 0 1 {name=l12 sig_type=std_logic lab=vdd}
+C {devices/lab_pin.sym} 1120 -520 0 1 {name=l13 sig_type=std_logic lab=vss}
+C {devices/lab_pin.sym} 1180 -640 0 0 {name=l14 sig_type=std_logic lab=outc}
+C {devices/lab_pin.sym} 1340 -680 0 1 {name=l15 sig_type=std_logic lab=vdd}
+C {devices/lab_pin.sym} 1340 -520 0 1 {name=l16 sig_type=std_logic lab=vss}
 C {devices/opin.sym} 1420 -600 0 0 {name=pdout lab=dout}
 C {devices/ipin.sym} 240 -280 0 0 {name=pclk lab=clk}
 C {devices/ipin.sym} 240 -240 0 0 {name=pnbias lab=nbias}

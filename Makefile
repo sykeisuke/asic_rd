@@ -156,6 +156,56 @@ cell-trannoise:
 chip-floorplan:
 	./scripts/run-chip-floorplan.sh
 
+# ---- layout of the analog macro (mixed_signal/analog_layout): the leaves,
+# ---- the macro, its robustness audit, extraction, post-layout simulation.
+# ---- All need `make pdk`; the gdsfactory comparator also `make tools`.
+.PHONY: comparator-layout comparator-pex atop-sw-layout atop-dig-layout bias-gen-s-layout analog-top-layout analog-top-audit analog-top-extract analog-top-pex analog-top-pex-stim cell-trannoise-pex-mars chip-integration
+
+comparator-layout:
+	STAGE=$(STAGE) ./scripts/run-comparator-layout.sh
+
+comparator-pex:
+	./mixed_signal/comparator/pex/run.sh
+
+atop-sw-layout:
+	./scripts/run-atop-sw-layout.sh
+
+atop-dig-layout:
+	./scripts/run-atop-dig-layout.sh
+
+bias-gen-s-layout:
+	./scripts/run-bias-gen-s-layout.sh
+
+# The macro placed and wired: GDS, KLayout DRC, antenna, LVS, controls (~20 min).
+analog-top-layout:
+	./scripts/run-analog-top-layout.sh
+
+# Cut redundancy, contacts, wells, rings of that GDS (~1 min).
+analog-top-audit:
+	./scripts/run-analog-top-audit.sh
+
+# Its parasitics (~5 min), then the functional bench on the extracted netlist.
+analog-top-extract:
+	./scripts/run-analog-top-extract.sh
+
+analog-top-pex:
+	./scripts/run-analog-top-pex.sh
+
+analog-top-pex-stim:
+	./scripts/run-analog-top-pex-stim.sh
+
+# One cell's transient noise with the extracted comparator, on a remote
+# machine (MARS_HOST, MARS_KEY; hours).
+cell-trannoise-pex-mars:
+	./scripts/run-cell-trannoise-pex-mars.sh
+
+# The chip: 1x0p5 pad ring, the wired analog macro and the hardened digital
+# top (chip_integration/).
+#   make chip-integration                 macros, chip, renders (~30 min)
+#   make chip-integration STAGE=macros|chip|collect|renders
+chip-integration:
+	./scripts/run-chip-integration.sh $(STAGE)
+
 vnc:
 	./scripts/eda-vnc.sh
 

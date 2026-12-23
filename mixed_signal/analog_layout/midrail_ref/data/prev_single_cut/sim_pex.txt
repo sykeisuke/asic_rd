@@ -1,0 +1,54 @@
+
+================ [PRE] (midrail_ref/midref.spice) ================
+  PASS: [pre] op: 45 of 45 PVT cells solved (+ 6 bias-span)
+  PASS: [pre] op headroom followers M1/M4: worst +0.0708 V at ff/85C/3.6V/1x (>= 0)
+  PASS: [pre] op headroom IB sources XMIB/XMIT: worst +1.0325 V at typical/27C/3V/1.77x (>= 0)
+  PASS: [pre] op headroom output diodes M2/M5: worst +0.5915 V at ff/85C/3V/1x (>= 0)
+  PASS: [pre] op VDD/2 error: worst -8.584 mV at fs/85C/3.6V (bound 50 mV)
+  PASS: [pre] opdev: R_XRT=204.125 k, R_XRB=204.125 k, C_XCD=283.57 fF, C_XCT=43.15 fF
+  PASS: [pre] kick: 47/47 pass, worst t_s=15.93 ns (ss/85C/3V/1x/c2), worst rr=0.0007 mV
+  PASS: [pre] noise typical/27C/3.3V: 0.03686 LSB (v2=0.03862), out=155.88 uV, div=46.71 uV
+  PASS: [pre] noise ss/85C/3V: 0.03689 LSB (v2=0.03881), out=153.18 uV, div=42.43 uV
+  PASS: [pre] noise ff/0C/3.6V: 0.03750 LSB (v2=0.03906), out=160.36 uV, div=53.08 uV
+  PASS: [pre] cmp dt=+0.00288 LSB, pkpre=15.51 uV, pkall=3975.9 uV
+  PASS: [pre] cmp hold mid_33p6: shift=+0.00002/+0.00002 LSB, doutmin=3.300/3.300 V
+  PASS: [pre] cmp hold low_2: shift=+0.00002/+0.00002 LSB, doutmin=3.300/-0.021 V
+  PASS: [pre] mc typ (200): mu=-4.306 mV, sig=4.255 mV, |mu|+3sig=17.07 mV, repro=True
+  PASS: [pre] mchr ff/85C/3.6V: mu=-7.705, sig=4.213, |mu|+3sig=20.34 mV, triode=3/200, hr_min=-0.0120 V
+  PASS: [pre] mchr ss/0C/3V: mu=-2.185, sig=4.165, |mu|+3sig=14.68 mV, triode=0/200, hr_min=+0.6890 V
+
+=== [PRE] TOTAL: 20 PASS / 0 FAIL ===
+
+================ [PEX] (analog_layout/midrail_ref/build/midref_pex.spice) ================
+  PASS: [pex] op: 45 of 45 PVT cells solved (+ 6 bias-span)
+  PASS: [pex] op headroom followers M1/M4: worst +0.0709 V at ff/85C/3.6V/1x (>= 0)
+  PASS: [pex] op headroom IB sources XMIB/XMIT: worst +1.0322 V at typical/27C/3V/1.77x (>= 0)
+  PASS: [pex] op headroom output diodes M2/M5: worst +0.5915 V at ff/85C/3V/1x (>= 0)
+  PASS: [pex] op VDD/2 error: worst -8.581 mV at fs/85C/3.6V (bound 50 mV)
+  PASS: [pex] opdev: R_XRT=206.083 k, R_XRB=206.083 k, C_XCD=283.57 fF, C_XCT=54.52 fF
+  PASS: [pex] dummy-off: max |Id| = 0.0000 pA (13 groups)
+  PASS: [pex] kick: 47/47 pass, worst t_s=17.50 ns (ss/85C/3V/1x/c1), worst rr=0.0005 mV
+  PASS: [pex] noise typical/27C/3.3V: 0.03374 LSB (v2=0.03565), out=141.10 uV, div=39.04 uV
+  PASS: [pex] noise ss/85C/3V: 0.03438 LSB (v2=0.03643), out=141.05 uV, div=36.38 uV
+  PASS: [pex] noise ff/0C/3.6V: 0.03365 LSB (v2=0.03537), out=142.38 uV, div=42.84 uV
+  PASS: [pex] cmp dt=+0.00288 LSB, pkpre=15.40 uV, pkall=3722.9 uV
+  PASS: [pex] cmp hold mid_33p6: shift=+0.00002/+0.00002 LSB, doutmin=3.300/3.300 V
+  PASS: [pex] cmp hold low_2: shift=+0.00001/+0.00002 LSB, doutmin=3.300/-0.021 V
+  PASS: [pex] mc typ (200): mu=-4.304 mV, sig=4.255 mV, |mu|+3sig=17.07 mV, repro=True
+  PASS: [pex] mchr ff/85C/3.6V: mu=-7.700, sig=4.212, |mu|+3sig=20.34 mV, triode=3/200, hr_min=-0.0120 V
+  PASS: [pex] mchr ss/0C/3V: mu=-2.183, sig=4.165, |mu|+3sig=14.68 mV, triode=0/200, hr_min=+0.6891 V
+
+=== [PEX] TOTAL: 21 PASS / 0 FAIL ===
+
+================ [SENSITIVITY ABLATION & REAL BIAS] ================
+  [sens] 1. Pre-layout (schematic)           : err=-3.981 mV, P=260.26 uW, hr_ff=70.8 mV, pk=194.6 mV, ts_typ=11.30 ns, ts_ss=15.93 ns, nz=0.03686 LSB, cmp_dt=+0.00288 LSB
+  [sens] 2. +MIMTM.8a XCT & 4-strip R        : err=-3.981 mV, P=260.00 uW, hr_ff=70.8 mV, pk=194.5 mV, ts_typ=10.20 ns, ts_ss=15.24 ns, nz=0.03660 LSB, cmp_dt=+0.00288 LSB
+  [sens] 3. +Drawn MOS S/D (CPEX=0)          : err=-3.978 mV, P=259.99 uW, hr_ff=70.9 mV, pk=187.2 mV, ts_typ=10.39 ns, ts_ss=15.60 ns, nz=0.03569 LSB, cmp_dt=+0.00288 LSB
+  [sens] 4. +18 Hard-Off Dummies (CPEX=0)    : err=-3.978 mV, P=259.99 uW, hr_ff=70.9 mV, pk=185.9 mV, ts_typ=10.55 ns, ts_ss=15.69 ns, nz=0.03542 LSB, cmp_dt=+0.00288 LSB
+  [sens] 5. PEX Magic CC (primary)           : err=-3.978 mV, P=259.99 uW, hr_ff=70.9 mV, pk=175.6 mV, ts_typ=11.99 ns, ts_ss=17.50 ns, nz=0.03374 LSB, cmp_dt=+0.00288 LSB
+  [sens] 6. PEX kpex 2.5D CC (cross-check)   : err=-3.978 mV, P=259.99 uW, hr_ff=70.9 mV, pk=177.5 mV, ts_typ=11.73 ns, ts_ss=16.99 ns, nz=0.03407 LSB, cmp_dt=+0.00288 LSB
+  [real_bias 11.17 uA on PEX]: err=-4.284 mV, P=240.05 uW, hr=400.2 mV, kick_ts=12.42 ns
+
+=== [MC 1:1 CORRELATION] typ r = 1.000000, delta = +0.0020 +/- 0.0025 mV ===
+=== [MCHR FF 1:1 CORRELATION] err r = 1.000000, hr r = 1.000000 ===
+=== [MCHR SS 1:1 CORRELATION] err r = 1.000000, hr r = 1.000000 ===

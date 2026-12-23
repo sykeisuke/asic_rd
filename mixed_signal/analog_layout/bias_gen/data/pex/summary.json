@@ -1,0 +1,258 @@
+{
+  "variant": "pex",
+  "metrics": {
+    "op_icmp_typ_ua": 3.24601,
+    "op_scale_cmp_typ": 1.681,
+    "op_iramp_typ_ua": 3.25726,
+    "op_imr_typ_ua": 11.1677,
+    "op_scale_mr_typ": 0.90354,
+    "op_icore_typ_ua": 3.57803,
+    "op_isup_typ_ua": 45.5771,
+    "op_own_power_typ_uw": 76.698,
+    "op_ic_span_lo": 0.71446,
+    "op_ic_span_hi": 1.55227,
+    "op_ir_span_lo": 0.74272,
+    "op_ir_span_hi": 1.6177,
+    "op_iv_span_lo": 0.66424,
+    "op_iv_span_hi": 1.37815,
+    "op_line_reg_pct_per_v": 14.1738,
+    "op_hr_min_mv": 382.038,
+    "op_hr_min_dev": "xmn1",
+    "op_hr_min_cell": "ff/85C/rss/3V",
+    "op_su_max_mv": 14.992,
+    "op_bleed_max_na": 126.832,
+    "op_cmp_req_cells": 135,
+    "op_cmp_margin_min": 1.50126,
+    "op_cmp_margin_min_cell": "ss/0C/rss/3V",
+    "op_cmp_req_max": 0.8,
+    "opdev_r_strip_kohm": 4.08269,
+    "opdev_r_string_kohm": 20.4134,
+    "opdev_c_xcp_ff": 1016.28,
+    "opdev_c_xcn_ff": 1016.28,
+    "opdev_xmn1_id_ua": 3.57803,
+    "opdev_xmn1_gmid": 21.852,
+    "opdev_xmn2_id_ua": 3.41638,
+    "opdev_xmn2_gmid": 25.156,
+    "opdev_xmp1_id_ua": 3.57772,
+    "opdev_xmp1_gmid": 18.753,
+    "opdev_xmp2_id_ua": 3.4221,
+    "opdev_xmp2_gmid": 18.868,
+    "opdev_dummy_max_id_pa": 0.0,
+    "noise_line_new_uv": 22.816,
+    "noise_line_old_uv": 19.3079,
+    "noise_ratio_int": 1.1817,
+    "noise_ramp_bias_old_lsb": 0.08067,
+    "noise_ramp_bias_est_lsb": 0.09532,
+    "noise_ratio_10hz": 1.0866,
+    "noise_ratio_1000hz": 1.3026,
+    "noise_ratio_100000hz": 1.1813,
+    "noise_ratio_1000000hz": 1.1069,
+    "xtalk_worst_lsb": 0.0,
+    "xtalk_rows": [
+      {
+        "corner": "typical",
+        "temp": 27.0,
+        "vdd": 3.3,
+        "rcorner": "res_typical",
+        "t_active_ns": 2407.38,
+        "t_quiet_ns": 2407.38,
+        "shift_lsb": 0.0,
+        "pb0_delta_max_mv": 0.0,
+        "pb0_pp_active_mv": 0.0,
+        "pb0_pp_quiet_mv": 0.0,
+        "nb_pp_active_mv": 0.0
+      },
+      {
+        "corner": "ss",
+        "temp": 85.0,
+        "vdd": 3.0,
+        "rcorner": "res_ss",
+        "t_active_ns": 2385.0,
+        "t_quiet_ns": 2385.0,
+        "shift_lsb": 0.0,
+        "pb0_delta_max_mv": 0.0,
+        "pb0_pp_active_mv": 0.01,
+        "pb0_pp_quiet_mv": 0.01,
+        "nb_pp_active_mv": 0.001
+      },
+      {
+        "corner": "ff",
+        "temp": 0.0,
+        "vdd": 3.6,
+        "rcorner": "res_ff",
+        "t_active_ns": 2412.5,
+        "t_quiet_ns": 2412.5,
+        "shift_lsb": 0.0,
+        "pb0_delta_max_mv": 0.0,
+        "pb0_pp_active_mv": 0.0,
+        "pb0_pp_quiet_mv": 0.0,
+        "nb_pp_active_mv": 0.0
+      }
+    ],
+    "startup_pass": 180,
+    "startup_total": 180,
+    "startup_worst_t90_us": 0.03363,
+    "startup_worst_cell": "ss/0C/rff dead",
+    "startup_typ_t90_us": {
+      "ramp100n": -0.01108,
+      "ramp10u": -5.14504,
+      "ramp1m": -451.279,
+      "dead": 0.02239
+    },
+    "startup_nokick_max_na": 0.00033,
+    "mc_sigma_cmp_pct": 4.7479,
+    "mc_sigma_core_pct": 3.424,
+    "mc_sigma_cmp_local_pct": 2.3306,
+    "mc_sigma_ramp_pct": 4.9827,
+    "mc_sigma_midref_pct": 2.8038,
+    "mc_need_3sigma": 1.14244,
+    "cmp_delay_worst_ns": 8.0173,
+    "cmp_delay_worst_cell": "ss/0C/rss/3V",
+    "cmp_delay_typ_ns": 4.877,
+    "cmp_power_typ_uw": 101.682,
+    "cmp_power_max_uw": 197.728,
+    "cmp_fall_max_ns": 2.112,
+    "cmp_pass": 135,
+    "cmp_total": 135,
+    "xtalk12_worst_lsb": 0.0002,
+    "xtalk12_rows": [
+      {
+        "corner": "typical",
+        "temp": 27.0,
+        "vdd": 3.3,
+        "rcorner": "res_typical",
+        "t_active_ns": 2434.81,
+        "t_quiet_ns": 2434.81,
+        "shift_lsb": 0.0,
+        "pb0_delta_max_mv": 0.0,
+        "pb0_pp_active_mv": 1.08,
+        "pb0_pp_quiet_mv": 1.08,
+        "nb_pp_active_mv": 0.008
+      },
+      {
+        "corner": "ss",
+        "temp": 85.0,
+        "vdd": 3.0,
+        "rcorner": "res_ss",
+        "t_active_ns": 2434.35,
+        "t_quiet_ns": 2434.36,
+        "shift_lsb": -0.0002,
+        "pb0_delta_max_mv": -0.01,
+        "pb0_pp_active_mv": 0.8,
+        "pb0_pp_quiet_mv": 0.81,
+        "nb_pp_active_mv": 0.006
+      },
+      {
+        "corner": "ff",
+        "temp": 0.0,
+        "vdd": 3.6,
+        "rcorner": "res_ff",
+        "t_active_ns": 2432.15,
+        "t_quiet_ns": 2432.15,
+        "shift_lsb": 0.0,
+        "pb0_delta_max_mv": 0.0,
+        "pb0_pp_active_mv": 0.83,
+        "pb0_pp_quiet_mv": 0.83,
+        "nb_pp_active_mv": 0.006
+      }
+    ],
+    "midref_hr_f_min_v": 0.04137,
+    "midref_hr_ib_min_v": 1.00398,
+    "midref_hr_diode_min_v": 0.58907,
+    "midref_verr_worst_mv": -9.4485,
+    "midref_kick_pass": 5,
+    "midref_kick_total": 5,
+    "midref_kick_ts_worst_ns": 7.78,
+    "midref_kick_xt_worst_uv": 0.43
+  },
+  "checks": [
+    [
+      "PASS",
+      "[pex] op: 135 of 135 cells solved"
+    ],
+    [
+      "PASS",
+      "[pex] op headroom >= 50 mV: worst +382.0 mV (xmn1 at ff/85C/rss/3V)"
+    ],
+    [
+      "PASS",
+      "[pex] op startup node <= 300 mV: worst 14.99 mV"
+    ],
+    [
+      "PASS",
+      "[pex] op bleeder <= 1000 nA: worst 126.83 nA"
+    ],
+    [
+      "PASS",
+      "[pex] op comparator margin >= 1.0 (ADR 0033 bias_req): worst 1.501 at ss/0C/rss/3V"
+    ],
+    [
+      "PASS",
+      "[pex] opdev dummies off: max |Id| = 0 pA (< 1 pA)"
+    ],
+    [
+      "PASS",
+      "[pex] opdev: 17 MOS, R=20.4134 kohm, MIM=1016.28/1016.28 fF"
+    ],
+    [
+      "PASS",
+      "[pex] noise: ramp-bias share 0.0953 LSB <= 0.099 LSB (22.82 vs 19.31 uV)"
+    ],
+    [
+      "PASS",
+      "[pex] xtalk: worst victim shift 0.0000 LSB <= 0.1 LSB (typical:+0.0000, ss:+0.0000, ff:+0.0000)"
+    ],
+    [
+      "PASS",
+      "[pex] startup: 180 of 180 runs reach OP within 1 %; worst t90 0.034 us (ss/0C/rff dead)"
+    ],
+    [
+      "PASS",
+      "[pex] startup control (dead_nokick): stays dead, max core 0.00033 nA"
+    ],
+    [
+      "PASS",
+      "[pex] mc solved: 201 of 201 draws solved"
+    ],
+    [
+      "PASS",
+      "[pex] mc repro: exact seed reproducibility across 2 runs"
+    ],
+    [
+      "PASS",
+      "[pex] mc + op: worst margin 1.501 >= 1 + 3 sigma (1.142)"
+    ],
+    [
+      "PASS",
+      "[pex] cmp (ADR 0033): 135/135 cells <= 12.5 ns; typ 4.877 ns, worst 8.017 ns (ss/0C/rss/3V)"
+    ],
+    [
+      "PASS",
+      "[pex] xtalk12 (12-dev stress): worst 0.0002 LSB <= 0.1 LSB (typical:+0.0000, ss:-0.0002, ff:+0.0000)"
+    ],
+    [
+      "PASS",
+      "[pex] midref op: 135 of 135 cells solved"
+    ],
+    [
+      "PASS",
+      "[pex] midref follower headroom: +0.041 V"
+    ],
+    [
+      "PASS",
+      "[pex] midref IB source headroom: +1.004 V"
+    ],
+    [
+      "PASS",
+      "[pex] midref output diode headroom: +0.589 V"
+    ],
+    [
+      "PASS",
+      "[pex] midref VDD/2 error: worst -9.449 mV (limit 50 mV)"
+    ],
+    [
+      "PASS",
+      "[pex] midref kick: 5/5 cells PASS, worst return 7.8 ns, worst xtalk 0.4 uV"
+    ]
+  ]
+}

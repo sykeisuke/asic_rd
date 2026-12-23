@@ -1,0 +1,1267 @@
+{
+  "lsb_alloc_mv": 5.8594,
+  "layout": {
+    "width_um": 79.0,
+    "height_um": 48.8,
+    "area_um2": 3855.2,
+    "fingers_real": 52,
+    "fingers_dummy": 12,
+    "res_real": 55,
+    "res_dummy": 5,
+    "tap_contacts": 640,
+    "centroid_worst_um": 0.0729,
+    "drc_violations": 0,
+    "lvs": "match",
+    "ctl_lvs": "mismatch"
+  },
+  "pex_extraction": {
+    "gds_sha256": "bf9fbbf27081d2bb",
+    "kpex_5lm_lvs": "match",
+    "mim_m4m5_dedup_ff": {
+      "avss_tap": 18.575,
+      "avss_vrlo": 65.575
+    },
+    "mos_real": 11,
+    "mos_dummies": 9,
+    "mos_fingers_total": 64,
+    "res_real": 55,
+    "res_dummies": 5,
+    "klayout_vs_magic_sd_max_dev": 0.0,
+    "stray_nets": [],
+    "total_wiring_c_magic_ff": 150.609,
+    "total_wiring_c_kpex_ff": 96.6,
+    "rdiv_distributed_c_magic_ff": 32.295,
+    "rdiv_distributed_c_kpex_ff": 17.119,
+    "by_net_magic_ff": {
+      "vrlo": 34.3236,
+      "tap": 21.45,
+      "g": 17.1987,
+      "d1": 14.5553,
+      "ts": 7.7462,
+      "pb": 7.3797,
+      "ib": 2.8336
+    },
+    "by_net_kpex_ff": {
+      "vrlo": 30.2354,
+      "tap": 15.429,
+      "g": 11.5161,
+      "d1": 12.0878,
+      "ts": 7.6219,
+      "pb": 5.0875,
+      "ib": 2.261
+    },
+    "by_net_kpex_poly_ff": {
+      "vrlo": 101.2427,
+      "tap": 39.1924,
+      "g": 21.9847,
+      "d1": 17.2957,
+      "ts": 8.1272,
+      "pb": 10.0047,
+      "ib": 3.3806
+    },
+    "key_pairs": {
+      "avss_vrlo": {
+        "magic_ff": 20.5288,
+        "kpex_ff": 23.1686
+      },
+      "avss_tap": {
+        "magic_ff": 14.2125,
+        "kpex_ff": 11.9858
+      },
+      "avss_g": {
+        "magic_ff": 8.382,
+        "kpex_ff": 4.8169
+      },
+      "avss_d1": {
+        "magic_ff": 7.3689,
+        "kpex_ff": 6.1729
+      },
+      "avdd_ts": {
+        "magic_ff": 0.4317,
+        "kpex_ff": 0.2599
+      },
+      "avdd_pb": {
+        "magic_ff": 3.8025,
+        "kpex_ff": 1.1968
+      },
+      "avdd_tap": {
+        "magic_ff": 2.9769,
+        "kpex_ff": 0.8514
+      },
+      "avdd_vrlo": {
+        "magic_ff": 5.2032,
+        "kpex_ff": 2.8291
+      },
+      "g_vrlo": {
+        "magic_ff": 2.7845,
+        "kpex_ff": 1.8816
+      },
+      "tap_vrlo": {
+        "magic_ff": 1.0348,
+        "kpex_ff": 0.2977
+      },
+      "d1_g": {
+        "magic_ff": 1.8438,
+        "kpex_ff": 1.4388
+      },
+      "d1_ts": {
+        "magic_ff": 2.5337,
+        "kpex_ff": 2.4636
+      },
+      "g_ts": {
+        "magic_ff": 2.6772,
+        "kpex_ff": 2.6135
+      },
+      "avss_ib": {
+        "magic_ff": 2.0617,
+        "kpex_ff": 1.6862
+      },
+      "avss_pb": {
+        "magic_ff": 1.3958,
+        "kpex_ff": 2.3907
+      }
+    },
+    "kpex_rdb_kind_ff": {
+      "vrlo": {
+        "overlap": 66.992,
+        "fringe": 13.603,
+        "sidewall": 15.108
+      },
+      "tap": {
+        "overlap": 19.35,
+        "fringe": 7.985,
+        "sidewall": 6.558
+      },
+      "g": {
+        "overlap": 0.822,
+        "fringe": 3.835,
+        "sidewall": 6.719
+      },
+      "d1": {
+        "overlap": 0.782,
+        "fringe": 4.257,
+        "sidewall": 6.966
+      },
+      "ts": {
+        "overlap": 0.438,
+        "fringe": 1.615,
+        "sidewall": 5.5
+      },
+      "pb": {
+        "overlap": 0.267,
+        "fringe": 2.136,
+        "sidewall": 2.641
+      },
+      "ib": {
+        "overlap": 0.13,
+        "fringe": 1.093,
+        "sidewall": 1.014
+      }
+    },
+    "mos_geometry": {
+      "XMBN": {
+        "model": "nfet_03v3",
+        "L_um": 1.0,
+        "W_um": 1.0,
+        "nf": 1,
+        "ad_p": 0.26,
+        "as_p": 0.26,
+        "pd_u": 1.52,
+        "ps_u": 1.52,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XMBN2": {
+        "model": "nfet_03v3",
+        "L_um": 1.0,
+        "W_um": 1.0,
+        "nf": 1,
+        "ad_p": 0.26,
+        "as_p": 0.26,
+        "pd_u": 1.52,
+        "ps_u": 1.52,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XMBP": {
+        "model": "pfet_03v3",
+        "L_um": 1.0,
+        "W_um": 2.0,
+        "nf": 1,
+        "ad_p": 0.52,
+        "as_p": 0.52,
+        "pd_u": 2.52,
+        "ps_u": 2.52,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XMT": {
+        "model": "pfet_03v3",
+        "L_um": 1.0,
+        "W_um": 4.0,
+        "nf": 2,
+        "ad_p": 1.04,
+        "as_p": 1.04,
+        "pd_u": 5.04,
+        "ps_u": 5.04,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XMK": {
+        "model": "pfet_03v3",
+        "L_um": 1.0,
+        "W_um": 6.0,
+        "nf": 3,
+        "ad_p": 1.56,
+        "as_p": 1.56,
+        "pd_u": 7.56,
+        "ps_u": 7.56,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM1": {
+        "model": "pfet_03v3",
+        "L_um": 0.5,
+        "W_um": 14.0,
+        "nf": 7,
+        "ad_p": 3.64,
+        "as_p": 3.64,
+        "pd_u": 17.64,
+        "ps_u": 17.64,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM2": {
+        "model": "pfet_03v3",
+        "L_um": 0.5,
+        "W_um": 14.0,
+        "nf": 7,
+        "ad_p": 3.64,
+        "as_p": 3.64,
+        "pd_u": 17.64,
+        "ps_u": 17.64,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM3": {
+        "model": "nfet_03v3",
+        "L_um": 1.0,
+        "W_um": 6.0,
+        "nf": 6,
+        "ad_p": 1.56,
+        "as_p": 1.56,
+        "pd_u": 9.12,
+        "ps_u": 9.12,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM4": {
+        "model": "nfet_03v3",
+        "L_um": 1.0,
+        "W_um": 4.0,
+        "nf": 4,
+        "ad_p": 1.04,
+        "as_p": 1.04,
+        "pd_u": 6.08,
+        "ps_u": 6.08,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XM5": {
+        "model": "nfet_03v3",
+        "L_um": 1.0,
+        "W_um": 2.0,
+        "nf": 2,
+        "ad_p": 0.52,
+        "as_p": 0.52,
+        "pd_u": 3.04,
+        "ps_u": 3.04,
+        "magic_sd_diff_pct": 0.0
+      },
+      "XMS": {
+        "model": "nfet_03v3",
+        "L_um": 1.0,
+        "W_um": 18.0,
+        "nf": 18,
+        "ad_p": 4.68,
+        "as_p": 4.68,
+        "pd_u": 27.36,
+        "ps_u": 27.36,
+        "magic_sd_diff_pct": 0.0
+      }
+    },
+    "rc_geometric_bound": {
+      "r_vrlo_dump_ohm": 13.11,
+      "ir_dump_1ma_mv": 13.11,
+      "r_tap_ohm": 21.87,
+      "r_tap_pct": 0.00567,
+      "r_ota_ohm": 63.94,
+      "tau_g_ps": 1.1,
+      "tau_d1_ps": 0.931,
+      "r_sup_ohm": 11.16,
+      "ir_sup_15ua_uv": 167.4
+    },
+    "rc_magic_extresist": {
+      "signal_nets_split": [],
+      "by_net": {
+        "avdd": {
+          "count": 29,
+          "min_ohm": 0.996,
+          "max_ohm": 104.61,
+          "sum_ohm": 1581.95
+        },
+        "avss": {
+          "count": 100,
+          "min_ohm": 0.029,
+          "max_ohm": 18939.6,
+          "sum_ohm": 31194.0
+        }
+      }
+    }
+  },
+  "pre": {
+    "variant": "pre",
+    "n_checks": 38,
+    "n_pass": 38,
+    "n_fail": 0,
+    "metrics": {
+      "op_hr_xmt_min_v": 1.0687,
+      "op_hr_xmk_min_v": 2.4039,
+      "op_hr_xm1_min_v": 0.6887,
+      "op_hr_xm2_min_v": 0.6777,
+      "op_hr_xm5_min_v": 0.4236,
+      "op_hr_xms_min_v": 0.2938,
+      "op_err_typ_mv": 0.9745,
+      "op_err_min_mv": -1.5035,
+      "op_err_max_mv": 7.0787,
+      "op_err_worst_mv": 7.0787,
+      "op_err_worst_cell": "ss/85 C/3 V",
+      "op_ireg_typ_ua": 11.138,
+      "op_power_typ_uw": 36.755,
+      "op_ireg_max_ua": 18.766,
+      "op_vg_typ_v": 0.6869,
+      "opdev_v_vrlo_v": 0.42097,
+      "opdev_v_tap_v": 0.42,
+      "opdev_v_g_v": 0.68685,
+      "opdev_v_d1_v": 0.68383,
+      "opdev_v_ts_v": 1.70779,
+      "opdev_v_pb_v": 2.32008,
+      "opdev_v_ib_v": 0.79672,
+      "tran_start_worst_mv": 0.0,
+      "tran_start_worst_cell": "typical/0 C/3 V",
+      "tran_kick_worst_mv": 0.124,
+      "tran_kick_worst_cell": "ss/85 C/3 V",
+      "tran_rec_worst_mv": 0.141,
+      "tran_rec_worst_cell": "ss/85 C/3 V",
+      "tran_rep_worst_mv": 0.064,
+      "tran_rep_worst_cell": "ss/85 C/3 V",
+      "tran_err_worst_mv": 7.07882,
+      "tran_err_worst_cell": "ss/85 C/3 V",
+      "tran_kick_total_worst_lsb": 0.02116,
+      "tran_kick_switch_worst_lsb": 0.0,
+      "tran_vr_pk_max_v": 1.2444,
+      "tran_vr_pk_max_cell": "ff/85 C/3.6 V",
+      "tran_power_max_uw": 61.928,
+      "tran_typ_start_mv": 0.0,
+      "tran_typ_kick_mv": 0.002,
+      "tran_typ_rec_mv": 0.077,
+      "tran_typ_rep_mv": 0.028,
+      "tran_typ_err_mv": 0.974,
+      "tran_typ_vp_q_v": 0.422649,
+      "tran_typ_vr_pk_v": 1.1768,
+      "loop_reset_pm_min_deg": 87.05,
+      "loop_reset_pm_min_cell": "ff/0 C/3.6 V",
+      "loop_reset_ugb_min_mhz": 3.183,
+      "loop_reset_ugb_max_mhz": 8.851,
+      "loop_reset_typ_pm_deg": 90.8,
+      "loop_reset_typ_ugb_mhz": 5.011,
+      "loop_reset_typ_t0_db": 55.44,
+      "loop_ramp_pm_min_deg": 60.59,
+      "loop_ramp_pm_min_cell": "ff/0 C/3.6 V",
+      "loop_ramp_ugb_min_mhz": 6.281,
+      "loop_ramp_ugb_max_mhz": 15.29,
+      "loop_ramp_typ_pm_deg": 66.72,
+      "loop_ramp_typ_ugb_mhz": 9.667,
+      "loop_ramp_typ_t0_db": 56.08,
+      "ramp_start_worst_mv": 0.0,
+      "ramp_start_worst_cell": "typical/27 C/3.3 V",
+      "ramp_kick_worst_mv": 0.003,
+      "ramp_kick_worst_cell": "ss/0 C/3 V",
+      "ramp_rec_worst_mv": 0.075,
+      "ramp_rec_worst_cell": "ss/0 C/3 V",
+      "ramp_rep_worst_mv": 0.037,
+      "ramp_rep_worst_cell": "ss/0 C/3 V",
+      "ramp_err_worst_mv": 6.31818,
+      "ramp_err_worst_cell": "ff/85 C/3.6 V",
+      "ramp_kick_total_worst_lsb": 0.00051,
+      "ramp_kick_switch_worst_lsb": 0.0,
+      "ramp_vr_pk_max_v": 1.279,
+      "ramp_vr_pk_max_cell": "ff/85 C/3.6 V",
+      "ramp_power_max_uw": 42.929,
+      "ramp_typ_start_mv": 0.0,
+      "ramp_typ_kick_mv": 0.002,
+      "ramp_typ_rec_mv": 0.071,
+      "ramp_typ_rep_mv": 0.026,
+      "ramp_typ_err_mv": 0.974,
+      "ramp_typ_vp_q_v": 0.422649,
+      "ramp_typ_vr_pk_v": 1.1293,
+      "ramp_typ_vp_td_v": 2.0497,
+      "noise_typical_27_3p3_lsb": 0.02364,
+      "noise_typical_27_3p3_uv": 138.532,
+      "noise_typical_27_3p3_low1k_uv": 24.98,
+      "noise_typical_27_3p3_vramp_uv": 115.635,
+      "psr_typ_10hz": 0.12698,
+      "psr_typ_1000hz": 0.12698,
+      "psr_typ_100000hz": 0.12289,
+      "psr_typ_1000000hz": 0.0433,
+      "psr_typ_10000000hz": 0.00277,
+      "noise_ss_85_3_lsb": 0.02394,
+      "noise_ss_85_3_uv": 140.27,
+      "noise_ss_85_3_low1k_uv": 28.877,
+      "noise_ss_85_3_vramp_uv": 115.19,
+      "noise_ff_0_3p6_lsb": 0.02404,
+      "noise_ff_0_3p6_uv": 140.883,
+      "noise_ff_0_3p6_low1k_uv": 22.668,
+      "noise_ff_0_3p6_vramp_uv": 119.382,
+      "mc_n": 200,
+      "mc_sigma_mv": 4.5916,
+      "mc_sigma_lsb": 0.7836,
+      "mc_mean_mv": 0.3297,
+      "mc_nom_mv": 0.9745,
+      "mc_vramp_sigma_mv": 4.5965,
+      "macro_shift_lsb": -0.15152,
+      "macro_spread_lsb": 0.00106,
+      "macro_code0_ideal": 17,
+      "macro_code0_real": 17,
+      "macro_code1_ideal": 79,
+      "macro_code1_real": 79,
+      "macro_code2_ideal": 157,
+      "macro_code2_real": 157,
+      "macro_code3_ideal": 235,
+      "macro_code3_real": 235,
+      "macro_kick_lsb": -0.00034,
+      "macro_block_kick_ratio": 1.0,
+      "macro_rep_real_max_lsb": 0.006,
+      "macro_rep_ideal_max_lsb": 0.0,
+      "macro_rep_diff_max_lsb": 0.006,
+      "macro_vrlo_pk_v": 1.1387,
+      "wave_vrlo_tr_v": 0.420862,
+      "wave_vrlo_pk_v": 1.1579
+    },
+    "checks": [
+      [
+        "PASS",
+        "[pre] op: 45 of 45 PVT cells and 4 of 4 span points solved"
+      ],
+      [
+        "PASS",
+        "[pre] op headroom XMT: worst +1.069 V at ss/0 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] op headroom XMK: worst +2.404 V at ss/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] op headroom XM1: worst +0.689 V at sf/0 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] op headroom XM2: worst +0.678 V at sf/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] op headroom XM5: worst +0.424 V at ff/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] op |vrlo - 7/55 AVDD| worst +7.079 mV at ss/85 C/3 V (bound 11.72 mV)"
+      ],
+      [
+        "PASS",
+        "[pre] tran start: 49/49 <= 0.293 mV; worst 0.0000 mV (0.0000 LSB) at typical/0 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] tran kick: 49/49 <= 0.293 mV; worst 0.1240 mV (0.0212 LSB) at ss/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] tran rec: 49/49 <= 0.293 mV; worst 0.1410 mV (0.0241 LSB) at ss/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] tran rep: 49/49 <= 0.293 mV; worst 0.0640 mV (0.0109 LSB) at ss/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] tran err: 49/49 <= 11.719 mV; worst 7.0788 mV (1.2081 LSB) at ss/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] loop reset: PM >= 45 deg at 49/49 cells; worst 87.05 deg at ff/0 C/3.6 V"
+      ],
+      [
+        "PASS",
+        "[pre] loop ramp: PM >= 45 deg at 49/49 cells; worst 60.59 deg at ff/0 C/3.6 V"
+      ],
+      [
+        "PASS",
+        "[pre] ramp start: 3/3 <= 0.293 mV; worst 0.0000 mV (0.0000 LSB) at typical/27 C/3.3 V"
+      ],
+      [
+        "PASS",
+        "[pre] ramp kick: 3/3 <= 0.293 mV; worst 0.0030 mV (0.0005 LSB) at ss/0 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] ramp rec: 3/3 <= 0.293 mV; worst 0.0750 mV (0.0128 LSB) at ss/0 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] ramp rep: 3/3 <= 0.293 mV; worst 0.0370 mV (0.0063 LSB) at ss/0 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pre] ramp err: 3/3 <= 11.719 mV; worst 6.3182 mV (1.0783 LSB) at ff/85 C/3.6 V"
+      ],
+      [
+        "PASS",
+        "[pre] ramp vs forced rec at typical/27 C/3.3 V: diff 0.0060 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pre] ramp vs forced rep at typical/27 C/3.3 V: diff 0.0020 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pre] ramp vs forced rec at ss/0 C/3 V: diff 0.0200 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pre] ramp vs forced rep at ss/0 C/3 V: diff 0.0100 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pre] ramp vs forced rec at ff/85 C/3.6 V: diff 0.0040 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pre] ramp vs forced rep at ff/85 C/3.6 V: diff 0.0010 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pre] noise typical/27C/3.3V: 138.53 uV rms = 0.0236 LSB (<= 0.04)"
+      ],
+      [
+        "PASS",
+        "[pre] noise ss/85C/3V: 140.27 uV rms = 0.0239 LSB (<= 0.04)"
+      ],
+      [
+        "PASS",
+        "[pre] noise ff/0C/3.6V: 140.88 uV rms = 0.0240 LSB (<= 0.04)"
+      ],
+      [
+        "PASS",
+        "[pre] mc: 200 of 200 draws solved"
+      ],
+      [
+        "PASS",
+        "[pre] mc: draws 0-10 seed reproducibility"
+      ],
+      [
+        "PASS",
+        "[pre] mc: nonzero mismatch spread"
+      ],
+      [
+        "PASS",
+        "[pre] mc: sigma(vrlo) = 4.592 mV = 0.7836 LSB (<= 1.0 LSB)"
+      ],
+      [
+        "PASS",
+        "[pre] macro pedestal spread 0.0011 LSB (<= 0.05), shift -0.1515 LSB"
+      ],
+      [
+        "PASS",
+        "[pre] macro codes: ideal [17, 79, 157, 235], real [17, 79, 157, 235]"
+      ],
+      [
+        "PASS",
+        "[pre] macro kick residual -0.0020 mV = -0.0003 LSB (<= 0.05 LSB)"
+      ],
+      [
+        "PASS",
+        "[pre] macro S1 model conservative: block 0.0020 mV >= macro 0.0020 mV"
+      ],
+      [
+        "PASS",
+        "[pre] macro two-record repeat diff max 0.0060 LSB (<= 0.05)"
+      ],
+      [
+        "PASS",
+        "[pre] wave_nom: vrlo(TR)=0.42086 V, pk=1.1579 V"
+      ]
+    ]
+  },
+  "pex": {
+    "variant": "pex",
+    "n_checks": 39,
+    "n_pass": 39,
+    "n_fail": 0,
+    "metrics": {
+      "op_hr_xmt_min_v": 1.0687,
+      "op_hr_xmk_min_v": 2.4039,
+      "op_hr_xm1_min_v": 0.6887,
+      "op_hr_xm2_min_v": 0.6777,
+      "op_hr_xm5_min_v": 0.4236,
+      "op_hr_xms_min_v": 0.2938,
+      "op_err_typ_mv": 0.9745,
+      "op_err_min_mv": -1.5034,
+      "op_err_max_mv": 7.0786,
+      "op_err_worst_mv": 7.0786,
+      "op_err_worst_cell": "ss/85 C/3 V",
+      "op_ireg_typ_ua": 11.1379,
+      "op_power_typ_uw": 36.755,
+      "op_ireg_max_ua": 18.766,
+      "op_vg_typ_v": 0.6869,
+      "opdev_v_vrlo_v": 0.42097,
+      "opdev_v_tap_v": 0.42,
+      "opdev_v_g_v": 0.68685,
+      "opdev_v_d1_v": 0.68383,
+      "opdev_v_ts_v": 1.70779,
+      "opdev_v_pb_v": 2.32008,
+      "opdev_v_ib_v": 0.79672,
+      "opdev_dummy_max_id_pa": 0.0,
+      "tran_start_worst_mv": 0.001,
+      "tran_start_worst_cell": "ss/27 C/3 V",
+      "tran_kick_worst_mv": 0.104,
+      "tran_kick_worst_cell": "ss/85 C/3 V",
+      "tran_rec_worst_mv": 0.275,
+      "tran_rec_worst_cell": "ss/85 C/3 V",
+      "tran_rep_worst_mv": 0.125,
+      "tran_rep_worst_cell": "ss/85 C/3 V",
+      "tran_err_worst_mv": 7.07882,
+      "tran_err_worst_cell": "ss/85 C/3 V",
+      "tran_kick_total_worst_lsb": 0.01775,
+      "tran_kick_switch_worst_lsb": 0.0,
+      "tran_vr_pk_max_v": 1.2452,
+      "tran_vr_pk_max_cell": "ff/85 C/3.6 V",
+      "tran_power_max_uw": 61.928,
+      "tran_typ_start_mv": 0.0,
+      "tran_typ_kick_mv": 0.007,
+      "tran_typ_rec_mv": 0.158,
+      "tran_typ_rep_mv": 0.058,
+      "tran_typ_err_mv": 0.974,
+      "tran_typ_vp_q_v": 0.422649,
+      "tran_typ_vr_pk_v": 1.1783,
+      "loop_reset_pm_min_deg": 80.41,
+      "loop_reset_pm_min_cell": "ff/0 C/3.6 V",
+      "loop_reset_ugb_min_mhz": 3.121,
+      "loop_reset_ugb_max_mhz": 8.445,
+      "loop_reset_typ_pm_deg": 85.45,
+      "loop_reset_typ_ugb_mhz": 4.856,
+      "loop_reset_typ_t0_db": 55.44,
+      "loop_ramp_pm_min_deg": 52.29,
+      "loop_ramp_pm_min_cell": "ff/0 C/3.6 V",
+      "loop_ramp_ugb_min_mhz": 5.989,
+      "loop_ramp_ugb_max_mhz": 14.159,
+      "loop_ramp_typ_pm_deg": 59.08,
+      "loop_ramp_typ_ugb_mhz": 8.977,
+      "loop_ramp_typ_t0_db": 56.08,
+      "ramp_start_worst_mv": 0.0,
+      "ramp_start_worst_cell": "typical/27 C/3.3 V",
+      "ramp_kick_worst_mv": 0.007,
+      "ramp_kick_worst_cell": "typical/27 C/3.3 V",
+      "ramp_rec_worst_mv": 0.142,
+      "ramp_rec_worst_cell": "typical/27 C/3.3 V",
+      "ramp_rep_worst_mv": 0.071,
+      "ramp_rep_worst_cell": "ss/0 C/3 V",
+      "ramp_err_worst_mv": 6.31818,
+      "ramp_err_worst_cell": "ff/85 C/3.6 V",
+      "ramp_kick_total_worst_lsb": 0.00119,
+      "ramp_kick_switch_worst_lsb": 0.0,
+      "ramp_vr_pk_max_v": 1.2796,
+      "ramp_vr_pk_max_cell": "ff/85 C/3.6 V",
+      "ramp_power_max_uw": 42.929,
+      "ramp_typ_start_mv": 0.0,
+      "ramp_typ_kick_mv": 0.007,
+      "ramp_typ_rec_mv": 0.142,
+      "ramp_typ_rep_mv": 0.052,
+      "ramp_typ_err_mv": 0.974,
+      "ramp_typ_vp_q_v": 0.422649,
+      "ramp_typ_vr_pk_v": 1.1312,
+      "ramp_typ_vp_td_v": 2.0497,
+      "noise_typical_27_3p3_lsb": 0.02317,
+      "noise_typical_27_3p3_uv": 135.79,
+      "noise_typical_27_3p3_low1k_uv": 24.979,
+      "noise_typical_27_3p3_vramp_uv": 116.606,
+      "psr_typ_10hz": 0.12698,
+      "psr_typ_1000hz": 0.12698,
+      "psr_typ_100000hz": 0.12266,
+      "psr_typ_1000000hz": 0.0415,
+      "psr_typ_10000000hz": 0.00617,
+      "noise_ss_85_3_lsb": 0.02353,
+      "noise_ss_85_3_uv": 137.872,
+      "noise_ss_85_3_low1k_uv": 28.877,
+      "noise_ss_85_3_vramp_uv": 116.009,
+      "noise_ff_0_3p6_lsb": 0.02354,
+      "noise_ff_0_3p6_uv": 137.947,
+      "noise_ff_0_3p6_low1k_uv": 22.667,
+      "noise_ff_0_3p6_vramp_uv": 120.48,
+      "mc_n": 200,
+      "mc_sigma_mv": 4.5925,
+      "mc_sigma_lsb": 0.7838,
+      "mc_mean_mv": 0.3284,
+      "mc_nom_mv": 0.9745,
+      "mc_vramp_sigma_mv": 4.5977,
+      "macro_shift_lsb": -0.14824,
+      "macro_spread_lsb": 0.00127,
+      "macro_code0_ideal": 17,
+      "macro_code0_real": 17,
+      "macro_code1_ideal": 79,
+      "macro_code1_real": 79,
+      "macro_code2_ideal": 157,
+      "macro_code2_real": 157,
+      "macro_code3_ideal": 235,
+      "macro_code3_real": 235,
+      "macro_kick_lsb": -0.00068,
+      "macro_block_kick_ratio": 1.75,
+      "macro_rep_real_max_lsb": 0.0042,
+      "macro_rep_ideal_max_lsb": 0.0,
+      "macro_rep_diff_max_lsb": 0.0042,
+      "macro_vrlo_pk_v": 1.1405,
+      "wave_vrlo_tr_v": 0.420838,
+      "wave_vrlo_pk_v": 1.1599
+    },
+    "checks": [
+      [
+        "PASS",
+        "[pex] op: 45 of 45 PVT cells and 4 of 4 span points solved"
+      ],
+      [
+        "PASS",
+        "[pex] op headroom XMT: worst +1.069 V at ss/0 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] op headroom XMK: worst +2.404 V at ss/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] op headroom XM1: worst +0.689 V at sf/0 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] op headroom XM2: worst +0.678 V at sf/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] op headroom XM5: worst +0.424 V at ff/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] op |vrlo - 7/55 AVDD| worst +7.079 mV at ss/85 C/3 V (bound 11.72 mV)"
+      ],
+      [
+        "PASS",
+        "[pex] opdev dummies off: max |Id| = 0 pA (< 1 pA)"
+      ],
+      [
+        "PASS",
+        "[pex] tran start: 49/49 <= 0.293 mV; worst 0.0010 mV (0.0002 LSB) at ss/27 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] tran kick: 49/49 <= 0.293 mV; worst 0.1040 mV (0.0177 LSB) at ss/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] tran rec: 49/49 <= 0.293 mV; worst 0.2750 mV (0.0469 LSB) at ss/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] tran rep: 49/49 <= 0.293 mV; worst 0.1250 mV (0.0213 LSB) at ss/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] tran err: 49/49 <= 11.719 mV; worst 7.0788 mV (1.2081 LSB) at ss/85 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] loop reset: PM >= 45 deg at 49/49 cells; worst 80.41 deg at ff/0 C/3.6 V"
+      ],
+      [
+        "PASS",
+        "[pex] loop ramp: PM >= 45 deg at 49/49 cells; worst 52.29 deg at ff/0 C/3.6 V"
+      ],
+      [
+        "PASS",
+        "[pex] ramp start: 3/3 <= 0.293 mV; worst 0.0000 mV (0.0000 LSB) at typical/27 C/3.3 V"
+      ],
+      [
+        "PASS",
+        "[pex] ramp kick: 3/3 <= 0.293 mV; worst 0.0070 mV (0.0012 LSB) at typical/27 C/3.3 V"
+      ],
+      [
+        "PASS",
+        "[pex] ramp rec: 3/3 <= 0.293 mV; worst 0.1420 mV (0.0242 LSB) at typical/27 C/3.3 V"
+      ],
+      [
+        "PASS",
+        "[pex] ramp rep: 3/3 <= 0.293 mV; worst 0.0710 mV (0.0121 LSB) at ss/0 C/3 V"
+      ],
+      [
+        "PASS",
+        "[pex] ramp err: 3/3 <= 11.719 mV; worst 6.3182 mV (1.0783 LSB) at ff/85 C/3.6 V"
+      ],
+      [
+        "PASS",
+        "[pex] ramp vs forced rec at typical/27 C/3.3 V: diff 0.0160 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pex] ramp vs forced rep at typical/27 C/3.3 V: diff 0.0060 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pex] ramp vs forced rec at ss/0 C/3 V: diff 0.0490 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pex] ramp vs forced rep at ss/0 C/3 V: diff 0.0240 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pex] ramp vs forced rec at ff/85 C/3.6 V: diff 0.0080 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pex] ramp vs forced rep at ff/85 C/3.6 V: diff 0.0010 mV (<= 0.293 mV)"
+      ],
+      [
+        "PASS",
+        "[pex] noise typical/27C/3.3V: 135.79 uV rms = 0.0232 LSB (<= 0.04)"
+      ],
+      [
+        "PASS",
+        "[pex] noise ss/85C/3V: 137.87 uV rms = 0.0235 LSB (<= 0.04)"
+      ],
+      [
+        "PASS",
+        "[pex] noise ff/0C/3.6V: 137.95 uV rms = 0.0235 LSB (<= 0.04)"
+      ],
+      [
+        "PASS",
+        "[pex] mc: 200 of 200 draws solved"
+      ],
+      [
+        "PASS",
+        "[pex] mc: draws 0-10 seed reproducibility"
+      ],
+      [
+        "PASS",
+        "[pex] mc: nonzero mismatch spread"
+      ],
+      [
+        "PASS",
+        "[pex] mc: sigma(vrlo) = 4.593 mV = 0.7838 LSB (<= 1.0 LSB)"
+      ],
+      [
+        "PASS",
+        "[pex] macro pedestal spread 0.0013 LSB (<= 0.05), shift -0.1482 LSB"
+      ],
+      [
+        "PASS",
+        "[pex] macro codes: ideal [17, 79, 157, 235], real [17, 79, 157, 235]"
+      ],
+      [
+        "PASS",
+        "[pex] macro kick residual -0.0040 mV = -0.0007 LSB (<= 0.05 LSB)"
+      ],
+      [
+        "PASS",
+        "[pex] macro S1 model conservative: block 0.0070 mV >= macro 0.0040 mV"
+      ],
+      [
+        "PASS",
+        "[pex] macro two-record repeat diff max 0.0042 LSB (<= 0.05)"
+      ],
+      [
+        "PASS",
+        "[pex] wave_nom: vrlo(TR)=0.42084 V, pk=1.1599 V"
+      ]
+    ]
+  },
+  "ablation": {
+    "pre": {
+      "typical_27_3p3": {
+        "err_mv": 0.974,
+        "kick_mv": 0.002,
+        "rec_mv": 0.077,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.1768,
+        "pm_reset_deg": 90.8,
+        "ugb_reset_mhz": 5.011,
+        "t0_reset_db": 55.44,
+        "pm_ramp_deg": 66.72,
+        "ugb_ramp_mhz": 9.667,
+        "noise_uv": 138.532
+      },
+      "ss_0_3": {
+        "err_mv": 0.9492,
+        "kick_mv": 0.003,
+        "rec_mv": 0.095,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.0804,
+        "pm_reset_deg": 92.02,
+        "ugb_reset_mhz": 5.264,
+        "t0_reset_db": 55.94,
+        "pm_ramp_deg": 65.2,
+        "ugb_ramp_mhz": 9.717
+      },
+      "ss_85_3": {
+        "err_mv": 7.0788,
+        "kick_mv": 0.124,
+        "rec_mv": 0.141,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.0939,
+        "pm_reset_deg": 94.62,
+        "ugb_reset_mhz": 3.183,
+        "t0_reset_db": 53.03,
+        "pm_ramp_deg": 73.79,
+        "ugb_ramp_mhz": 6.281
+      },
+      "ff_0_3p6": {
+        "err_mv": 1.4838,
+        "kick_mv": 0.008,
+        "rec_mv": 0.034,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.2345,
+        "pm_reset_deg": 87.05,
+        "ugb_reset_mhz": 6.953,
+        "t0_reset_db": 56.64,
+        "pm_ramp_deg": 60.59,
+        "ugb_ramp_mhz": 13.074
+      },
+      "ff_85_3p6": {
+        "err_mv": 6.3182,
+        "kick_mv": 0.003,
+        "rec_mv": 0.046,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.2444,
+        "pm_reset_deg": 90.49,
+        "ugb_reset_mhz": 4.167,
+        "t0_reset_db": 53.71,
+        "pm_ramp_deg": 70.75,
+        "ugb_ramp_mhz": 8.417
+      }
+    },
+    "drawn_sd": {
+      "typical_27_3p3": {
+        "err_mv": 0.974,
+        "kick_mv": 0.003,
+        "rec_mv": 0.077,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.1776,
+        "pm_reset_deg": 89.88,
+        "ugb_reset_mhz": 4.992,
+        "t0_reset_db": 55.44,
+        "pm_ramp_deg": 65.24,
+        "ugb_ramp_mhz": 9.566,
+        "noise_uv": 138.112
+      },
+      "ss_0_3": {
+        "err_mv": 0.9492,
+        "kick_mv": 0.002,
+        "rec_mv": 0.095,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.0812,
+        "pm_reset_deg": 91.01,
+        "ugb_reset_mhz": 5.239,
+        "t0_reset_db": 55.94,
+        "pm_ramp_deg": 63.68,
+        "ugb_ramp_mhz": 9.606
+      },
+      "ss_85_3": {
+        "err_mv": 7.0788,
+        "kick_mv": 0.121,
+        "rec_mv": 0.141,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.0947,
+        "pm_reset_deg": 93.96,
+        "ugb_reset_mhz": 3.175,
+        "t0_reset_db": 53.03,
+        "pm_ramp_deg": 72.61,
+        "ugb_ramp_mhz": 6.242
+      },
+      "ff_0_3p6": {
+        "err_mv": 1.4838,
+        "kick_mv": 0.008,
+        "rec_mv": 0.034,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.2354,
+        "pm_reset_deg": 85.9,
+        "ugb_reset_mhz": 6.913,
+        "t0_reset_db": 56.64,
+        "pm_ramp_deg": 58.94,
+        "ugb_ramp_mhz": 12.884
+      },
+      "ff_85_3p6": {
+        "err_mv": 6.3182,
+        "kick_mv": 0.002,
+        "rec_mv": 0.046,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.2452,
+        "pm_reset_deg": 89.74,
+        "ugb_reset_mhz": 4.155,
+        "t0_reset_db": 53.71,
+        "pm_ramp_deg": 69.41,
+        "ugb_ramp_mhz": 8.349
+      }
+    },
+    "plus_dummies": {
+      "typical_27_3p3": {
+        "err_mv": 0.974,
+        "kick_mv": 0.003,
+        "rec_mv": 0.077,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.1783,
+        "pm_reset_deg": 89.12,
+        "ugb_reset_mhz": 4.974,
+        "t0_reset_db": 55.44,
+        "pm_ramp_deg": 64.05,
+        "ugb_ramp_mhz": 9.478,
+        "noise_uv": 137.716
+      },
+      "ss_0_3": {
+        "err_mv": 0.9492,
+        "kick_mv": 0.002,
+        "rec_mv": 0.095,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.082,
+        "pm_reset_deg": 90.17,
+        "ugb_reset_mhz": 5.217,
+        "t0_reset_db": 55.94,
+        "pm_ramp_deg": 62.45,
+        "ugb_ramp_mhz": 9.511
+      },
+      "ss_85_3": {
+        "err_mv": 7.0788,
+        "kick_mv": 0.118,
+        "rec_mv": 0.141,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.0955,
+        "pm_reset_deg": 93.39,
+        "ugb_reset_mhz": 3.167,
+        "t0_reset_db": 53.03,
+        "pm_ramp_deg": 71.63,
+        "ugb_ramp_mhz": 6.205
+      },
+      "ff_0_3p6": {
+        "err_mv": 1.4838,
+        "kick_mv": 0.008,
+        "rec_mv": 0.034,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.236,
+        "pm_reset_deg": 84.97,
+        "ugb_reset_mhz": 6.878,
+        "t0_reset_db": 56.64,
+        "pm_ramp_deg": 57.64,
+        "ugb_ramp_mhz": 12.73
+      },
+      "ff_85_3p6": {
+        "err_mv": 6.3182,
+        "kick_mv": 0.001,
+        "rec_mv": 0.046,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.2458,
+        "pm_reset_deg": 89.11,
+        "ugb_reset_mhz": 4.144,
+        "t0_reset_db": 53.71,
+        "pm_ramp_deg": 68.34,
+        "ugb_ramp_mhz": 8.288
+      }
+    },
+    "pex_magic": {
+      "typical_27_3p3": {
+        "err_mv": 0.974,
+        "kick_mv": 0.007,
+        "rec_mv": 0.158,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.1783,
+        "pm_reset_deg": 85.45,
+        "ugb_reset_mhz": 4.856,
+        "t0_reset_db": 55.44,
+        "pm_ramp_deg": 59.08,
+        "ugb_ramp_mhz": 8.977,
+        "noise_uv": 135.79
+      },
+      "ss_0_3": {
+        "err_mv": 0.9492,
+        "kick_mv": 0.002,
+        "rec_mv": 0.191,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.0826,
+        "pm_reset_deg": 86.23,
+        "ugb_reset_mhz": 5.069,
+        "t0_reset_db": 55.94,
+        "pm_ramp_deg": 57.42,
+        "ugb_ramp_mhz": 8.986
+      },
+      "ss_85_3": {
+        "err_mv": 7.0788,
+        "kick_mv": 0.104,
+        "rec_mv": 0.275,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.0961,
+        "pm_reset_deg": 90.79,
+        "ugb_reset_mhz": 3.121,
+        "t0_reset_db": 53.03,
+        "pm_ramp_deg": 67.58,
+        "ugb_ramp_mhz": 5.989
+      },
+      "ff_0_3p6": {
+        "err_mv": 1.4838,
+        "kick_mv": 0.01,
+        "rec_mv": 0.074,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.2354,
+        "pm_reset_deg": 80.41,
+        "ugb_reset_mhz": 6.638,
+        "t0_reset_db": 56.64,
+        "pm_ramp_deg": 52.29,
+        "ugb_ramp_mhz": 11.849
+      },
+      "ff_85_3p6": {
+        "err_mv": 6.3182,
+        "kick_mv": 0.006,
+        "rec_mv": 0.095,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.2452,
+        "pm_reset_deg": 86.08,
+        "ugb_reset_mhz": 4.07,
+        "t0_reset_db": 53.71,
+        "pm_ramp_deg": 63.76,
+        "ugb_ramp_mhz": 7.918
+      }
+    },
+    "pex_kpex": {
+      "typical_27_3p3": {
+        "err_mv": 0.974,
+        "kick_mv": 0.005,
+        "rec_mv": 0.094,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.1778,
+        "pm_reset_deg": 86.59,
+        "ugb_reset_mhz": 4.892,
+        "t0_reset_db": 55.44,
+        "pm_ramp_deg": 60.54,
+        "ugb_ramp_mhz": 9.127,
+        "noise_uv": 136.298
+      },
+      "ss_0_3": {
+        "err_mv": 0.9492,
+        "kick_mv": 0.0,
+        "rec_mv": 0.114,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.0821,
+        "pm_reset_deg": 87.44,
+        "ugb_reset_mhz": 5.115,
+        "t0_reset_db": 55.94,
+        "pm_ramp_deg": 58.89,
+        "ugb_ramp_mhz": 9.144
+      },
+      "ss_85_3": {
+        "err_mv": 7.0788,
+        "kick_mv": 0.109,
+        "rec_mv": 0.169,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.0956,
+        "pm_reset_deg": 91.61,
+        "ugb_reset_mhz": 3.134,
+        "t0_reset_db": 53.03,
+        "pm_ramp_deg": 68.8,
+        "ugb_ramp_mhz": 6.053
+      },
+      "ff_0_3p6": {
+        "err_mv": 1.4838,
+        "kick_mv": 0.008,
+        "rec_mv": 0.043,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.2351,
+        "pm_reset_deg": 81.81,
+        "ugb_reset_mhz": 6.712,
+        "t0_reset_db": 56.64,
+        "pm_ramp_deg": 53.82,
+        "ugb_ramp_mhz": 12.11
+      },
+      "ff_85_3p6": {
+        "err_mv": 6.3182,
+        "kick_mv": 0.002,
+        "rec_mv": 0.057,
+        "start_mv": 0.0,
+        "vr_pk_v": 1.2449,
+        "pm_reset_deg": 87.04,
+        "ugb_reset_mhz": 4.092,
+        "t0_reset_db": 53.71,
+        "pm_ramp_deg": 65.13,
+        "ugb_ramp_mhz": 8.027
+      }
+    }
+  },
+  "rev1_before_fix": {
+    "gds_sha256": "41213b6f6b5ab72e",
+    "tap_vrlo_magic_ff": 3.0707,
+    "tap_vrlo_kpex_ff": 2.0106,
+    "tran_rec_worst_mv": 0.392,
+    "tran_rec_worst_cell": "ss/85 C/3 V",
+    "tran_rec_pass_count": 40,
+    "tran_rep_worst_mv": 0.178,
+    "tran_kick_worst_mv": 0.105,
+    "loop_reset_pm_min_deg": 80.6,
+    "loop_ramp_pm_min_deg": 52.53,
+    "ablation_ss85_rec_mv": {
+      "pre": 0.141,
+      "drawn_sd": 0.141,
+      "plus_dummies": 0.141,
+      "pex_magic": 0.392,
+      "pex_kpex": 0.267
+    },
+    "ablation_tt_rec_mv": {
+      "pre": 0.077,
+      "drawn_sd": 0.077,
+      "plus_dummies": 0.077,
+      "pex_magic": 0.228,
+      "pex_kpex": 0.153
+    }
+  },
+  "wave_pre": {
+    "tconn": 3.3e-06,
+    "tr": 3.6000000000000003e-06,
+    "te": 1.655e-05,
+    "trst2": 1.66e-05,
+    "tstop": 1.81e-05,
+    "vr_lo": 0.41999999999999993,
+    "vdd": 3.3,
+    "vrlo_tr": 0.420862,
+    "vrlo_pk": 1.15787,
+    "vrlo_settled_v": 0.420758,
+    "vrlo_start_us": 2.867,
+    "s1_vr_pk_mv": 29.989,
+    "s1_vl_pk_mv": 11.372,
+    "s1_res_tr_mv": 0.0875,
+    "vramp_top_v": 2.1691,
+    "vrlo_peak_v": 1.1579,
+    "rec_0p05alloc_ns": 440.0
+  },
+  "wave_pex": {
+    "tconn": 3.3e-06,
+    "tr": 3.6000000000000003e-06,
+    "te": 1.655e-05,
+    "trst2": 1.66e-05,
+    "tstop": 1.81e-05,
+    "vr_lo": 0.41999999999999993,
+    "vdd": 3.3,
+    "vrlo_tr": 0.420838,
+    "vrlo_pk": 1.15985,
+    "vrlo_settled_v": 0.420714,
+    "vrlo_start_us": 2.907,
+    "s1_vr_pk_mv": 29.989,
+    "s1_vl_pk_mv": 11.944,
+    "s1_res_tr_mv": 0.1028,
+    "vramp_top_v": 2.1691,
+    "vrlo_peak_v": 1.1599,
+    "rec_0p05alloc_ns": 415.4
+  }
+}

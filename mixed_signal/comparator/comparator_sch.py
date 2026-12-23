@@ -1,25 +1,23 @@
 #!/usr/bin/env python3
-"""Emit the xschem views comparator.sch and comparator.sym from the
-generated deck comparator.spice.
+"""Emit the xschem views comparator.sch and comparator.sym from the generated
+deck comparator.spice (copied from ../comparator_bkp/comparator_12dev/comparator_sch.py: the OTA at
+the same positions, the starved stage replaced by a plain inverter).
 
-The topology and the placement are hand-authored here (stages 1-3 at the
-positions of comparator_bkp/comparator_10dev/comparator_sch.py, so a macro generator that copies
-that drawing can copy this one the same way); every device's model, W, L and
-nf is parsed from the deck, so a re-derivation is one regeneration and the
-drawing cannot drift from the netlist. check-schematic.awk (run by
+The topology and the placement are hand-authored here; every device's model,
+W, L and nf is parsed from the deck, so a re-sizing is one regeneration and
+the drawing cannot drift from the netlist. check-schematic.awk (run by
 ./schematic.sh) proves the netlist xschem writes from the drawing equals the
 deck device for device, ports in order.
 
-Topology (12 devices, ports `inp inn dout clk vdd vss nbias pbias`, clk and
+Topology (11 devices, ports `inp inn dout clk vdd vss nbias pbias`, clk and
 nbias are no-connects kept by the cell's port list):
 
     XTAIL                 pbias mirror, vdd -> tail
     XINP / XINN           PMOS input pair, wells on vdd: inp = the plate, inn = VREF
     XLOADD / XLOADM       NMOS mirror load; outa = drain of XINN / XLOADM
-    XBST                  pbias mirror, vdd -> bst (starve current)
-    XBUF2 / XBUF1         starved first inverter, outa -> outb
-    XBUF4 / XBUF3         inverter, outb -> outc
-    XBUF6 / XBUF5         output inverter (added), outc -> dout
+    XINV1P / XINV1N       INV1 outa -> outb, strong NMOS
+    XINV2P / XINV2N       INV2 outb -> outc, strong PMOS
+    XINV3P / XINV3N       INV3 outc -> dout, strong NMOS
 
 The MOS instances are written in the deck's line order, so the netlist xschem
 writes lists the devices in the same order as comparator.spice (ngspice
@@ -46,8 +44,8 @@ sys.path.insert(0, str(BLOCK))
 import intent as I  # noqa: E402  design-intent currents and text positions (the one source)
 
 PARAM = re.compile(r"(\w+)\s*=\s*(\{[^}]*\}|'[^']*'|[\w.]+)")
-EXPECTED = ["XTAIL", "XINP", "XINN", "XLOADD", "XLOADM", "XBST",
-            "XBUF2", "XBUF1", "XBUF4", "XBUF3", "XBUF6", "XBUF5"]
+EXPECTED = ["XTAIL", "XINP", "XINN", "XLOADD", "XLOADM",
+            "XINV1P", "XINV1N", "XINV2P", "XINV2N", "XINV3P", "XINV3N"]
 
 
 def parse(path: Path):
@@ -77,7 +75,7 @@ DEV, ORDER, OTHERS, DECK_PORTS = parse(DECK)
 missing = [n for n in EXPECTED if n not in DEV]
 extra = sorted(set(DEV) - set(EXPECTED)) + OTHERS
 if missing or extra:
-    raise SystemExit(f"{DECK.name}: the drawing is the 12-device topology; "
+    raise SystemExit(f"{DECK.name}: the drawing is the 11-device topology; "
                      f"missing {missing or '-'}, not drawn {extra or '-'}")
 if DECK_PORTS != PORTS:
     raise SystemExit(f"{DECK.name}: port list {DECK_PORTS} is not the drawing's {PORTS}")
@@ -187,25 +185,20 @@ GX1 = 800
 W((580, OUTA_Y), (680, OUTA_Y), (GX1, OUTA_Y))
 lab(680, -640, "outa", True); W((680, -640), (680, OUTA_Y))
 
-# ---- stage 2: starved first inverter ---------------------------------------
-b_top, b_g, b_b, b_bot = mos("XBST", 840, -800)
-u2_top, u2_g, u2_b, u2_bot = mos("XBUF2", 840, -680)
-u1_top, u1_g, u1_b, u1_bot = mos("XBUF1", 840, -520)
-W((b_top[0], VDD_Y), b_top)
-W(b_bot, (860, -740), u2_top)
-lab(920, -740, "bst", False); W((860, -740), (920, -740))
-W((780, -800), b_g); lab(780, -800, "pbias", True)
-W(b_b, (900, -800)); lab(900, -800, "vdd", False)
+# ---- stage 2: INV1, outa -> outb (strong NMOS) ------------------------------
+u2_top, u2_g, u2_b, u2_bot = mos("XINV1P", 840, -680)
+u1_top, u1_g, u1_b, u1_bot = mos("XINV1N", 840, -520)
+W((u2_top[0], VDD_Y), u2_top)
 W(u2_b, (900, -680)); lab(900, -680, "vdd", False)
 W(u1_b, (900, -520)); lab(900, -520, "vss", False)
 W(u2_g, (GX1, -680), (GX1, OUTA_Y), (GX1, -520), u1_g)
 W(u2_bot, (860, -600), u1_top)
 W(u1_bot, (860, VSS_Y))
 
-# ---- stage 3: inverter, outb -> outc ----------------------------------------
+# ---- stage 3: INV2, outb -> outc (strong PMOS) ------------------------------
 GX2 = 1020
-o4_top, o4_g, o4_b, o4_bot = mos("XBUF4", 1060, -680)
-o3_top, o3_g, o3_b, o3_bot = mos("XBUF3", 1060, -520)
+o4_top, o4_g, o4_b, o4_bot = mos("XINV2P", 1060, -680)
+o3_top, o3_g, o3_b, o3_bot = mos("XINV2N", 1060, -520)
 W((860, -600), (960, -600), (GX2, -600))           # outb
 lab(960, -640, "outb", True); W((960, -640), (960, -600))
 W((GX2 + 20, -680), (GX2, -680), (GX2, -600), (GX2, -520), (GX2 + 20, -520))
@@ -215,10 +208,10 @@ W(o3_bot, (1080, VSS_Y))
 W(o4_b, (1120, -680)); lab(1120, -680, "vdd", False)
 W(o3_b, (1120, -520)); lab(1120, -520, "vss", False)
 
-# ---- stage 4: output inverter (added), outc -> dout -------------------------
+# ---- stage 4: INV3, outc -> dout (strong NMOS) ------------------------------
 GX3 = 1240
-o6_top, o6_g, o6_b, o6_bot = mos("XBUF6", 1280, -680)
-o5_top, o5_g, o5_b, o5_bot = mos("XBUF5", 1280, -520)
+o6_top, o6_g, o6_b, o6_bot = mos("XINV3P", 1280, -680)
+o5_top, o5_g, o5_b, o5_bot = mos("XINV3N", 1280, -520)
 W((1080, -600), (1180, -600), (GX3, -600))         # outc
 lab(1180, -640, "outc", True); W((1180, -640), (1180, -600))
 W((GX3 + 20, -680), (GX3, -680), (GX3, -600), (GX3, -520), (GX3 + 20, -520))
@@ -238,7 +231,7 @@ pin("ipin", 240, -240, "nbias")
 # section headings, the two net notes, the design current next to each device
 # (intent.py, at the macro's bias) and the not-connected note
 # (root CLAUDE.md, "Schematic drawings"). Positions are intent.py's.
-T("COMPARATOR  -  continuous-time comparator, plate on inp, currents at I_B = %g uA"
+T("COMPARATOR  -  comparator, plate on inp, skewed inverters, currents at I_B = %g uA"
   % I.MACRO_I_B_UA, *I.TITLE_XY, 0.7)
 T("layout: XINP / XINN and XLOADD / XLOADM interdigitated, common centroid, dummies at both ends",
   *I.LAYOUT_XY, 0.4)
@@ -247,9 +240,10 @@ for dev, (x, y) in I.MARKER_XY.items():
         T(I.marker(dev), x, y, 0.28, 4)
 T(I.NOTES[0], 150, -660, 0.3)
 T(I.NOTES[1], 705, -662, 0.3)
-T(I.HEADINGS[0], 320, -412, 0.4)
-T(I.HEADINGS[1], 760, -412, 0.4)
-T(I.HEADINGS[2], 1080, -412, 0.4)
+T(I.HEADINGS[0], 320, -345, 0.4)
+T(I.HEADINGS[1], 770, -345, 0.4)
+T(I.HEADINGS[2], 990, -345, 0.4)
+T(I.HEADINGS[3], 1210, -345, 0.4)
 T("clk, nbias: not connected", 290, -296, 0.35)
 
 
@@ -285,7 +279,7 @@ body += inst
 OUT.write_text("\n".join(body) + "\n")
 
 # ------------------------------------------------------------------ symbol
-# the shape of comparator_bkp/comparator_10dev/comparator.sym: pin names, @name, @symname only
+# the shape of ../comparator_bkp/comparator_12dev/comparator.sym: pin names, @name, @symname only
 SYM_PINS = [("inp", -100, -60, "in"), ("inn", -100, -30, "in"), ("dout", 100, -45, "out"),
             ("clk", -100, 0, "in"), ("vdd", 0, -120, "inout"), ("vss", 0, 120, "inout"),
             ("nbias", -100, 30, "in"), ("pbias", -100, 60, "in")]

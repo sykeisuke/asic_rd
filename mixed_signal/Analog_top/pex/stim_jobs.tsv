@@ -1,0 +1,33 @@
+# stim_jobs.tsv -- the runs of `analog-top-pex-stim` (run_stim.sh), one per row:
+#   <test> <DUT> <probe map> <TAG> <stim> <case>
+# Paths from the repository root. Tests (the reference between samples, after
+# layout, at the case that fails the plate-error spread, ss / 85 C / 3.0 V):
+#   A  four equal, steady inputs, at each of the bench's four levels
+#   B  one input step, both directions; cells 1..3 sample 30 / 80 / 130 ns after it
+#   C  10 MHz sine of the bench's range, four phases (16 sample points); CS the
+#      same on the schematic netlist
+#   D  the bench's own input at the eight other ss cells, and with the
+#      estimated wire resistance at ss / 85 C / 3.0 V
+A mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex equal:16.5 ss_85_3.0
+A mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex equal:80.5 ss_85_3.0
+A mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex equal:160.5 ss_85_3.0
+A mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex equal:240.5 ss_85_3.0
+B mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex step:16.5:240.5 ss_85_3.0
+B mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex step:240.5:16.5 ss_85_3.0
+C mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex sine:0 ss_85_3.0
+C mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex sine:45 ss_85_3.0
+C mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex sine:90 ss_85_3.0
+C mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex sine:135 ss_85_3.0
+D mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex_slow base ss_0_3.0
+D mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex_slow base ss_0_3.3
+D mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex_slow base ss_0_3.6
+D mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex_slow base ss_27_3.0
+D mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex_slow base ss_27_3.3
+D mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex_slow base ss_27_3.6
+D mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex_slow base ss_85_3.3
+D mixed_signal/analog_layout/Analog_top/build/analog_top_pex.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex_slow base ss_85_3.6
+D mixed_signal/analog_layout/Analog_top/build/analog_top_pex_rc.spice mixed_signal/Analog_top/pex/probes_analog_top_pex.tsv analog_top_pex_rc base ss_85_3.0
+CS schematic mixed_signal/Analog_top/pex/probes_schematic.tsv schematic sine:0 ss_85_3.0
+CS schematic mixed_signal/Analog_top/pex/probes_schematic.tsv schematic sine:45 ss_85_3.0
+CS schematic mixed_signal/Analog_top/pex/probes_schematic.tsv schematic sine:90 ss_85_3.0
+CS schematic mixed_signal/Analog_top/pex/probes_schematic.tsv schematic sine:135 ss_85_3.0

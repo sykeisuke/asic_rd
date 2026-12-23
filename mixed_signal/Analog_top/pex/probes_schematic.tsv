@@ -1,0 +1,94 @@
+# probes_schematic.tsv -- the probe map of the pex bench for DUT=schematic
+# (../analog_top.spice, hierarchical: every name is the bench's own).
+#
+#   <vector in ../tb_measure.inc>   <must|opt>   <vector in this DUT, or - if it has none>
+#
+# For an extracted netlist: copy this file to probes_<name>.tsv and replace the
+# THIRD column by the net / device names of that netlist (nets of a subckt
+# instantiated as XDUT are xdut.<net>; through gen_tb.py's wrapper
+# xdut.xw.<net>). Never edit the first column: it is the name the measures,
+# the reducer and the checker know.
+#   must  a gate of ../check-func.awk needs it; `-` stops the generator
+#   opt   reported only; `-` removes its measures and its waveform column
+#         (the ammeters VM* and bias_gen's own devices do not exist as such in
+#         an extracted netlist; the AVDD / DVDD totals come from the bench's
+#         supplies and stay)
+
+# bias, references, ramp
+v(xdut.pbias0)               must  v(xdut.pbias0)
+v(xdut.pbias1)               must  v(xdut.pbias1)
+v(xdut.pbias2)               must  v(xdut.pbias2)
+v(xdut.pbias3)               must  v(xdut.pbias3)
+v(xdut.pbias_r)              opt   v(xdut.pbias_r)
+v(xdut.vmid)                 must  v(xdut.vmid)
+v(xdut.vref)                 must  v(xdut.vref)
+v(xdut.vramp)                must  v(xdut.vramp)
+v(xdut.vrlo)                 must  v(xdut.vrlo)
+
+# cell 0: plates, comparator output, switch controls and their complements, the sequencer's four-inverter delay (n1 -> a1)
+v(xdut.xc0.top)              must  v(xdut.xc0.top)
+v(xdut.xc0.bot)              must  v(xdut.xc0.bot)
+v(xdut.s1_0)                 must  v(xdut.s1_0)
+v(xdut.xc0.dout)             must  v(xdut.xc0.dout)
+v(xdut.s2_0)                 must  v(xdut.s2_0)
+v(xdut.s0_0)                 must  v(xdut.s0_0)
+v(xdut.xseq.xg0.n1)          must  v(xdut.xseq.xg0.n1)
+v(xdut.xseq.xg0.a1)          must  v(xdut.xseq.xg0.a1)
+v(xdut.xc0.s0b)              must  v(xdut.xc0.s0b)
+v(xdut.xc0.s1b)              must  v(xdut.xc0.s1b)
+
+# cell 1: plates, comparator output, switch controls and their complements, the sequencer's four-inverter delay (n1 -> a1)
+v(xdut.xc1.top)              must  v(xdut.xc1.top)
+v(xdut.xc1.bot)              must  v(xdut.xc1.bot)
+v(xdut.s1_1)                 must  v(xdut.s1_1)
+v(xdut.xc1.dout)             must  v(xdut.xc1.dout)
+v(xdut.s2_1)                 must  v(xdut.s2_1)
+v(xdut.s0_1)                 must  v(xdut.s0_1)
+v(xdut.xseq.xg1.n1)          must  v(xdut.xseq.xg1.n1)
+v(xdut.xseq.xg1.a1)          must  v(xdut.xseq.xg1.a1)
+v(xdut.xc1.s0b)              must  v(xdut.xc1.s0b)
+v(xdut.xc1.s1b)              must  v(xdut.xc1.s1b)
+
+# cell 2: plates, comparator output, switch controls and their complements, the sequencer's four-inverter delay (n1 -> a1)
+v(xdut.xc2.top)              must  v(xdut.xc2.top)
+v(xdut.xc2.bot)              must  v(xdut.xc2.bot)
+v(xdut.s1_2)                 must  v(xdut.s1_2)
+v(xdut.xc2.dout)             must  v(xdut.xc2.dout)
+v(xdut.s2_2)                 must  v(xdut.s2_2)
+v(xdut.s0_2)                 must  v(xdut.s0_2)
+v(xdut.xseq.xg2.n1)          must  v(xdut.xseq.xg2.n1)
+v(xdut.xseq.xg2.a1)          must  v(xdut.xseq.xg2.a1)
+v(xdut.xc2.s0b)              must  v(xdut.xc2.s0b)
+v(xdut.xc2.s1b)              must  v(xdut.xc2.s1b)
+
+# cell 3: plates, comparator output, switch controls and their complements, the sequencer's four-inverter delay (n1 -> a1)
+v(xdut.xc3.top)              must  v(xdut.xc3.top)
+v(xdut.xc3.bot)              must  v(xdut.xc3.bot)
+v(xdut.s1_3)                 must  v(xdut.s1_3)
+v(xdut.xc3.dout)             must  v(xdut.xc3.dout)
+v(xdut.s2_3)                 must  v(xdut.s2_3)
+v(xdut.s0_3)                 must  v(xdut.s0_3)
+v(xdut.xseq.xg3.n1)          must  v(xdut.xseq.xg3.n1)
+v(xdut.xseq.xg3.a1)          must  v(xdut.xseq.xg3.a1)
+v(xdut.xc3.s0b)              must  v(xdut.xc3.s0b)
+v(xdut.xc3.s1b)              must  v(xdut.xc3.s1b)
+
+# AVDD split: the 0 V ammeters VM* of analog_top.sch (power per block, reported)
+i(v.xdut.vmbg)               opt   i(v.xdut.vmbg)
+i(v.xdut.vmref)              opt   i(v.xdut.vmref)
+i(v.xdut.vmvrlo)             opt   i(v.xdut.vmvrlo)
+i(v.xdut.vmramp)             opt   i(v.xdut.vmramp)
+i(v.xdut.vmc0)               opt   i(v.xdut.vmc0)
+i(v.xdut.vmc1)               opt   i(v.xdut.vmc1)
+i(v.xdut.vmc2)               opt   i(v.xdut.vmc2)
+i(v.xdut.vmc3)               opt   i(v.xdut.vmc3)
+
+# bias_gen_s output devices' drain currents (reported)
+@m.xdut.xbg.xoc0.m0[id]      opt   @m.xdut.xbg.xoc0.m0[id]
+@m.xdut.xbg.xoc1.m0[id]      opt   @m.xdut.xbg.xoc1.m0[id]
+@m.xdut.xbg.xoc2.m0[id]      opt   @m.xdut.xbg.xoc2.m0[id]
+@m.xdut.xbg.xoc3.m0[id]      opt   @m.xdut.xbg.xoc3.m0[id]
+@m.xdut.xbg.xor.m0[id]       opt   @m.xdut.xbg.xor.m0[id]
+@m.xdut.xbg.xov.m0[id]       opt   @m.xdut.xbg.xov.m0[id]
+@m.xdut.xbg.xol.m0[id]       opt   @m.xdut.xbg.xol.m0[id]
+@m.xdut.xbg.xmn1.m0[id]      opt   @m.xdut.xbg.xmn1.m0[id]

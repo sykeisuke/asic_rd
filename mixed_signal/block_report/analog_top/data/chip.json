@@ -1,0 +1,26 @@
+{
+ "run": "runs/chip-integration/20261223T024239Z",
+ "pending": false,
+ "n_pass": 18,
+ "n_fail": 0,
+ "drc": 0,
+ "antenna": 0,
+ "density": 0,
+ "disconnected": 0,
+ "pins_found": 19,
+ "pins_contract": 19,
+ "lvs": 0,
+ "setup": 0,
+ "hold": 0,
+ "slew": 14,
+ "cap": 100,
+ "fanout": 3,
+ "digital": {
+  "w": 239.44,
+  "h": 257.36,
+  "flops": 108,
+  "setup": 43.25,
+  "hold": 0.364,
+  "mw": 1.46
+ }
+}

@@ -1,0 +1,322 @@
+{
+  "gds_sha256": "c682d47c4544808b",
+  "kpex_5lm_lvs": "match",
+  "mim_m4m5_dedup_ff": {
+    "out_vss": 4.829,
+    "vin_vss": 0.772
+  },
+  "mos_real": 11,
+  "mos_dummies": 13,
+  "mos_fingers_total": 117,
+  "res_real": 8,
+  "res_dummies": 2,
+  "klayout_vs_magic_sd_max_dev": 0.0,
+  "stray_nets": [],
+  "total_wiring_c_magic_ff": 129.888,
+  "total_wiring_c_kpex_ff": 89.62,
+  "rdiv_distributed_c_magic_ff": 5.711,
+  "rdiv_distributed_c_kpex_ff": 4.017,
+  "by_net_magic_ff": {
+    "out": 37.0341,
+    "vin": 25.0137,
+    "a": 11.4545,
+    "b": 11.779,
+    "p": 19.0968,
+    "n": 14.4919,
+    "pb": 3.0812,
+    "ib": 3.5761
+  },
+  "by_net_kpex_ff": {
+    "out": 30.3811,
+    "vin": 16.4759,
+    "a": 11.2663,
+    "b": 11.6582,
+    "p": 19.3891,
+    "n": 14.3551,
+    "pb": 2.9592,
+    "ib": 3.1444
+  },
+  "by_net_kpex_poly_ff": {
+    "out": 48.1706,
+    "vin": 32.2776,
+    "a": 11.8612,
+    "b": 12.5982,
+    "p": 20.4251,
+    "n": 14.7947,
+    "pb": 3.9002,
+    "ib": 3.879
+  },
+  "key_pairs": {
+    "out_vss": {
+      "magic_ff": 11.6677,
+      "kpex_ff": 11.1346
+    },
+    "out_vdd": {
+      "magic_ff": 4.0544,
+      "kpex_ff": 0.4935
+    },
+    "vin_vss": {
+      "magic_ff": 10.1285,
+      "kpex_ff": 7.6037
+    },
+    "vdd_vin": {
+      "magic_ff": 5.315,
+      "kpex_ff": 2.4014
+    },
+    "out_vin": {
+      "magic_ff": 3.3077,
+      "kpex_ff": 2.3252
+    },
+    "a_out": {
+      "magic_ff": 0.8734,
+      "kpex_ff": 0.8086
+    },
+    "b_out": {
+      "magic_ff": 1.1946,
+      "kpex_ff": 1.0819
+    },
+    "n_out": {
+      "magic_ff": 7.164,
+      "kpex_ff": 6.7184
+    },
+    "out_p": {
+      "magic_ff": 8.3092,
+      "kpex_ff": 7.5636
+    },
+    "a_n": {
+      "magic_ff": 4.6444,
+      "kpex_ff": 4.4473
+    },
+    "b_p": {
+      "magic_ff": 6.8863,
+      "kpex_ff": 6.6499
+    },
+    "a_vin": {
+      "magic_ff": 1.5672,
+      "kpex_ff": 1.1746
+    },
+    "b_vin": {
+      "magic_ff": 1.5278,
+      "kpex_ff": 0.9644
+    },
+    "a_vss": {
+      "magic_ff": 2.3745,
+      "kpex_ff": 3.1052
+    },
+    "b_vdd": {
+      "magic_ff": 0.8158,
+      "kpex_ff": 0.2302
+    },
+    "n_vss": {
+      "magic_ff": 1.0777,
+      "kpex_ff": 1.9562
+    },
+    "p_vdd": {
+      "magic_ff": 1.5554,
+      "kpex_ff": 0.7913
+    },
+    "pb_vdd": {
+      "magic_ff": 1.0942,
+      "kpex_ff": 0.4442
+    },
+    "ib_vss": {
+      "magic_ff": 2.4616,
+      "kpex_ff": 2.0598
+    }
+  },
+  "kpex_rdb_kind_ff": {
+    "out": {
+      "overlap": 7.294,
+      "fringe": 9.277,
+      "sidewall": 18.473
+    },
+    "vin": {
+      "overlap": 1.725,
+      "fringe": 6.625,
+      "sidewall": 8.768
+    },
+    "a": {
+      "overlap": 0.578,
+      "fringe": 3.45,
+      "sidewall": 7.129
+    },
+    "b": {
+      "overlap": 0.679,
+      "fringe": 3.161,
+      "sidewall": 7.641
+    },
+    "p": {
+      "overlap": 1.078,
+      "fringe": 3.639,
+      "sidewall": 14.366
+    },
+    "n": {
+      "overlap": 0.649,
+      "fringe": 2.599,
+      "sidewall": 11.106
+    },
+    "pb": {
+      "overlap": 0.211,
+      "fringe": 1.236,
+      "sidewall": 1.45
+    },
+    "ib": {
+      "overlap": 0.219,
+      "fringe": 1.113,
+      "sidewall": 1.765
+    }
+  },
+  "mos_geometry": {
+    "XMBN": {
+      "model": "nfet_03v3",
+      "L_um": 0.34,
+      "W_um": 0.5,
+      "nf": 1,
+      "ad_p": 0.13,
+      "as_p": 0.13,
+      "pd_u": 1.02,
+      "ps_u": 1.02,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XMBN2": {
+      "model": "nfet_03v3",
+      "L_um": 0.34,
+      "W_um": 0.5,
+      "nf": 1,
+      "ad_p": 0.13,
+      "as_p": 0.13,
+      "pd_u": 1.02,
+      "ps_u": 1.02,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XMBP": {
+      "model": "pfet_03v3",
+      "L_um": 0.34,
+      "W_um": 2.0,
+      "nf": 1,
+      "ad_p": 0.52,
+      "as_p": 0.52,
+      "pd_u": 2.52,
+      "ps_u": 2.52,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XMIT": {
+      "model": "pfet_03v3",
+      "L_um": 0.34,
+      "W_um": 2.0,
+      "nf": 1,
+      "ad_p": 0.52,
+      "as_p": 0.52,
+      "pd_u": 2.52,
+      "ps_u": 2.52,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XMIB": {
+      "model": "nfet_03v3",
+      "L_um": 0.34,
+      "W_um": 0.5,
+      "nf": 1,
+      "ad_p": 0.13,
+      "as_p": 0.13,
+      "pd_u": 1.02,
+      "ps_u": 1.02,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM3": {
+      "model": "pfet_03v3",
+      "L_um": 0.36,
+      "W_um": 2.0,
+      "nf": 1,
+      "ad_p": 0.52,
+      "as_p": 0.52,
+      "pd_u": 2.52,
+      "ps_u": 2.52,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM1": {
+      "model": "pfet_03v3",
+      "L_um": 0.34,
+      "W_um": 40.0,
+      "nf": 20,
+      "ad_p": 10.4,
+      "as_p": 10.4,
+      "pd_u": 50.4,
+      "ps_u": 50.4,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM2": {
+      "model": "pfet_03v3",
+      "L_um": 0.34,
+      "W_um": 40.0,
+      "nf": 20,
+      "ad_p": 10.4,
+      "as_p": 10.4,
+      "pd_u": 50.4,
+      "ps_u": 50.4,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM6": {
+      "model": "nfet_03v3",
+      "L_um": 0.36,
+      "W_um": 0.5,
+      "nf": 1,
+      "ad_p": 0.13,
+      "as_p": 0.13,
+      "pd_u": 1.02,
+      "ps_u": 1.02,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM4": {
+      "model": "nfet_03v3",
+      "L_um": 0.34,
+      "W_um": 13.0,
+      "nf": 26,
+      "ad_p": 3.38,
+      "as_p": 3.38,
+      "pd_u": 26.52,
+      "ps_u": 26.52,
+      "magic_sd_diff_pct": 0.0
+    },
+    "XM5": {
+      "model": "nfet_03v3",
+      "L_um": 0.34,
+      "W_um": 13.0,
+      "nf": 26,
+      "ad_p": 3.38,
+      "as_p": 3.38,
+      "pd_u": 26.52,
+      "ps_u": 26.52,
+      "magic_sd_diff_pct": 0.0
+    }
+  },
+  "rc_geometric_bound": {
+    "r_out_kick_ohm": 13.13,
+    "ir_kick_0p2ma_mv": 2.627,
+    "r_vin_ohm": 50.68,
+    "r_vin_pct": 0.04969,
+    "r_fvf_ohm": 90.77,
+    "tau_a_ps": 1.04,
+    "tau_b_ps": 1.069,
+    "tau_p_ps": 1.733,
+    "tau_n_ps": 1.315,
+    "r_sup_ohm": 9.26,
+    "ir_sup_80ua_uv": 740.4
+  },
+  "rc_magic_extresist": {
+    "signal_nets_split": [],
+    "by_net": {
+      "vdd": {
+        "count": 34,
+        "min_ohm": 0.962,
+        "max_ohm": 251.49,
+        "sum_ohm": 2307.85
+      },
+      "vss": {
+        "count": 70,
+        "min_ohm": 0.019,
+        "max_ohm": 104037.0,
+        "sum_ohm": 113450.77
+      }
+    }
+  }
+}

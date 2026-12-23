@@ -1,0 +1,31 @@
+verdict,text,metric,value,op,limit,run
+PASS,"R3 [D] the source at its slowest (2.0 % [A]) on the design slope stays at or above the grid's 0.982 (margin left for the cell, %)",size_slow_margin_cell_pct,0.07067,>=,0,runs/ramp-simple/20261118T211331Z
+PASS,"R8a [A] I x Ron of the reset switch at 1.1x current, ss/85/3.0 (LSB)",size_rst_drop_worst_lsb,0.4419,<=,0.5,runs/ramp-simple/20261118T211331Z
+PASS,"R8b [D] reset time constant, ss/85/3.0 (ns)",size_rst_tau_worst_ns,20.03,<=,30,runs/ramp-simple/20261118T211331Z
+PASS,"R1 [D] slope at the design current vs the design slope, real vrlo_ref (%)",nom_slope_dev_pct,0.01912,<=,0.5,runs/ramp-simple/20261118T211331Z
+PASS,"R1 [D] slope at the design current vs the design slope, pre-roll level (%)",level_slope_dev_pct,0.01912,<=,0.5,runs/ramp-simple/20261118T211331Z
+PASS,"R6 [A] ramp INL end-point over the conversion window, pre-roll level, ideal current",level_inl_end_lsb,0.0005235,<=,0.2,runs/ramp-simple/20261118T211331Z
+PASS,"R6 [A] ramp INL end-point, vrlo_ref level",nom_inl_end_lsb,0.0005234,<=,0.2,runs/ramp-simple/20261118T211331Z
+PASS,"R2/R8 [D] start transient settled inside the pre-roll, ideal level (counts)",level_start_settle_k,0,<=,11,runs/ramp-simple/20261118T211331Z
+PASS,R2/R8 [D] ... on the real vrlo_ref (counts),nom_start_settle_k,0,<=,11,runs/ramp-simple/20261118T211331Z
+PASS,R8a [A] vramp - vrlo at the release at 1.1x current (LSB),ifast_drop_tr_lsb,0.3036,<=,0.5,runs/ramp-simple/20261118T211331Z
+PASS,"R8b [C] S1 charge left at TR with the real vrlo_ref (mV, 0.05 LSB)",nom_kick_res_tr_mv,0.0875,<=,0.335081,runs/ramp-simple/20261118T211331Z
+PASS,R11 [C] recovery after the end-of-ramp reset into vrlo_ref (ns),nom_rec_ns,426,<=,1000,runs/ramp-simple/20261118T211331Z
+PASS,"R4 [D] vramp at count 255 >= the window's top + the +3 sigma offset, design current (V)",level_vr_255_v,2.135,>=,2.09992,runs/ramp-simple/20261118T211331Z
+PASS,"R3/R4 [D] ... at the source's slowest current, 0.98x (V)",islow_vr_255_v,2.101,>=,2.09992,runs/ramp-simple/20261118T211331Z
+PASS,R9 [A] three injected decision kicks (0.24 fC each) leave on the ramp (LSB),kick_kick3_lsb,0.009381,<=,0.1,runs/ramp-simple/20261118T211331Z
+PASS,32-level transfer on the real ramp monotonic,adc4_coarse_real_monotonic,1,>=,1,runs/ramp-simple/20261118T211331Z
+PASS,R1/R7 [D] the ramp's gain error in the conversion (real - ideal; the cells' load vs 19 fF each) inside R3's slow margin (%),adc4_ramp_gain_err_pct,0.0576,<=,1.8,runs/ramp-simple/20261118T211331Z
+PASS,"R6 [U] the ramp's INL in the conversion incl. the comparator-ramp interaction (real - ideal ramp, after the line; ADR 0025, LSB)",adc4_ramp_inl_lsb,0.1249,<=,0.3,runs/ramp-simple/20261118T211331Z
+PASS,"R9 [U] the ramp's share of the trip-kick crosstalk, 3 aggressors 1 LSB away (ADR 0025, LSB)",adc4_xtr_d1_lsb,0.0273,<=,0.3,runs/ramp-simple/20261118T211331Z
+PASS,R9 [U] ... 4 LSB away,adc4_xtr_d4_lsb,0.1067,<=,0.3,runs/ramp-simple/20261118T211331Z
+PASS,R9 [U] ... 16 LSB away,adc4_xtr_d16_lsb,0.2781,<=,0.3,runs/ramp-simple/20261118T211331Z
+PASS,R9 [U] ... 24 LSB away,adc4_xtr_d24_lsb,0.2831,<=,0.3,runs/ramp-simple/20261118T211331Z
+PASS,R9 [U] ... 32 LSB away,adc4_xtr_d32_lsb,0.2716,<=,0.3,runs/ramp-simple/20261118T211331Z
+PASS,R9 [U] ... 64 LSB away (beyond the ~20-count pull),adc4_xtr_d64_lsb,0.187,<=,0.3,runs/ramp-simple/20261118T211331Z
+PASS,R9 [U] ... 0.25 LSB away,adc4_xtr_d0p25_lsb,0.0064,<=,0.3,runs/ramp-simple/20261118T211331Z
+PASS,"R8b/R9 [A] S1-connection crosstalk at code 20, 2 aggressors 0.5 -> 254.5 (LSB)",adc4_xc_v20_lsb,0.0521,<=,0.1,runs/ramp-simple/20261118T211331Z
+PASS,32-level transfer on the real I/C source monotonic,adc4_src_monotonic,1,>=,1,runs/ramp-simple/20261118T211331Z
+PASS,"R3 [D] the real I/C source's ramp in the conversion not slower than 1.8 % against the ideal one (real - ideal codes per volt; positive = slower, %)",adc4_src_gain_err_pct,-0.8833,<=,1.8,runs/ramp-simple/20261118T211331Z
+PASS,"R6 [U] INL in the conversion on the real I/C source (incl. its 20 MHz ripple and the comparator-ramp interaction, LSB)",adc4_src_inl_lsb,0.1213,<=,0.3,runs/ramp-simple/20261118T211331Z
+PASS,"R9 [U] trip-kick crosstalk on the real I/C source, 3 aggressors 24 LSB away (LSB)",adc4_xts_d24_lsb,0.2796,<=,0.3,runs/ramp-simple/20261118T211331Z

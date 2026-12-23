@@ -1,5 +1,8 @@
 # Digital-on-top chip integration: step-by-step report
 
+> This report describes the first build (2026-11-02, place-holder analog macro).
+> The current build and its numbers are in [README.md](README.md) and [VERIFICATION.md](VERIFICATION.md).
+
 **Result:** the 1x0p5 chip (die 3932 x 2531 um) passed every gate. It holds
 the wafer.space pad ring, the hardened digital top, the analog top GDS and
 the five provider ID cells. The gates: KLayout `gf180mcu.drc` 0, routing

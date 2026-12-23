@@ -1,0 +1,16 @@
+{
+  "noise": {
+    "noise_code255_lsb": 0.0218582,
+    "noise_i_1khz_pa_rthz": 0.23724,
+    "noise_i_1mhz_pa_rthz": 0.0815705,
+    "noise_code255_below1khz_lsb": 0.00864281,
+    "noise_rel_rms_1hz_100khz_ppm": 108.891
+  },
+  "noisehi": {
+    "noise_code255_lsb": 0.0218584,
+    "noise_i_1khz_pa_rthz": 0.237239,
+    "noise_i_1mhz_pa_rthz": 0.0814218,
+    "noise_code255_below1khz_lsb": 0.0086427,
+    "noise_rel_rms_1hz_100khz_ppm": 108.89
+  }
+}

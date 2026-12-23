@@ -1,0 +1,41 @@
+{
+ "bias_last": {
+  "counts": [
+   42,
+   3
+  ],
+  "fails": [
+   "FAIL: op comparator current >= comparator's requirement at all 135 cells (mismatch-free): requirement recorded at 135 of 135 cells (../comparator/data/bias_req.csv); worst delivered/required there 0.896 at ss/0C/rss/3.3V",
+   "FAIL: mc + op: comparator current at -3 sigma (measured 4.74 %) still meets the requirement at every cell: requirement recorded at 135 of 135 cells; worst delivered/required there 0.896 >= 1.142 (ss/0C/rss/3.3V)",
+   "FAIL: cmp: comparator (drawn S/D geometry) on this generator: delay from the static trip <= 12.5 ns at 4.5 and 40.5 LSB at 131 of 135 cells; worst 12.90 ns at ss/0C/rss/3.6V; failing: ss/0C/rss/3.3V 12.82 ns, ss/0C/rss/3.6V 12.90 ns, ss/27C/rss/3.3V 12.54 ns, ss/27C/rss/3.6V 12.67 ns"
+  ]
+ },
+ "bias_ok": {
+  "counts": [
+   45,
+   0
+  ]
+ },
+ "floorplan": {
+  "counts": [
+   2,
+   1
+  ],
+  "fails": [
+   "FAIL: chip floorplan: macro fill 42.6 % < 45 %"
+  ]
+ },
+ "lvs": {
+  "counts": [
+   3,
+   1
+  ],
+  "fails": [
+   "FAIL: CMP LVS mismatch against spice/CMP.spice"
+  ]
+ },
+ "ramp_xtalk": 0.2796,
+ "ramp_slow_margin": 0.0706722,
+ "ic_slow_total_pre": null,
+ "ic_pm_ff_pre": 62.2572
+}

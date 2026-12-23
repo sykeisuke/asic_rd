@@ -1,0 +1,59 @@
+# gdsfactory 9.40.2, gf180mcu 1.0.0
+atop_sw_mos = 11
+atop_sw_mims = 1
+atop_sw_tap_contacts = 37
+atop_sw_cuts_co_v1_v2_v3_v4 = [70, 23, 17, 14, 49]
+atop_sw_pins = 9
+atop_sw_pins_expected = 9
+atop_sw_net_labels = top,s0b,s1b,s2b
+atop_sw_pin_vfe = metal3_label x=4.440 y=16.500
+atop_sw_pin_vramp = metal3_label x=6.040 y=16.500
+atop_sw_pin_s0 = metal3_label x=0.750 y=0.300
+atop_sw_pin_s1 = metal3_label x=1.550 y=0.300
+atop_sw_pin_s2 = metal3_label x=2.350 y=0.300
+atop_sw_pin_vref = metal3_label x=7.100 y=16.500
+atop_sw_pin_bot = metal3_label x=11.000 y=1.850
+atop_sw_pin_vdd = metal4_label x=8.800 y=15.900
+atop_sw_pin_vss = metal4_label x=10.400 y=12.350
+atop_sw_fusetop_box = [3.7, 1.0, 8.7, 6.0]
+atop_sw_mim_m4_box = [2.44, 0.4, 9.3, 6.6]
+atop_sw_nwell_box = [0.4, 12.35, 9.3, 16.6]
+atop_sw_width_um = 11.300
+atop_sw_height_um = 16.800
+atop_sw_area_um2 = 189.8
+atop_sw_gds_bytes = 22238
+atop_sw_render_full_bytes = 198486
+atop_sw_render_nomim_bytes = 146738
+atop_sw_ref_mos = 11
+atop_sw_ref_dummies_mos = 0
+atop_sw_ref_mims = 1
+atop_sw_device_mismatches = 0
+atop_sw_device_detail = none
+atop_sw_drc_violations = 0
+atop_sw_drc_rules = none
+atop_sw_density_violations = 8
+atop_sw_density_rules = DCF.1b,M1.4,M2.4,M3.4,M4.4,M5.4,MT.3,PL.8
+atop_sw_drc_report = 1
+atop_sw_lvs = match
+atop_sw_lvs_match = 1
+atop_sw_lvs_netlist = atop_sw/build/atop_sw_lvs.spice
+atop_sw_names_devices = 12
+atop_sw_names_unmatched = 0
+atop_sw_names_short = 0
+atop_sw_names_detail = mos:(11, 0, 0) cap:(1, 0, 0)
+atop_sw_ctl_vfe_vramp_swapped_labels = 2
+atop_sw_ctl_vfe_vramp_lvs = mismatch
+atop_sw_ctl_vfe_vramp_lvs_match = 0
+atop_sw_ctl_vfe_vramp_lvs_netlist = atop_sw/build/atop_sw_lvs.spice
+atop_sw_ctl_vfe_vramp_names_devices = 12
+atop_sw_ctl_vfe_vramp_names_unmatched = 4
+atop_sw_ctl_vfe_vramp_names_short = 4
+atop_sw_ctl_vfe_vramp_names_detail = mos:(11, 4, 4) cap:(1, 0, 0)
+atop_sw_ctl_s0_s1_swapped_labels = 2
+atop_sw_ctl_s0_s1_lvs = mismatch
+atop_sw_ctl_s0_s1_lvs_match = 0
+atop_sw_ctl_s0_s1_lvs_netlist = atop_sw/build/atop_sw_lvs.spice
+atop_sw_ctl_s0_s1_names_devices = 12
+atop_sw_ctl_s0_s1_names_unmatched = 6
+atop_sw_ctl_s0_s1_names_short = 6
+atop_sw_ctl_s0_s1_names_detail = mos:(11, 6, 6) cap:(1, 0, 0)

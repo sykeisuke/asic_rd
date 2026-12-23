@@ -1,0 +1,68 @@
+[
+  {
+    "step": "1_pre",
+    "label": "1. Schematic (Pre)",
+    "slope_err_pct": 0.2571,
+    "slope_dev_pct": -0.0191,
+    "inl_end_lsb": 0.0005,
+    "drop_tr_lsb": 0.2759,
+    "start_settle_k": 0,
+    "vr_255_v": 2.1349,
+    "rec_ns": 425.97
+  },
+  {
+    "step": "2_sd",
+    "label": "2. + Drawn XRST S/D",
+    "slope_err_pct": 0.253,
+    "slope_dev_pct": -0.0232,
+    "inl_end_lsb": 0.0008,
+    "drop_tr_lsb": 0.2765,
+    "start_settle_k": 0,
+    "vr_255_v": 2.1349,
+    "rec_ns": 425.98
+  },
+  {
+    "step": "3_dum",
+    "label": "3. + Hard-off Dummies",
+    "slope_err_pct": 0.2262,
+    "slope_dev_pct": -0.05,
+    "inl_end_lsb": 0.0025,
+    "drop_tr_lsb": 0.2765,
+    "start_settle_k": 0,
+    "vr_255_v": 2.1344,
+    "rec_ns": 425.98
+  },
+  {
+    "step": "4_magic",
+    "label": "4. + Magic CC PEX (ideal I)",
+    "slope_err_pct": -1.282,
+    "slope_dev_pct": -1.5582,
+    "inl_end_lsb": 0.0024,
+    "drop_tr_lsb": 0.2765,
+    "start_settle_k": 0,
+    "vr_255_v": 2.1086,
+    "rec_ns": 427.98
+  },
+  {
+    "step": "5_kpex",
+    "label": "5. + kpex 2.5D CC (ideal I)",
+    "slope_err_pct": -1.5581,
+    "slope_dev_pct": -1.8343,
+    "inl_end_lsb": 0.0024,
+    "drop_tr_lsb": 0.2765,
+    "start_settle_k": 0,
+    "vr_255_v": 2.1039,
+    "rec_ns": 429.98
+  },
+  {
+    "step": "6_copex",
+    "label": "6. Full Co-PEX (IC+Ramp+VRLO)",
+    "slope_err_pct": 2.906,
+    "slope_dev_pct": 2.6298,
+    "inl_end_lsb": 0.0066,
+    "drop_tr_lsb": 0.2894,
+    "start_settle_k": 0,
+    "vr_255_v": 2.1813,
+    "rec_ns": 602.45
+  }
+]

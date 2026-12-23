@@ -48,7 +48,7 @@ MIM = "cap_mim_2f0_m4m5_noshield"
 GLEAK = 9.51e-10 / 5 * 10000
 GROUPS = ("ramp", "cmp", "ff", "sw")
 STDCELL = "gf180mcu_as_sc_mcu7t3v3__dfxtn_2"
-STDLIB = "/foss/pdk_libs/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/spice/gf180mcu_as_sc_mcu7t3v3.spice"
+STDLIB = os.environ.get("CT_STDLIB") or "/foss/pdk_libs/gf180mcuD/libs.ref/gf180mcu_as_sc_mcu7t3v3/spice/gf180mcu_as_sc_mcu7t3v3.spice"   # CT_STDLIB: see ct.sh
 MACRO = os.path.join(MS, "Analog_top", "analog_top.spice")
 NF1 = os.environ.get("CT_NF1", "1") == "1"
 #- CT_CMP: a netlist to take comparator_d from instead of the macro's (the

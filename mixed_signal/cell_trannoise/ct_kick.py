@@ -17,7 +17,7 @@ after the decision td (dout's first fall through VDD/2 after TR):
   dout_glitch_v   max of dout in the spike window (dout is low: a glitch is a rise)
   vramp_step_uv / _lsb   vramp's deviation from ITS pre-decision line at t_edge + 30 ns
                          minus at t_edge - 1 ns: the net charge seen by the other cells
-  <node>_spike_mv, <node>_drift_mv   for the comparator's outa / outb / bst / tail and the
+  <node>_spike_mv, <node>_drift_mv   for the comparator's outa / outb / outc / tail and the
                          latch's master input (a_853_68#) and output (a_1315_24#)
 The line is fitted over [t_edge - 110 ns, t_edge - 45 ns], before the decision kick.
 """
@@ -29,7 +29,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ct_common import load_params, overrides_from, records  # noqa: E402
 
-NODES = {"outa": "xc:xcmp:outa", "outb": "xc:xcmp:outb", "bst": "xc:xcmp:bst", "tail": "xc:xcmp:tail",
+NODES = {"outa": "xc:xcmp:outa", "outb": "xc:xcmp:outb", "outc": "xc:xcmp:outc", "tail": "xc:xcmp:tail",
          "ffin": "xc:xff:xff:a_853_68#", "ffm": "xc:xff:xff:a_1315_24#"}
 
 

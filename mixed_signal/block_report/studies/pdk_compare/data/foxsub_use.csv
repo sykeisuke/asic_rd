@@ -1,0 +1,10 @@
+block,netlist,exists,poly_instances,by_model,by_subckt
+comparator,mixed_signal/comparator/comparator.spice,True,0,,
+latch,mixed_signal/latch/latch.spice,True,0,,
+sample_seq,mixed_signal/sample_seq/sample_seq.spice,True,0,,
+bias_gen,mixed_signal/bias_gen/bias_gen.spice,True,5,ppolyf_u:5,bias_gen:5
+midrail_ref,mixed_signal/midrail_ref/midref.spice,True,2,ppolyf_u_3k:2,midref_div:2
+vrlo_ref,mixed_signal/vrlo_ref/vrlo_ref.spice,True,55,ppolyf_u_3k:55,vrlo_ref:55
+ramp_simple,mixed_signal/ramp_simple/ramp_simple.spice,True,0,,
+ic_source,mixed_signal/ic_source/ic_source.spice,True,49,ppolyf_u_3k:49,ic_source:49
+analog_top,mixed_signal/Analog_top/analog_top.spice,True,111,ppolyf_u:5;ppolyf_u_3k:106,bias_gen_s:5;ic_source:49;midref_div:2;vrlo_ref:55

@@ -27,6 +27,8 @@ run_dir="$PROJECT_ROOT/runs/$target/$stamp"
 mkdir -p "$run_dir"
 
 status=0
+# A run script may write its own outputs next to metrics.json.
+SIM_RUN_DIR=$run_dir; export SIM_RUN_DIR
 ( cd "$PROJECT_ROOT" && make "$target" "$@" ) >"$run_dir/console.log" 2>&1 || status=$?
 
 # Physical runs report their figures of merit in a CSV instead of stdout.

@@ -18,3 +18,6 @@ pdk/
 .eda-tools/
 .claude/settings.local.json
 asic/
+# layout build output; the final GDS and netlists are added explicitly
+mixed_signal/analog_layout/*/build/
+mixed_signal/analog_layout/*/work_sim/

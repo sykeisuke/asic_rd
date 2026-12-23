@@ -1,0 +1,17 @@
+net,at_block,layer,arrays,min_cuts_per_array,cuts
+avdd,bias,Via4,2,10,20
+avdd,top,Via3,6,12,140
+avdd,top,Via4,28,8,294
+avss,bias,Via4,1,10,10
+avss,dig,Via1,4,2,8
+avss,top,Via2,9,2,46
+avss,top,Via3,45,2,256
+avss,top,Via4,25,8,294
+avss,vrlo,Via2,2,2,4
+avss,vrlo,Via3,2,2,4
+dvdd,dig,Via4,8,8,72
+dvdd,top,Via4,2,8,18
+dvss,dig,Via4,8,8,72
+dvss,ic,Via3,1,6,6
+dvss,top,Via3,1,6,6
+dvss,top,Via4,2,8,18

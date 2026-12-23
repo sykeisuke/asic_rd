@@ -1,0 +1,37 @@
+{
+  "cells_typ": 45,
+  "pass_all": 0,
+  "pass_non_slope": 45,
+  "typ_slope_min_pct": -1.3501,
+  "typ_slope_max_pct": -1.2449,
+  "worst": {
+    "slope_dev_pct": {
+      "val": -1.62625,
+      "cell": "pvt_ss_85c_3p6v_typical"
+    },
+    "inl_end_lsb": {
+      "val": 0.00254,
+      "cell": "pvt_ff_85c_3p3v_typical"
+    },
+    "drop_tr_lsb": {
+      "val": 0.40182,
+      "cell": "pvt_ss_85c_3p0v_typical"
+    },
+    "start_settle_k": {
+      "val": 0,
+      "cell": "pvt_ff_0c_3p0v_typical"
+    },
+    "vr_255_v": {
+      "val": 2.10737,
+      "cell": "pvt_ff_85c_3p6v_typical"
+    }
+  },
+  "mim_ss_slope_range": [
+    -10.0392,
+    -9.9432
+  ],
+  "mim_ff_slope_range": [
+    9.1972,
+    9.3135
+  ]
+}

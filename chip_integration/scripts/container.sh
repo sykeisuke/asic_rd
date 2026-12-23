@@ -12,8 +12,16 @@
 set -eu
 
 FLOW_DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
-. "$FLOW_DIR/../scripts/eda-common.sh"
-PROJECT_ROOT=$(CDPATH= cd -- "$FLOW_DIR/.." && pwd)
+#- the repository root: the first folder above this flow that holds
+#- scripts/eda-common.sh (one level up for chip_integration/, two for a
+#- variant folder such as chip_integration/merged_analog/)
+REPO=$(dirname -- "$FLOW_DIR")
+while [ "$REPO" != / ] && [ ! -f "$REPO/scripts/eda-common.sh" ]; do
+    REPO=$(dirname -- "$REPO")
+done
+. "$REPO/scripts/eda-common.sh"
+#- eda-common.sh sets PROJECT_ROOT from $0, which is this flow, not the root
+PROJECT_ROOT=$(CDPATH= cd -- "$REPO" && pwd)
 REL=${FLOW_DIR#"$PROJECT_ROOT"/}
 
 #- the container runs as uid 1000; outputs land in these

@@ -7,7 +7,7 @@
 * and the sampling sequencer sample_seq (ADR 0027; shift register + one
 * non-overlapping clock generator per cell since ADR 0029): the twelve switch
 * controls are made inside from the count clock and acq. The comparator
-* is ../comparator (the sized core + one output inverter), the
+* is ../comparator (PMOS 5T OTA + three skewed inverters, ADR 0033), the
 * floating plate on its inp, vref on its inn; dout falls at the decision.
 *
 * GENERATED from analog_top.sch by schematic.sh (xschem, hierarchical: every
@@ -98,7 +98,7 @@ XOL ivrlo pb vdd vdd pfet_03v3 L=0.9u W=24u nf=6 m=1 ad=2.16p pd=25.08u as=2.88p
 *.PININFO vdd:B vss:B vin:O
 XRT vdd vin vss ppolyf_u_3k r_width=1u r_length=64.98u
 XRB vin vss vss ppolyf_u_3k r_width=1u r_length=64.98u
-XCT vin vss cap_mim_2f0_m4m5_noshield c_width=4.423u c_length=4.423u
+XCT vin vss cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
 .ends
 
 
@@ -384,19 +384,17 @@ XLOADM outa left vss vss nfet_03v3 L=0.36u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf 
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
 XTAIL tail ibias vdd vdd pfet_03v3 L=0.28u W=11u nf=11 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBST bst ibias vdd vdd pfet_03v3 L=0.28u W=5u nf=5 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
+XINV1N outb outa vss vss nfet_03v3 L=0.36u W=1.5u nf=3 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBUF1 outb outa vss vss nfet_03v3 L=0.36u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
+XINV1P outb outa vdd vdd pfet_03v3 L=0.36u W=0.22u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBUF2 outb outa bst vdd pfet_03v3 L=0.36u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
+XINV2N outc outb vss vss nfet_03v3 L=0.36u W=0.22u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBUF3 outc outb vss vss nfet_03v3 L=0.36u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
+XINV2P outc outb vdd vdd pfet_03v3 L=0.36u W=2u nf=2 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBUF4 outc outb vdd vdd pfet_03v3 L=0.36u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
+XINV3N dout outc vss vss nfet_03v3 L=0.36u W=1.5u nf=3 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBUF5 dout outc vss vss nfet_03v3 L=0.36u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
-+ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBUF6 dout outc vdd vdd pfet_03v3 L=0.36u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
+XINV3P dout outc vdd vdd pfet_03v3 L=0.36u W=0.22u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
 XREFP ibias ibias vdd vdd pfet_03v3 L=0.28u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1

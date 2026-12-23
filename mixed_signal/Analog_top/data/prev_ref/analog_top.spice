@@ -1,12 +1,14 @@
-* analog_top (v7, mixed_signal/Analog_top) -- the analog macro of the 8-bit
+* analog_top (mixed_signal/Analog_top) -- the analog macro of the 8-bit
 * true bottom-plate single-slope ADC: four sampling/conversion cells on one
 * shared ramp (ramp_simple: 73 unit MIMs + reset, fed by the I/C current
 * source ic_source; ADR 0025 / 0026), bias_gen_s, vrlo_ref (7/55 AVDD), one
 * midref_div and ONE midref_buf whose output vref is both the S2 level and
-* every comparator's inp (midrail_ref, ADR 0021). Every analog block is inside,
-* and the sampling sequencer sample_seq (v7, ADR 0027; shift register + one
+* every comparator's inn (midrail_ref, ADR 0021). Every analog block is inside,
+* and the sampling sequencer sample_seq (ADR 0027; shift register + one
 * non-overlapping clock generator per cell since ADR 0029): the twelve switch
-* controls are made inside from the count clock and acq.
+* controls are made inside from the count clock and acq. The comparator
+* is ../comparator (the sized core + one output inverter), the
+* floating plate on its inp, vref on its inn; dout falls at the decision.
 *
 * GENERATED from analog_top.sch by schematic.sh (xschem, hierarchical: every
 * block down to transistors, as drawn). DO NOT HAND-EDIT. Change the drawings
@@ -17,21 +19,21 @@
 *
 * Subcircuits: analog_top, atop_cell, comparator_d (comparator + its pbias
 * diode, flat), ramp_simple, ic_source, sample_seq, seq_dly, seq_clkgen,
-* bias_gen_s (bias_gen - XOB/ivbl + XOL -> ivrlo), vrlo_ref, midref_div,
+* bias_gen_s (bias_gen - XOB/ivref2 + XOL -> ivrlo), vrlo_ref, midref_div,
 * midref_buf, latch, sw_s0, sw_s1, sw_s2. ic_source's phase generator and
 * sample_seq are standard cells (not defined here).
 * comparator_d and sw_s0/1/2 carry
 * drawn S/D junction geometry (the PDK MOS symbols' ad/as/pd/ps/nrd/nrs; the
 * switches' from their deck), bias_gen_s its deck's. latch is one
 * standard cell, gf180mcu_as_sc_mcu7t3v3__dfxtn_2 (not defined here).
-* Plates: bot = MIM terminal 1, S2 to vref, comparator inn (floats during the
+* Plates: bot = MIM terminal 1, S2 to vref, comparator inp (floats during the
 * conversion); top = MIM terminal 2, S0 from vfe, S1 from vramp.
 * No plate leak resistor: a bench that needs a DC path on the floating plate
 * adds it itself (tb_analog_top.spice: .options rshunt=1e15).
 * No model or parameter card and no parameter reference: the including deck
 * carries the PDK models (typical / res_typical / mimcap_typical) and the
 * standard-cell library gf180mcu_as_sc_mcu7t3v3.spice (make pdk-libs;
-* /foss/pdk_libs). Against v6 (data/v6_ref/analog_top.spice): check_equiv.py.
+* /foss/pdk_libs). Against the previous record (data/prev_ref/analog_top.spice): check_equiv.py.
 *
 ** sch_path: /foss/designs/mixed_signal/Analog_top/analog_top.sch
 .subckt analog_top vin ramp_rst cnt_clk acq q0 q1 q2 q3 avdd avss dvdd dvss
@@ -50,10 +52,10 @@ XVREF vref vmid ivref avdd_ref avss midref_buf
 XVRLO vrlo ivrlo avdd_vrlo avss vrlo_ref
 XIC vramp pbias_r cnt_clk avdd_ramp dvdd avss dvss ic_source
 XRAMP vramp ramp_rst vrlo avss ramp_simple
-XC0 vin vramp s0_0 s1_0 s2_0 vref vref pbias0 q0 cnt_clk avdd_c0 avss dvdd dvss atop_cell
-XC1 vin vramp s0_1 s1_1 s2_1 vref vref pbias1 q1 cnt_clk avdd_c1 avss dvdd dvss atop_cell
-XC2 vin vramp s0_2 s1_2 s2_2 vref vref pbias2 q2 cnt_clk avdd_c2 avss dvdd dvss atop_cell
-XC3 vin vramp s0_3 s1_3 s2_3 vref vref pbias3 q3 cnt_clk avdd_c3 avss dvdd dvss atop_cell
+XC0 vin vramp s0_0 s1_0 s2_0 vref pbias0 q0 cnt_clk avdd_c0 avss dvdd dvss atop_cell
+XC1 vin vramp s0_1 s1_1 s2_1 vref pbias1 q1 cnt_clk avdd_c1 avss dvdd dvss atop_cell
+XC2 vin vramp s0_2 s1_2 s2_2 vref pbias2 q2 cnt_clk avdd_c2 avss dvdd dvss atop_cell
+XC3 vin vramp s0_3 s1_3 s2_3 vref pbias3 q3 cnt_clk avdd_c3 avss dvdd dvss atop_cell
 XSEQ acq cnt_clk s2_0 s2_1 s2_2 s2_3 s0_0 s0_1 s0_2 s0_3 s1_0 s1_1 s1_2 s1_3 dvdd dvss sample_seq
 .ends
 
@@ -302,11 +304,11 @@ XCR vramp vss cap_mim_2f0_m4m5_noshield c_width=5.000u c_length=5.000u m=73
 .ends
 
 
-* expanding   symbol:  atop_cell.sym # of pins=14
+* expanding   symbol:  atop_cell.sym # of pins=13
 ** sym_path: /foss/designs/mixed_signal/Analog_top/atop_cell.sym
 ** sch_path: /foss/designs/mixed_signal/Analog_top/atop_cell.sch
-.subckt atop_cell vfe vramp s0 s1 s2 vref vbl ibias q clk vdd vss dvdd dvss
-*.PININFO vfe:I vramp:I s0:I s1:I s2:I vref:I vbl:I ibias:I q:O clk:I vdd:B vss:B dvdd:B dvss:B
+.subckt atop_cell vfe vramp s0 s1 s2 vref ibias q clk vdd vss dvdd dvss
+*.PININFO vfe:I vramp:I s0:I s1:I s2:I vref:I ibias:I q:O clk:I vdd:B vss:B dvdd:B dvss:B
 XI0P s0b s0 vdd vdd pfet_03v3 L=0.28u W=0.88u nf=1
 XI0N s0b s0 vss vss nfet_03v3 L=0.28u W=0.44u nf=1
 XI1P s1b s1 vdd vdd pfet_03v3 L=0.28u W=0.88u nf=1
@@ -317,7 +319,7 @@ XS2 vref bot s2 s2b vdd vss sw_s2
 XS0 vfe top s0 s0b vdd vss sw_s0
 XS1 vramp top s1 s1b vdd vss sw_s1
 XCS bot top cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
-XCMP vbl bot ibias dout vdd vss comparator_d
+XCMP bot vref ibias dout vdd vss comparator_d
 XFF dout clk q dvdd dvss latch
 .ends
 
@@ -372,8 +374,6 @@ XP b ctlb a vdd pfet_03v3 L=0.28u W=1.00u nf=1 m=1 ad=0.4400p as=0.4400p pd=2.88
 ** sch_path: /foss/designs/mixed_signal/Analog_top/comparator_d.sch
 .subckt comparator_d inp inn ibias dout vdd vss
 *.PININFO vdd:B vss:B ibias:I inp:I inn:I dout:O
-XTAIL tail ibias vdd vdd pfet_03v3 L=0.28u W=11u nf=11 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
-+ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
 XINP left inp tail vdd pfet_03v3 L=0.32u W=12u nf=12 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
 XINN outa inn tail vdd pfet_03v3 L=0.32u W=12u nf=12 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
@@ -382,15 +382,21 @@ XLOADD left left vss vss nfet_03v3 L=0.36u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf 
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
 XLOADM outa left vss vss nfet_03v3 L=0.36u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBST bst ibias vdd vdd pfet_03v3 L=0.28u W=5u nf=5 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
+XTAIL tail ibias vdd vdd pfet_03v3 L=0.28u W=11u nf=11 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBUF2 outb outa bst vdd pfet_03v3 L=0.36u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
+XBST bst ibias vdd vdd pfet_03v3 L=0.28u W=5u nf=5 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
 XBUF1 outb outa vss vss nfet_03v3 L=0.36u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBUF4 dout outb vdd vdd pfet_03v3 L=0.36u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
+XBUF2 outb outa bst vdd pfet_03v3 L=0.36u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
-XBUF3 dout outb vss vss nfet_03v3 L=0.36u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
+XBUF3 outc outb vss vss nfet_03v3 L=0.36u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XBUF4 outc outb vdd vdd pfet_03v3 L=0.36u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XBUF5 dout outc vss vss nfet_03v3 L=0.36u W=0.5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
+XBUF6 dout outc vdd vdd pfet_03v3 L=0.36u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1
 XREFP ibias ibias vdd vdd pfet_03v3 L=0.28u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1 par=1

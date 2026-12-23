@@ -1,0 +1,66 @@
+group,path,length_um,r_ohm,layers
+s-control,s0_0,25.89,4.81,Metal2+Metal3
+s-control,s1_0,31.25,5.77,Metal2+Metal3
+s-control,s2_0,19.25,3.61,Metal2+Metal3
+dout,dout_0,8.52,2.02,Metal3
+bot,bot_0,10.74,1.06,Metal3
+vin,vin cell 0,21.42,2.61,Metal2+Metal3
+vramp,vramp stub cell 0,19.50,3.99,Metal2
+vref,vref cell 0 S2,102.42,3.73,Metal2+Metal3
+vref,vref cell 0 inn,78.83,2.68,Metal2+Metal3
+s-control,s0_1,25.89,4.81,Metal2+Metal3
+s-control,s1_1,31.25,5.77,Metal2+Metal3
+s-control,s2_1,19.25,3.61,Metal2+Metal3
+dout,dout_1,8.52,2.02,Metal3
+bot,bot_1,10.74,1.06,Metal3
+vin,vin cell 1,62.42,4.46,Metal2+Metal3
+vramp,vramp stub cell 1,19.50,3.99,Metal2
+vref,vref cell 1 S2,61.42,2.28,Metal2+Metal3
+vref,vref cell 1 inn,37.83,1.23,Metal2+Metal3
+s-control,s0_2,25.89,4.81,Metal2+Metal3
+s-control,s1_2,31.25,5.77,Metal2+Metal3
+s-control,s2_2,19.25,3.61,Metal2+Metal3
+dout,dout_2,8.52,2.02,Metal3
+bot,bot_2,10.74,1.06,Metal3
+vin,vin cell 2,103.42,6.30,Metal2+Metal3
+vramp,vramp stub cell 2,19.50,3.99,Metal2
+vref,vref cell 2 S2,43.98,1.76,Metal2+Metal3
+vref,vref cell 2 inn,56.19,1.78,Metal2+Metal3
+s-control,s0_3,25.89,4.81,Metal2+Metal3
+s-control,s1_3,31.25,5.77,Metal2+Metal3
+s-control,s2_3,19.25,3.61,Metal2+Metal3
+dout,dout_3,8.52,2.02,Metal3
+bot,bot_3,10.74,1.06,Metal3
+vin,vin cell 3,144.42,8.15,Metal2+Metal3
+vramp,vramp stub cell 3,19.50,3.99,Metal2
+vref,vref cell 3 S2,84.98,3.20,Metal2+Metal3
+vref,vref cell 3 inn,97.19,3.23,Metal2+Metal3
+vin,vin pin to the track,60.66,2.73,Metal2+Metal3
+vramp,vramp trunk centre to cell 0,82.60,6.88,Metal2+Metal3
+vramp,vramp trunk centre to cell 1,41.60,5.03,Metal2+Metal3
+vramp,vramp trunk centre to cell 2,41.60,5.03,Metal2+Metal3
+vramp,vramp trunk centre to cell 3,82.60,6.88,Metal2+Metal3
+bias,pbias0,192.80,33.61,Metal2+Metal3
+bias,pbias1,153.70,27.75,Metal2+Metal3
+bias,pbias2,114.60,21.89,Metal2+Metal3
+bias,pbias3,130.02,24.21,Metal2+Metal3
+bias,pbias_r,147.25,26.86,Metal2+Metal3
+bias,ivref,130.66,25.56,Metal2+Metal3
+bias,ivrlo,203.35,39.28,Metal2+Metal3
+vramp,vramp ramp_simple to the trunk centre,100.98,9.09,Metal2+Metal3
+vramp,vramp ic_source.iout to the trunk centre,91.92,12.35,Metal2+Metal3
+vrlo,vrlo,47.00,4.23,Metal2+Metal3
+ramp_rst,ramp_rst,110.88,18.07,Metal2+Metal3+Metal4+Metal5
+supply,avdd ring to cell 0,29.28,0.89,Metal4+Metal5
+supply,avdd ring to cell 3,152.28,2.59,Metal4+Metal5
+supply,avdd ring to midref,142.10,3.43,Metal4+Metal5
+supply,avdd ring to ic_source,71.50,4.17,Metal4+Metal5
+supply,avdd ring to vrlo_ref,218.10,4.60,Metal4+Metal5
+supply,avdd ring to bias_gen_s,28.80,1.08,Metal4+Metal5
+supply,avss ring to cell 3,160.78,2.88,Metal4+Metal5
+clock,cnt_clk pin to ic_source.clk,217.68,46.80,Metal3+Metal4
+digital pin,acq,9.50,1.71,Metal2
+digital pin,q0,9.50,1.71,Metal2
+digital pin,q1,9.50,1.71,Metal2
+digital pin,q2,9.50,1.71,Metal2
+digital pin,q3,9.50,1.71,Metal2

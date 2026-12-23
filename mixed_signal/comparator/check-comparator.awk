@@ -1,9 +1,10 @@
 # Acceptance of comparator from bench.py's data/values_<phase>.txt
 # (name = value lines). One PASS:/FAIL: line per gate; exit 1 on any FAIL.
+# (Copied from ../comparator_bkp/comparator_12dev/check-comparator.awk; harness re-pointed, `faster` added.)
 #
 #   awk -v phases='verify lin bias' -f check-comparator.awk data/values_*.txt
 #
-# Gates (ADR 0015, on the sw variant; base and sw_noinv are reported):
+# Gates (ADR 0015, on the sw variant = comparator; base = the 12-device comparator, reported):
 #   delay     delay from the static trip <= 12.5 ns at 4.5 / 40.5 / 128.5 / 250.5 LSB, ideal bias
 #   spread    level spread of that delay <= 5 ns (0.1 count)
 #   armed     dout high at TR at every level
@@ -13,8 +14,9 @@
 #   mc        >= 90 % of the Monte Carlo samples cross
 #   lin       offset signal-independence: per mismatch sample, code offset moves
 #             <= 0.1 LSB across the four levels, every sample decided, at every cell
-#   harness   the base comparator on its record's grid reproduces
-#             runs/comparator/20261106T033213Z: c4 delay 10.5894 ns, within 0.02 ns
+#   harness   base (the 12-device comparator, ref/comparator_12dev.spice) reproduces its record
+#             runs/comparator/20261118T205951Z: c4 delay 13.4439 ns, within 0.02 ns
+#   faster    comparator's worst delay over the four levels < base's
 # Reported only: fall (waived, ADR 0015), sigma(Vos), power, bias requirement.
 function has(p) { return index(" " phases " ", " " p " ") > 0 }
 function num(k) { return (k in v) ? v[k] + 0 : "nan" }
@@ -52,15 +54,17 @@ END {
             sprintf("sw %.3f mV rms at the pins, 1 kHz .. own band (< 1.2 mV); base %.3f mV", num("sw_nz_own_vin") * 1e3, num("base_nz_own_vin") * 1e3))
         verdict("mc", ok("sw_mc_samples") && num("sw_mc_samples") >= 0.9 * num("sw_mc_n"),
             sprintf("sw %d of %d Monte Carlo samples crossed", num("sw_mc_samples"), num("sw_mc_n")))
-        verdict("harness", ok("base_oldc4_delay_dyn") && (num("base_oldc4_delay_dyn") - 10.5894e-9) ^ 2 <= (0.02e-9) ^ 2,
-            sprintf("base on its record's grid: c4 delay %.4f ns vs 10.5894 ns (runs/comparator/20261106T033213Z)", num("base_oldc4_delay_dyn") * 1e9))
-        printf "REPORT: side by side at typical, ideal bias (sw / base / sw_noinv): delay from the static trip %.2f / %.2f / %.2f ns; latency from the ideal ramp crossing %.2f / %.2f / %.2f ns; dout edge 10-90 %% %.2f / %.2f / %.2f ns (fall waived, ADR 0015); power %.1f / %.1f / %.1f uW; alpha at the trip %.3f / %.3f / %.3f; at the macro bias 3.25 uA %.2f / %.2f / %.2f ns\n", \
-            num("sw_delay_max") * 1e9, num("base_delay_max") * 1e9, num("sw_noinv_delay_max") * 1e9, \
-            num("sw_latency_ns_mean"), num("base_latency_ns_mean"), num("sw_noinv_latency_ns_mean"), \
-            num("sw_edge_max") * 1e9, num("base_edge_max") * 1e9, num("sw_noinv_edge_max") * 1e9, \
-            num("sw_p_avg_max") * 1e6, num("base_p_avg_max") * 1e6, num("sw_noinv_p_avg_max") * 1e6, \
-            num("sw_alpha_trip_mean"), num("base_alpha_trip_mean"), num("sw_noinv_alpha_trip_mean"), \
-            num("sw_mac_delay_dyn") * 1e9, num("base_mac_delay_dyn") * 1e9, num("sw_noinv_mac_delay_dyn") * 1e9
+        verdict("harness", ok("base_c4_delay_dyn") && (num("base_c4_delay_dyn") - num("base_record_c4_delay_dyn")) ^ 2 <= (0.02e-9) ^ 2,
+            sprintf("base (the 12-device comparator, ref/) through this bench: c4 delay %.4f ns vs %.4f ns of its record runs/comparator/20261118T205951Z (within 0.02 ns)", num("base_c4_delay_dyn") * 1e9, num("base_record_c4_delay_dyn") * 1e9))
+        verdict("faster", ok("sw_delay_max") && ok("base_delay_max") && num("sw_delay_max") < num("base_delay_max"),
+            sprintf("comparator worst delay %.2f ns < the 12-device comparator's %.2f ns (the purpose of the redesign)", num("sw_delay_max") * 1e9, num("base_delay_max") * 1e9))
+        printf "REPORT: side by side at typical, ideal bias (comparator / comparator): delay from the static trip %.2f / %.2f ns; latency from the ideal ramp crossing %.2f / %.2f ns; dout edge 10-90 %% %.2f / %.2f ns (fall waived, ADR 0015); power %.1f / %.1f uW; alpha at the trip %.3f / %.3f; at the macro bias 3.25 uA %.2f / %.2f ns\n", \
+            num("sw_delay_max") * 1e9, num("base_delay_max") * 1e9, \
+            num("sw_latency_ns_mean"), num("base_latency_ns_mean"), \
+            num("sw_edge_max") * 1e9, num("base_edge_max") * 1e9, \
+            num("sw_p_avg_max") * 1e6, num("base_p_avg_max") * 1e6, \
+            num("sw_alpha_trip_mean"), num("base_alpha_trip_mean"), \
+            num("sw_mac_delay_dyn") * 1e9, num("base_mac_delay_dyn") * 1e9
         printf "REPORT: sigma(Vos) at the pins sw %.2f mV (%.2f LSB at the ADC input) / base %.2f mV (%.2f LSB); not gated (ADR 0015)\n", \
             num("sw_mc_sigma_vos_v") * 1e3, num("sw_mc_sigma_in_lsb"), num("base_mc_sigma_vos_v") * 1e3, num("base_mc_sigma_in_lsb")
     }

@@ -1,0 +1,7 @@
+step,label,slope_err_pct,slope_dev_pct,inl_end_lsb,drop_tr_lsb,start_settle_k,vr_255_v,rec_ns
+1_pre,1. Schematic (Pre),0.2571,-0.0191,0.0005,0.2759,0,2.1349,425.97
+2_sd,2. + Drawn XRST S/D,0.253,-0.0232,0.0008,0.2765,0,2.1349,425.98
+3_dum,3. + Hard-off Dummies,0.2262,-0.05,0.0025,0.2765,0,2.1344,425.98
+4_magic,4. + Magic CC PEX (ideal I),-1.282,-1.5582,0.0024,0.2765,0,2.1086,427.98
+5_kpex,5. + kpex 2.5D CC (ideal I),-1.5581,-1.8343,0.0024,0.2765,0,2.1039,429.98
+6_copex,6. Full Co-PEX (IC+Ramp+VRLO),2.906,2.6298,0.0066,0.2894,0,2.1813,602.45

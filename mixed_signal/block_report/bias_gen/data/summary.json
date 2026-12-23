@@ -1,0 +1,198 @@
+{
+ "run": "runs/bias-gen/20261222T015024Z",
+ "n_checks": 45,
+ "n_pass": 45,
+ "n_fail": 0,
+ "fails": [],
+ "req_cells": 45,
+ "n_below_1": 0,
+ "n_below_need": 0,
+ "below_1": [],
+ "req_grid": [
+  0.8
+ ],
+ "cmp_fail": [],
+ "cmp_pmax": {
+  "value": 197.684,
+  "cell": "ff/85 \u00b0C/res_ff/3.6 V"
+ },
+ "metrics": {
+  "op_icmp_typ_ua": 3.2453,
+  "op_scale_cmp_typ": 1.6806,
+  "op_iramp_typ_ua": 3.2565,
+  "op_imr_typ_ua": 11.1651,
+  "op_scale_mr_typ": 0.9033,
+  "op_icore_typ_ua": 3.5772,
+  "op_isup_typ_ua": 45.567,
+  "op_own_power_typ_uw": 76.68,
+  "op_ic_span_lo": 0.7145,
+  "op_ic_span_hi": 1.5523,
+  "op_ir_span_lo": 0.7425,
+  "op_ir_span_hi": 1.6173,
+  "op_iv_span_lo": 0.6641,
+  "op_iv_span_hi": 1.3778,
+  "op_line_reg_pct_per_v": 14.17,
+  "op_bleed_max_na": 126.82,
+  "op_cmp_req_cells": 135,
+  "op_cmp_margin_min": 1.5009,
+  "opdev_xmn1_id_ua": 3.5772,
+  "opdev_xmn1_gmid": 21.852,
+  "opdev_xmn2_id_ua": 3.4156,
+  "opdev_xmn2_gmid": 25.156,
+  "opdev_xmp1_id_ua": 3.5769,
+  "opdev_xmp1_gmid": 18.754,
+  "opdev_xmp2_id_ua": 3.4213,
+  "opdev_xmp2_gmid": 18.868,
+  "opdev_xoc0_id_ua": 3.241,
+  "opdev_xoc0_gmid": 21.436,
+  "opdev_xoc1_id_ua": 3.241,
+  "opdev_xoc1_gmid": 21.436,
+  "opdev_xoc2_id_ua": 3.241,
+  "opdev_xoc2_gmid": 21.436,
+  "opdev_xoc3_id_ua": 3.241,
+  "opdev_xoc3_gmid": 21.436,
+  "opdev_xor_id_ua": 3.2512,
+  "opdev_xor_gmid": 21.425,
+  "opdev_xov_id_ua": 11.1651,
+  "opdev_xov_gmid": 18.775,
+  "opdev_xob_id_ua": 11.1651,
+  "opdev_xob_gmid": 18.775,
+  "opdev_icmp_ua": 3.2453,
+  "opdev_iramp_ua": 3.2565,
+  "opdev_ivref_ua": 11.1651,
+  "opdev_isup_ua": 45.567,
+  "opdev_r_strip_kohm": 4.0836,
+  "opdev_r_string_kohm": 20.4179,
+  "opdev_c_xcp_ff": 1016.35,
+  "opdev_c_xcn_ff": 1016.35,
+  "startup_worst_t90_us": 0.028,
+  "mc_sigma_cmp_pct": 4.742,
+  "mc_sigma_core_pct": 3.424,
+  "mc_sigma_cmp_local_pct": 2.323,
+  "mc_sigma_ramp_pct": 4.983,
+  "mc_sigma_midref_pct": 2.801,
+  "noise_ratio_10hz": 1.087,
+  "noise_ratio_1000hz": 1.303,
+  "noise_ratio_100000hz": 1.182,
+  "noise_ratio_1000000hz": 1.118,
+  "noise_line_new_uv": 22.815,
+  "noise_line_old_uv": 19.308,
+  "noise_ramp_bias_old_lsb": 0.0807,
+  "noise_ramp_bias_est_lsb": 0.0953,
+  "cmp_delay_worst_ns": 8.026,
+  "cmp_armed_min_over_vdd": 1.0,
+  "cmp_cells_no_trip": 0,
+  "cmp_power_max_uw": 197.68,
+  "cmp_fall_max_ns": 2.11,
+  "cmp_delay_typ_ns": 4.88,
+  "cmp_power_typ_uw": 101.66,
+  "xtalk_worst_lsb": 0.0,
+  "midref_hr_f_min_v": 0.0413,
+  "midref_kick_ts_worst_ns": 7.8,
+  "fp_fingers_per_row": 136,
+  "fp_dummies_p": 16,
+  "fp_dummies_n": 4,
+  "fp_row_length_um": 193.12,
+  "fp_footprint_um2": 2871.7,
+  "fp_centroid_worst_pitch": 0.0
+ },
+ "dev": {
+  "xmn1": {
+   "id_ua": 3.5772,
+   "gmid": 21.8521
+  },
+  "xmn2": {
+   "id_ua": 3.4156,
+   "gmid": 25.1563
+  },
+  "xmp1": {
+   "id_ua": 3.5769,
+   "gmid": 18.7535
+  },
+  "xmp2": {
+   "id_ua": 3.4213,
+   "gmid": 18.8684
+  },
+  "xoc0": {
+   "id_ua": 3.24097,
+   "gmid": 21.4358
+  },
+  "xoc1": {
+   "id_ua": 3.24097,
+   "gmid": 21.4358
+  },
+  "xoc2": {
+   "id_ua": 3.24097,
+   "gmid": 21.4358
+  },
+  "xoc3": {
+   "id_ua": 3.24097,
+   "gmid": 21.4358
+  },
+  "xor": {
+   "id_ua": 3.2512,
+   "gmid": 21.4255
+  },
+  "xov": {
+   "id_ua": 11.165099999999999,
+   "gmid": 18.7752
+  },
+  "xob": {
+   "id_ua": 11.165099999999999,
+   "gmid": 18.7752
+  },
+  "xsb1": {
+   "id_ua": 0.00018405,
+   "gmid": 26.5214
+  },
+  "xsb2": {
+   "id_ua": 0.000184848,
+   "gmid": 28.1527
+  },
+  "xsb3": {
+   "id_ua": 0.00018732099999999998,
+   "gmid": 29.4691
+  },
+  "xsb4": {
+   "id_ua": 0.000191711,
+   "gmid": 30.4065
+  },
+  "xsu4": {
+   "id_ua": 0.000194725,
+   "gmid": 18.3892
+  },
+  "xsu5": {
+   "id_ua": 2.15373e-08,
+   "gmid": 27.9
+  }
+ },
+ "passives": {
+  "XR1": 4083.57,
+  "XR_string": 20417.9,
+  "XCP": 1.01635e-12,
+  "XCN": 1.01635e-12,
+  "v_ns": 0.0697391,
+  "v_nb": 0.626437,
+  "v_pb": 2.51463,
+  "i_icmp": 3.24529e-06,
+  "i_iramp": 3.25653e-06,
+  "i_ivref": 1.11651e-05,
+  "i_vdd": 4.55667e-05
+ },
+ "worst_margin": {
+  "value": 1.5009127395132056,
+  "cell": "ss/0 C/res_ss/3 V"
+ },
+ "need_3sigma": 1.14226,
+ "worst_cmp_delay": {
+  "value": 8.026299999999999,
+  "cell": "ss/0 C/res_ss/3 V"
+ },
+ "ic_typ_ua": 3.24529,
+ "pelgrom_pct": 4.763495459268297,
+ "worst_hr": {
+  "value": 382.029,
+  "dev": "XMN1",
+  "cell": "ff/85 \u00b0C/res_ss/3 V"
+ }
+}

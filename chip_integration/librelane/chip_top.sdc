@@ -1,7 +1,7 @@
 # Timing constraints of the 1x0p5 chip. The shape follows the template's
 # librelane/chip_top.sdc; the clocks are the digital top's
 # (digital/asic_digital_top/physical/physical.sdc) moved to where they
-# enter the core on this chip.
+# enter the core on this chip. One clock: q[3:0] are sampled as data.
 current_design $::env(DESIGN_NAME)
 set_units -time ns
 
@@ -10,21 +10,15 @@ set_units -time ns
 create_clock -name conversion_clk -period $::env(CLOCK_PERIOD) \
     [get_pins {clk_pad/Y}]
 
-# The comparator edges clock the Gray capture registers inside the
-# digital macro (compare_high[3:0]). Two sources, selected by test_mode:
-# the analog macro's latched comparators q0..q3, and the ext_compare pad.
-# They never run together, and neither is related to the conversion
-# clock (physical.sdc: asynchronous groups).
-create_clock -name comparator_event -period $::env(CLOCK_PERIOD) \
+# The digital macro forwards the clock to the analog macro (cnt_clk, a
+# buffer inside the macro). The analog macro has no timing arcs, so its
+# latched outputs q0..q3 are given as inputs launched on the falling edge
+# (dfxtn_2, clock to q <= 1.49 ns over PVT, plus 3.5 ns for cnt_clk, the
+# macro's wiring and the extraction).
+set_input_delay -clock conversion_clk -clock_fall -max 5.0 \
     [get_pins {i_chip_core.u_analog/q0 i_chip_core.u_analog/q1 i_chip_core.u_analog/q2 i_chip_core.u_analog/q3}]
-create_clock -name comparator_test -period $::env(CLOCK_PERIOD) \
-    [get_pins {inputs\[3\].pad/Y}]
-set_clock_groups -asynchronous \
-    -group [get_clocks conversion_clk] \
-    -group [get_clocks {comparator_event comparator_test}]
-set_clock_groups -physically_exclusive \
-    -group [get_clocks comparator_event] \
-    -group [get_clocks comparator_test]
+set_input_delay -clock conversion_clk -clock_fall -min 0.0 \
+    [get_pins {i_chip_core.u_analog/q0 i_chip_core.u_analog/q1 i_chip_core.u_analog/q2 i_chip_core.u_analog/q3}]
 
 set conv [get_clocks conversion_clk]
 set input_delay_value [expr $::env(CLOCK_PERIOD) * $::env(IO_DELAY_CONSTRAINT) / 100]
@@ -45,7 +39,8 @@ set_false_path -from [get_ports {rst_n_PAD}]
 
 # start, shift_en, test_mode and the board-driven sampling/test controls
 # (bidir[26:15]) are conversion-clock inputs. input_PAD[3] is
-# ext_compare, a clock source, and gets no input delay.
+# ext_compare, asynchronous, into a synchronizer.
+set_false_path -from [get_ports {input_PAD[3]}]
 set clk_core_input_ports [get_ports {input_PAD[0] input_PAD[1] input_PAD[2] bidir_PAD[15] bidir_PAD[16] bidir_PAD[17] bidir_PAD[18] bidir_PAD[19] bidir_PAD[20] bidir_PAD[21] bidir_PAD[22] bidir_PAD[23] bidir_PAD[24] bidir_PAD[25] bidir_PAD[26]}]
 set_input_delay -min 0 -clock $conv $clk_core_input_ports
 set_input_delay -max $input_delay_value -clock $conv $clk_core_input_ports

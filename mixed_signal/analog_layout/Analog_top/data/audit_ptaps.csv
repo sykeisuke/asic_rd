@@ -1,0 +1,20 @@
+p_region,block,ptap_regions,ptap_contacts,tap_nets:contacts,metal_nets_on_taps,nmos_fingers,max_nmos_to_tap_um
+substrate,bias,4,552,avss:552,1,164,0.6
+substrate,cmp0,1,66,avss:66,1,12,1.4
+substrate,cmp1,1,66,avss:66,1,12,1.4
+substrate,cmp2,1,66,avss:66,1,12,1.4
+substrate,cmp3,1,66,avss:66,1,12,1.4
+substrate,dig,1,858,avss:858,1,0,0.0
+substrate,ic,6,974,avss:974,1,150,2.55
+substrate,midref,4,323,avss:323,1,66,1.85
+substrate,ramp,1,42,avss:42,1,3,1.2
+substrate,sw0,1,21,avss:21,1,6,3.95
+substrate,sw1,1,21,avss:21,1,6,3.95
+substrate,sw2,1,21,avss:21,1,6,3.95
+substrate,sw3,1,21,avss:21,1,6,3.95
+substrate,vrlo,4,544,avss:544,1,40,0.6
+LVPWELL 0,dig,16,32,dvss:32,1,132,9.095
+LVPWELL 1,dig,20,40,dvss:40,1,256,9.34
+LVPWELL 2,dig,16,32,dvss:32,1,116,8.78
+LVPWELL 3,ic,2,4,dvss:4,1,10,5.34
+LVPWELL 4,ic,4,8,dvss:8,1,8,3.9

@@ -135,15 +135,9 @@ L=0.28u
 W=1u
 nf=1
 m=1
-ad=1.8e-13
-pd=2.36e-06
-as=1.8e-13
-ps=2.36e-06
-nrd=0.18
-nrs=0.18
 model=pfet_03v3
 spiceprefix=""
-format="@name @pinlist @model L=@L W=@W nf=@nf m=@m ad=@ad pd=@pd as=@as ps=@ps nrd=@nrd nrs=@nrs"}
+format="@name @pinlist @model L=@L W=@W nf=@nf m=@m"}
 C {devices/lab_pin.sym} 700 -830 0 0 {name=l19 sig_type=std_logic lab=pbias}
 C {devices/lab_pin.sym} 620 -900 0 0 {name=l20 sig_type=std_logic lab=pbias}
 C {devices/lab_pin.sym} 700 -970 0 0 {name=l21 sig_type=std_logic lab=vddb}
@@ -315,9 +309,9 @@ C {devices/code_shown.sym} 2200 -1200 0 0 {name=CTL only_toplevel=false value=".
 .param VDD=3.3
 .temp 27
 .param IREF=0
-.param VIN=0.737304688
-.param VR_LO=0.5
-.param LSB=0.005859375
+.param VIN=0.691415326
+.param VR_LO=0.42
+.param LSB=0.006701613
 .param TCOUNT=50n
 .param SLOPE='LSB/TCOUNT'
 .param TS=300n
@@ -332,13 +326,13 @@ C {devices/code_shown.sym} 2200 -1200 0 0 {name=CTL only_toplevel=false value=".
 .options savecurrents reltol=1e-4 gmin=1e-15
 .control
 set num_threads=1
-* static trip (tb_sel_dc): inp swept through inn = VREF
+* static trip (tb_dc): inp swept through inn = VREF
 dc VDC 1.6 1.7 25u
 meas dc vtrip when v(doutdc)=1.65 fall=1
 let vtr6 = floor(vtrip * 1e6 + 0.5) / 1e6
 set numdgt=10
 set vtrip_s = $&vtr6
-* charge path (tb_sel), plateau level: delay from the trip crossing
+* charge path (tb_tran), plateau level: delay from the trip crossing
 set wr_singlescale
 tran 0.25n 2.825e-06 0 0.5n
 let half = $&cs_vdd / 2

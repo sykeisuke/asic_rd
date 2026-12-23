@@ -1,0 +1,47 @@
+{
+ "counts": [
+  34,
+  9
+ ],
+ "fails": [
+  "FAIL: VACASK run work/g_cmp_c240/s3 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s1 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s2 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s3 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s0 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: c240: no runs with ramp alone noisy",
+  "FAIL: c240: no group breakdown",
+  "FAIL: reltol: c240 sigma at 2e-7 / 1e-6 x1.411 (tol 0.308)",
+  "FAIL: cell_trannoise: 2 of 28 checks failed"
+ ],
+ "share": 0.25,
+ "c16": {
+  "sigma": 0.0551863,
+  "ci": 0.00318962,
+  "conv": 576,
+  "groups": {
+   "sw": 0.0484956,
+   "cmp": 0.0303909,
+   "ramp": 0.00491796,
+   "ff": 0.00181159
+  }
+ },
+ "c240": {
+  "sigma": 0.0495482,
+  "ci": 0.00496881,
+  "conv": 192,
+  "groups": {
+   "sw": 0.0409312,
+   "cmp": 0.0349395,
+   "ramp": null,
+   "ff": 2.78783e-05
+  }
+ },
+ "tol_ratio": 1.41121,
+ "tol_tol": 0.308202,
+ "tol_conv": 64,
+ "tol_dmean": -0.00194204,
+ "band_ratio": 1.13094,
+ "wall_h": 4.884444444444444,
+ "pex_run_has_metrics": false
+}

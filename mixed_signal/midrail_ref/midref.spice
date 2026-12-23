@@ -5,8 +5,12 @@
 * midref_v2's, device for device (../midrail_ref_bkp/midrail_ref_v2/midref_v2.spice, ADR 0016);
 * only the second buffer and its bias current are gone.
 * Bias: an IDEAL current into port ib (one NMOS diode finger, XMBN), i_f 12.36 uA.
-*   area 441 um2 (MOS 102.8, poly 182, MIM 156.5: the whole divider and tap cap count;
+*   area 447 um2 (MOS 102.8, poly 182, MIM 161.9: the whole divider and tap cap count;
 *   midref_v2 with two buffers: 680 um2) [P, ../midrail_ref_bkp/midrail_ref_v2 README area rules]
+* XCT is 5 um square = 25 um2, the MIM minimum area [P: MIMTM.8a], the same unit MIM as the
+*   hold capacitor (54.52 fF). 2026-12-16: back-annotated from the layout
+*   (../analog_layout/midrail_ref); the ADR 0016 search value was 4.423 um (19.6 um2, 43.15 fF),
+*   not drawable. Every other device is the search's, unchanged.
 *   power 260.3 uW at typical/27 C/3.3 V, divider + buffer + ideal ib (midref_v2: 494 uW for two
 *   buffers on one divider) [M, runs/midref-v3]
 * Ports: midref_div (vin vdd vss); midref_buf (out vin ib vdd vss); midref (out ib vdd vss).
@@ -15,7 +19,7 @@
 .subckt midref_div vin vdd vss
 XRT vdd vin vss ppolyf_u_3k r_width=1u r_length=64.98u
 XRB vin vss vss ppolyf_u_3k r_width=1u r_length=64.98u
-XCT vin vss cap_mim_2f0_m4m5_noshield c_width=4.423u c_length=4.423u
+XCT vin vss cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
 .ends midref_div
 
 .subckt midref_buf out vin ib vdd vss

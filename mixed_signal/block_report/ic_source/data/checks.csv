@@ -1,0 +1,20 @@
+verdict,text,metric,value,op,limit
+PASS,R1 [A] current vs C_UNIT x V_REF x F_CLK at typical (%),nom_i_err_pct,0.9349,<=,1.5
+PASS,R1 [A] the regulated node vs V_REF (mV),nom_va_err_mv,0.718,<=,2
+PASS,R2 [A] tracking: current error change at the MIM corners (%),op_mim_track_err_pct,0.1673,<=,1
+PASS,"R3 [C] output resistance at the ramp node over its span (0.420..2.156 V, ADR 0025; Gohm)",op_rout_gohm,124,>=,2
+PASS,"R8 [A] headroom of every loop and pass device with the ramp at its top, typical + ss/85/3.0, ff/85/3.0, ff/0/3.6 (mV)",op_hr_top_min_mv,112.6,>=,0
+PASS,R4 [C] 20 MHz ripple at the ramp node (LSB),op_ripple_ramp_lsb,0.006285,<=,0.05
+PASS,"R7 [U] settled within 1 % from a cold supply, typical (us)",nom_t_start_us,24.3,<=,60
+PASS,"R8 [A] headroom V_DS - Vdsat of every loop and pass device, typical (mV)",nom_hr_min_mv,311.1,>=,0
+PASS,"R9 [A] current per clock duty, 45..55 % (% per %)",op_duty_sens_pct_per_pct,0.1551,<=,0.2
+PASS,R10 [A] ratiometric: current error change at AVDD 3.0 / 3.6 V (%),op_vdd_dev_pct,0.01483,<=,0.5
+PASS,R12 [A] power AVDD + DVDD incl. the bias diode and the phase generator (uW),op_p_total_uw,50.2,<=,80
+PASS,R6 [A] loop phase margin (deg),loop_pm_deg,67.01,>=,60
+PASS,R6 [A] loop phase margin (deg),loopff_pm_deg,62.26,>=,60
+PASS,R6 [A] loop phase margin (deg),loophi_pm_deg,67.01,>=,60
+PASS,R6 [A] loop phase margin (deg),loopss_pm_deg,71.16,>=,60
+PASS,R5 [C] current noise through the ramp's 13.8 us kernel at code 255 (LSB),noise_noise_code255_lsb,0.02178,<=,0.11
+PASS,"R7 [U] every mismatch draw settled within the limit, before its 65-70 us window (us)",mc_t_start_max_us,49.35,<=,60
+PASS,R13 [A] mismatch: 3 sigma of the current (%),mc_i_3sigma_pct,1.433,<=,2
+PASS,"R3 (ramp) [A] slowest current: mismatch 3 sigma + PVT below the mean + a 2 % clock duty error, inside the ramp's 2.0 % allocation (ADR 0025, %)",slow_total_pct,1.956,<=,2

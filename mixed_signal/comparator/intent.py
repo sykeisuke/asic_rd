@@ -1,61 +1,58 @@
 """intent.py -- the design currents of comparator: the ONE source for every
-current written on its drawings (comparator.sch, tb_*.sch, and any copy a
-macro generator makes of comparator.sch).
+current written on its drawings (comparator.sch, tb_*.sch).
 
-comparator is comparator_core's ten sized devices plus one inverter
-(XBUF5 / XBUF6, copies of XBUF3 / XBUF4). The ten devices carry the same
-currents as there, so their allocation is intent_core.py's, read
-at run time (never copied):
+comparator = the PMOS 5T OTA of ../comparator_bkp/comparator_12dev's sized core (record f003) + three
+plain skewed inverters (size.py). The OTA's currents are that record's [M]
+(../comparator_bkp/comparator_12dev/data/sizing.json: I_B 1.93077 uA into one tail finger -> tail
+19.73 uA, each pair / load branch 9.86 uA), copied here as numbers:
 
-- sized at I_B = 1.93 uA into one tail finger: tail 20 uA, each pair / load
-  branch 9.9 uA, starve 9.6 uA;
-- in Analog_top bias_gen feeds 3.25 uA (1.68 x I_B, ADR 0017): every branch
-  scales with it (tail 33, pair 16.5, starve 16 uA).
+- at I_B = 1.93 uA: tail 20 uA, each branch 9.9 uA;
+- in Analog_top bias_gen feeds 3.25 uA (1.683 x I_B, ADR 0017): tail 33,
+  each branch 16.5 uA.
 
-The two output inverters were not sized for a current. Their crowbar while
-the cell tracks (plate = VREF: inp = inn) is drawn as ngspice gives it on the
-drawing (intent_op.py, typical, 27 C): XBUF4 is the base's output inverter in
-the same state, XBUF6 the added one. TOL is only a sanity bound that catches a
+The inverters were not sized for a current; their crowbar while the cell
+tracks (plate = VREF: inp = inn, outa parked at the OTA's balance level, which
+is INV1's trip by design) is drawn as ngspice gives it on the drawing
+(intent_op.py, typical, 27 C, data/intent_op.json), marked * (only while
+tracking; ~0 once dout has settled). TOL is only a sanity bound that catches a
 marker no longer describing the circuit.
-
-For a generator that copies comparator.sch onto a macro sheet (as
-../Analog_top/analog_top_sch.py copies this folder's comparator.sch):
-  MARKER_XY   where each device current is written (find them by position)
-  HEADINGS    the section headings (the whitelist of text to keep)
-  NOTES       the two net notes next to inp / inn (keep or drop)
-  NC_PORTS    the ipin labels of the not-connected ports (drop them)
-  TITLE_XY, LAYOUT_XY  the title and the layout line (replace / drop)
 """
-import importlib.util
-from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-_spec = importlib.util.spec_from_file_location("cmp_base_intent", HERE / "intent_core.py")
-BASE = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(BASE)
+I_B_UA = 1.93077                 # [M] ../comparator_bkp/comparator_12dev/data/sizing.json i_f: the benches' ideal bias
+MACRO_I_B_UA = 3.25              # [C] bias_gen's comparator output (spec s.4, ADR 0017)
+K_MACRO = MACRO_I_B_UA / I_B_UA  # 1.683
+TOL = 0.20                       # sanity bound |ngspice / design - 1| (intent_op.py)
 
-I_B_UA = BASE.I_B_UA                    # 1.93 uA: the benches' ideal bias (one tail finger)
-MACRO_I_B_UA = BASE.MACRO_I_B_UA        # 3.25 uA in Analog_top
-K_MACRO = BASE.K_MACRO
-TOL = BASE.TOL                          # sanity bound |ngspice / design - 1| (intent_op.py)
+I_TAIL_UA = 19.7298              # [M] f003 i_tail
+I_BRANCH_UA = I_TAIL_UA / 2.0
+
+
+def _r2(x):
+    """two significant figures, as drawn"""
+    return float("%.2g" % x)
+
+
+SIZED = ("xtail", "xinp", "xinn", "xloadd", "xloadm")
+INTENT_UA = {"xtail": _r2(I_TAIL_UA), **{d: _r2(I_BRANCH_UA) for d in SIZED[1:]}}
+MACRO_UA = {"xtail": _r2(I_TAIL_UA * K_MACRO), **{d: _r2(I_TAIL_UA * K_MACRO) / 2 for d in SIZED[1:]}}
 
 # ngspice on the drawing at inp = inn = VDD/2 (intent_op.py, data/intent_op.json),
-# two significant figures; the crowbar of the two output inverters while tracking
-XBUF_IB_UA = {"xbuf4": 5.3, "xbuf6": 0.0}       # at I_B 1.93 uA
-XBUF_MACRO_UA = {"xbuf4": 37, "xbuf6": 0.0}     # at 3.25 uA
-
-SIZED = BASE.SIZED                      # from the sizing record, data/sizing.json
-INTENT_UA = {**{d: BASE.INTENT_UA[d] for d in SIZED}, **XBUF_IB_UA}
-MACRO_UA = {**{d: BASE.MACRO_UA[d] for d in SIZED}, **XBUF_MACRO_UA}
-TRACKING_ONLY = ("xbst", "xbuf4", "xbuf6")      # ~0 uA once dout has settled (converting)
+# two significant figures: the inverters' crowbar while tracking
+# (runs/comp-swap-schematic/20261121T193247Z: at I_B INV1 23.09, INV2 30.50, INV3 0.002 uA;
+# at 3.25 uA INV1 23.17, INV2 0.000, INV3 0.000 uA -- at exact balance the chain parks near
+# INV1's trip, so which later stage also conducts depends on the bias)
+INV_IB_UA = {"xinv1n": 23.0, "xinv2p": 31.0, "xinv3n": 0.0}    # at I_B 1.93 uA
+INV_MACRO_UA = {"xinv1n": 23.0, "xinv2p": 0.0, "xinv3n": 0.0}  # at 3.25 uA
+INTENT_UA.update(INV_IB_UA)
+MACRO_UA.update(INV_MACRO_UA)
+TRACKING_ONLY = ("xinv1n", "xinv2p", "xinv3n")
 CONVERTING_UA = MACRO_I_B_UA + MACRO_UA["xtail"]   # diode + tail: the static current while converting
 
-# where comparator_sch.py writes each device's marker (the base's positions,
-# plus XBUF6 on the added inverter); a device with no marker is drawn without one
-MARKER_XY = {"xtail": (235, -850), "xbst": (615, -850), "xinp": (130, -630),
-             "xinn": (625, -722), "xloadd": (150, -452), "xloadm": (600, -452),
-             "xbuf4": (1100, -760), "xbuf6": (1320, -760)}
-HEADINGS = ("PMOS 5T OTA", "starved inverter", "output inverters")
+# where comparator_sch.py writes each device's marker; a device with no marker is drawn without one
+MARKER_XY = {"xtail": (235, -850), "xinp": (130, -630), "xinn": (625, -722),
+             "xloadd": (150, -452), "xloadm": (600, -452),
+             "xinv1n": (880, -470), "xinv2p": (1100, -760), "xinv3n": (1320, -470)}
+HEADINGS = ("PMOS 5T OTA", "INV1 strong N", "INV2 strong P", "INV3 strong N")
 NOTES = ("(plate VBOT)", "(VREF, VDD/2)")
 NC_PORTS = ("clk", "nbias")
 TITLE_XY = (160, -1000)

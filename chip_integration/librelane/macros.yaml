@@ -14,9 +14,8 @@
 # u_analog is the analog GDS of inputs/analog with the LEF, liberty and
 # black boxes that scripts/macros.py derives from its pin labels.
 #
-# Placement: mixed_signal/chip_floorplan/data/floorplan.json (analog at
-# 492.0, 1310.74; digital directly below at 492.0, 970.47), snapped to
-# the 0.56 um routing pitch so both macros' pins stay on track.
+# Placement: analog origin at 492.24, 1310.96 (260 x 198 um); digital
+# (239.44 x 257.36 um) directly below at 492.24, 970.48.
 MACROS:
   gf180mcu_ws_ip__qrcode_id:
     gds:

@@ -1,0 +1,110 @@
+
+==================== VARIANT: PRE ====================
+[pre] op DONE: typ err=+0.975 mV, worst=7.079 mV, P=36.76 uW, hr_XM5=+0.424 V
+[pre] opdev DONE: v(vrlo)=0.42097 V, v(tap)=0.42000 V, v(g)=0.6869 V
+[pre] tran DONE: err=7.079 mV, kick=0.1240 mV, rec=0.1410 mV, vr_pk=1.2444 V
+[pre] loop DONE: reset PM min=87.05 deg (typ 90.80), ramp PM min=60.59 deg (typ 66.72)
+[pre] ramp DONE: err=6.318 mV, kick=0.0030 mV, rec=0.0750 mV, vr_pk=1.2790 V
+[pre] noise DONE: tt=138.53 uV, ss85=140.27 uV, ff0=140.88 uV, PSR(1MHz)=0.0433
+[pre] mc DONE: sigma=4.592 mV (0.7836 LSB), mean=+0.330 mV, nom=+0.975 mV
+[pre] macro DONE: shift=-0.1515 LSB, spread=0.0011 LSB, kick=-0.0003 LSB, rep=0.0060 LSB
+[pre] wave DONE: vrlo(TR)=0.42086 V, dump peak=1.1579 V
+==> [PRE] 38/38 PASS (0 FAIL)
+  PASS: [pre] op: 45 of 45 PVT cells and 4 of 4 span points solved
+  PASS: [pre] op headroom XMT: worst +1.069 V at ss/0 C/3 V
+  PASS: [pre] op headroom XMK: worst +2.404 V at ss/85 C/3 V
+  PASS: [pre] op headroom XM1: worst +0.689 V at sf/0 C/3 V
+  PASS: [pre] op headroom XM2: worst +0.678 V at sf/85 C/3 V
+  PASS: [pre] op headroom XM5: worst +0.424 V at ff/85 C/3 V
+  PASS: [pre] op |vrlo - 7/55 AVDD| worst +7.079 mV at ss/85 C/3 V (bound 11.72 mV)
+  PASS: [pre] tran start: 49/49 <= 0.293 mV; worst 0.0000 mV (0.0000 LSB) at typical/0 C/3 V
+  PASS: [pre] tran kick: 49/49 <= 0.293 mV; worst 0.1240 mV (0.0212 LSB) at ss/85 C/3 V
+  PASS: [pre] tran rec: 49/49 <= 0.293 mV; worst 0.1410 mV (0.0241 LSB) at ss/85 C/3 V
+  PASS: [pre] tran rep: 49/49 <= 0.293 mV; worst 0.0640 mV (0.0109 LSB) at ss/85 C/3 V
+  PASS: [pre] tran err: 49/49 <= 11.719 mV; worst 7.0788 mV (1.2081 LSB) at ss/85 C/3 V
+  PASS: [pre] loop reset: PM >= 45 deg at 49/49 cells; worst 87.05 deg at ff/0 C/3.6 V
+  PASS: [pre] loop ramp: PM >= 45 deg at 49/49 cells; worst 60.59 deg at ff/0 C/3.6 V
+  PASS: [pre] ramp start: 3/3 <= 0.293 mV; worst 0.0000 mV (0.0000 LSB) at typical/27 C/3.3 V
+  PASS: [pre] ramp kick: 3/3 <= 0.293 mV; worst 0.0030 mV (0.0005 LSB) at ss/0 C/3 V
+  PASS: [pre] ramp rec: 3/3 <= 0.293 mV; worst 0.0750 mV (0.0128 LSB) at ss/0 C/3 V
+  PASS: [pre] ramp rep: 3/3 <= 0.293 mV; worst 0.0370 mV (0.0063 LSB) at ss/0 C/3 V
+  PASS: [pre] ramp err: 3/3 <= 11.719 mV; worst 6.3182 mV (1.0783 LSB) at ff/85 C/3.6 V
+  PASS: [pre] ramp vs forced rec at typical/27 C/3.3 V: diff 0.0060 mV (<= 0.293 mV)
+  PASS: [pre] ramp vs forced rep at typical/27 C/3.3 V: diff 0.0020 mV (<= 0.293 mV)
+  PASS: [pre] ramp vs forced rec at ss/0 C/3 V: diff 0.0200 mV (<= 0.293 mV)
+  PASS: [pre] ramp vs forced rep at ss/0 C/3 V: diff 0.0100 mV (<= 0.293 mV)
+  PASS: [pre] ramp vs forced rec at ff/85 C/3.6 V: diff 0.0040 mV (<= 0.293 mV)
+  PASS: [pre] ramp vs forced rep at ff/85 C/3.6 V: diff 0.0010 mV (<= 0.293 mV)
+  PASS: [pre] noise typical/27C/3.3V: 138.53 uV rms = 0.0236 LSB (<= 0.04)
+  PASS: [pre] noise ss/85C/3V: 140.27 uV rms = 0.0239 LSB (<= 0.04)
+  PASS: [pre] noise ff/0C/3.6V: 140.88 uV rms = 0.0240 LSB (<= 0.04)
+  PASS: [pre] mc: 200 of 200 draws solved
+  PASS: [pre] mc: draws 0-10 seed reproducibility
+  PASS: [pre] mc: nonzero mismatch spread
+  PASS: [pre] mc: sigma(vrlo) = 4.592 mV = 0.7836 LSB (<= 1.0 LSB)
+  PASS: [pre] macro pedestal spread 0.0011 LSB (<= 0.05), shift -0.1515 LSB
+  PASS: [pre] macro codes: ideal [17, 79, 157, 235], real [17, 79, 157, 235]
+  PASS: [pre] macro kick residual -0.0020 mV = -0.0003 LSB (<= 0.05 LSB)
+  PASS: [pre] macro S1 model conservative: block 0.0020 mV >= macro 0.0020 mV
+  PASS: [pre] macro two-record repeat diff max 0.0060 LSB (<= 0.05)
+  PASS: [pre] wave_nom: vrlo(TR)=0.42086 V, pk=1.1579 V
+
+==================== VARIANT: PEX ====================
+[pex] op DONE: typ err=+0.975 mV, worst=7.079 mV, P=36.76 uW, hr_XM5=+0.424 V
+[pex] opdev DONE: v(vrlo)=0.42097 V, v(tap)=0.42000 V, v(g)=0.6869 V, max dummy |Id|=0 pA
+[pex] tran DONE: err=7.079 mV, kick=0.1050 mV, rec=0.2770 mV, vr_pk=1.2454 V
+[pex] loop DONE: reset PM min=80.73 deg (typ 85.71), ramp PM min=52.62 deg (typ 59.40)
+[pex] ramp DONE: err=6.318 mV, kick=0.0070 mV, rec=0.1430 mV, vr_pk=1.2797 V
+[pex] noise DONE: tt=135.95 uV, ss85=138.01 uV, ff0=138.12 uV, PSR(1MHz)=0.0416
+[pex] mc DONE: sigma=4.593 mV (0.7838 LSB), mean=+0.328 mV, nom=+0.975 mV
+[pex] macro DONE: shift=-0.1483 LSB, spread=0.0013 LSB, kick=-0.0007 LSB, rep=0.0041 LSB
+[pex] wave DONE: vrlo(TR)=0.42084 V, dump peak=1.1599 V
+==> [PEX] 39/39 PASS (0 FAIL)
+  PASS: [pex] op: 45 of 45 PVT cells and 4 of 4 span points solved
+  PASS: [pex] op headroom XMT: worst +1.069 V at ss/0 C/3 V
+  PASS: [pex] op headroom XMK: worst +2.404 V at ss/85 C/3 V
+  PASS: [pex] op headroom XM1: worst +0.689 V at sf/0 C/3 V
+  PASS: [pex] op headroom XM2: worst +0.678 V at sf/85 C/3 V
+  PASS: [pex] op headroom XM5: worst +0.424 V at ff/85 C/3 V
+  PASS: [pex] op |vrlo - 7/55 AVDD| worst +7.079 mV at ss/85 C/3 V (bound 11.72 mV)
+  PASS: [pex] opdev dummies off: max |Id| = 0 pA (< 1 pA)
+  PASS: [pex] tran start: 49/49 <= 0.293 mV; worst 0.0010 mV (0.0002 LSB) at ss/27 C/3 V
+  PASS: [pex] tran kick: 49/49 <= 0.293 mV; worst 0.1050 mV (0.0179 LSB) at ss/85 C/3 V
+  PASS: [pex] tran rec: 49/49 <= 0.293 mV; worst 0.2770 mV (0.0473 LSB) at ss/85 C/3 V
+  PASS: [pex] tran rep: 49/49 <= 0.293 mV; worst 0.1260 mV (0.0215 LSB) at ss/85 C/3 V
+  PASS: [pex] tran err: 49/49 <= 11.719 mV; worst 7.0788 mV (1.2081 LSB) at ss/85 C/3 V
+  PASS: [pex] loop reset: PM >= 45 deg at 49/49 cells; worst 80.73 deg at ff/0 C/3.6 V
+  PASS: [pex] loop ramp: PM >= 45 deg at 49/49 cells; worst 52.62 deg at ff/0 C/3.6 V
+  PASS: [pex] ramp start: 3/3 <= 0.293 mV; worst 0.0000 mV (0.0000 LSB) at typical/27 C/3.3 V
+  PASS: [pex] ramp kick: 3/3 <= 0.293 mV; worst 0.0070 mV (0.0012 LSB) at typical/27 C/3.3 V
+  PASS: [pex] ramp rec: 3/3 <= 0.293 mV; worst 0.1430 mV (0.0244 LSB) at typical/27 C/3.3 V
+  PASS: [pex] ramp rep: 3/3 <= 0.293 mV; worst 0.0710 mV (0.0121 LSB) at ss/0 C/3 V
+  PASS: [pex] ramp err: 3/3 <= 11.719 mV; worst 6.3182 mV (1.0783 LSB) at ff/85 C/3.6 V
+  PASS: [pex] ramp vs forced rec at typical/27 C/3.3 V: diff 0.0160 mV (<= 0.293 mV)
+  PASS: [pex] ramp vs forced rep at typical/27 C/3.3 V: diff 0.0070 mV (<= 0.293 mV)
+  PASS: [pex] ramp vs forced rec at ss/0 C/3 V: diff 0.0500 mV (<= 0.293 mV)
+  PASS: [pex] ramp vs forced rep at ss/0 C/3 V: diff 0.0250 mV (<= 0.293 mV)
+  PASS: [pex] ramp vs forced rec at ff/85 C/3.6 V: diff 0.0080 mV (<= 0.293 mV)
+  PASS: [pex] ramp vs forced rep at ff/85 C/3.6 V: diff 0.0020 mV (<= 0.293 mV)
+  PASS: [pex] noise typical/27C/3.3V: 135.95 uV rms = 0.0232 LSB (<= 0.04)
+  PASS: [pex] noise ss/85C/3V: 138.01 uV rms = 0.0236 LSB (<= 0.04)
+  PASS: [pex] noise ff/0C/3.6V: 138.12 uV rms = 0.0236 LSB (<= 0.04)
+  PASS: [pex] mc: 200 of 200 draws solved
+  PASS: [pex] mc: draws 0-10 seed reproducibility
+  PASS: [pex] mc: nonzero mismatch spread
+  PASS: [pex] mc: sigma(vrlo) = 4.593 mV = 0.7838 LSB (<= 1.0 LSB)
+  PASS: [pex] macro pedestal spread 0.0013 LSB (<= 0.05), shift -0.1483 LSB
+  PASS: [pex] macro codes: ideal [17, 79, 157, 235], real [17, 79, 157, 235]
+  PASS: [pex] macro kick residual -0.0040 mV = -0.0007 LSB (<= 0.05 LSB)
+  PASS: [pex] macro S1 model conservative: block 0.0070 mV >= macro 0.0040 mV
+  PASS: [pex] macro two-record repeat diff max 0.0041 LSB (<= 0.05)
+  PASS: [pex] wave_nom: vrlo(TR)=0.42084 V, pk=1.1599 V
+
+=== Sensitivity Ablation (typical 27C 3.3V / worst ss0 3.0V) ===
+  pre          : typ err=0.974 mV, PM_rst=90.80 deg, PM_rmp=66.72 deg, UGB=5.01 MHz, noise=138.53 uV | ss0 PM_rmp=65.20, kick=0.0030 mV | ff85 PM_rmp=70.75
+  drawn_sd     : typ err=0.974 mV, PM_rst=89.88 deg, PM_rmp=65.24 deg, UGB=4.99 MHz, noise=138.11 uV | ss0 PM_rmp=63.68, kick=0.0020 mV | ff85 PM_rmp=69.41
+  plus_dummies : typ err=0.974 mV, PM_rst=89.12 deg, PM_rmp=64.05 deg, UGB=4.97 MHz, noise=137.72 uV | ss0 PM_rmp=62.45, kick=0.0020 mV | ff85 PM_rmp=68.34
+  pex_magic    : typ err=0.974 mV, PM_rst=85.71 deg, PM_rmp=59.40 deg, UGB=4.87 MHz, noise=135.95 uV | ss0 PM_rmp=57.74, kick=0.0020 mV | ff85 PM_rmp=64.06
+  pex_kpex     : typ err=0.974 mV, PM_rst=86.86 deg, PM_rmp=60.90 deg, UGB=4.90 MHz, noise=136.45 uV | ss0 PM_rmp=59.25, kick=0.0000 mV | ff85 PM_rmp=65.46
+
+TOTAL_FAIL = 0

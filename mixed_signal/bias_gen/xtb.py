@@ -214,26 +214,22 @@ def cmp_figs(txt):
 
 
 def ref_cmp(d):
-    """phase_cmp's nominal cell: tb_sel_dc (trip) then tb_sel at the plateau level, the
-    generator on icmp0 = pbias and the other consumers on diodes (gen_lines)."""
-    S3, s = T.cmp_design()
+    """phase_cmp's nominal cell: ../comparator's tb_dc (trip) then tb_tran at the plateau
+    level, the generator on icmp0 = pbias and the other consumers on diodes (gen_lines);
+    built by verify_bg's own cmp_subs / cmp_trip / cmp_tran."""
+    CB = V.cmp_bench()
     c, t, rc = NOMINAL
-    subs = S3.common_subs(s, d, 0.0, (c, t, 3.3))
-    subs["IREF"] = "0"
-    cmp_net, decks = V.cmp_netlist(), V.cmp_decks()
-    for name, mim in (("dut_dc.spice", bg.mimcorner(c)), ("dut_tr.spice", None)):
-        with open(os.path.join(d, name), "w") as h:
-            h.write(cmp_net + "\n" + V.gen_lines(rc, "vddb", "pbias", mim=mim) + "\n")
-    subs["DUT"] = os.path.join(d, "dut_dc.spice")
-    vtrip = S3.grab(S3.run_deck(d, decks["tb_sel_dc.spice"], subs, BUDGET_S), "vtrip")
-    shutil.copy(os.path.join(d, "tb_sel_dc.spice"), os.path.join(d, "ref_dc.spice"))
+    subs = V.cmp_subs(CB, d, c, t, rc, 3.3, V.cmp_netlist())
+    vtrip = V.cmp_trip(CB, d, subs, BUDGET_S)
+    shutil.copy(os.path.join(d, "tb_dc.spice"), os.path.join(d, "ref_dc.spice"))
     k = 40.5                                   # the plateau level (phase_cmp "plat")
-    subs["DUT"] = os.path.join(d, "dut_tr.spice")
-    sub2 = dict(subs, VIN="%.9g" % (S3.VR_LO + k * S3.LSB), TSTOP="%.6g" % (400e-9 + k * S3.TCOUNT + 400e-9),
-                VTRIP="%.6f" % vtrip)
-    blk = S3.run_deck(d, decks["tb_sel.spice"], sub2, BUDGET_S)
-    shutil.copy(os.path.join(d, "tb_sel.spice"), os.path.join(d, "ref_tr.spice"))
-    out = {k2: S3.grab(blk, k2) for k2 in CMP_KEYS}
+    if not np.isfinite(vtrip):
+        return {}
+    r = V.cmp_tran(CB, d, d, subs, (c, t, 3.3), k, vtrip, BUDGET_S)
+    shutil.copy(os.path.join(d, "tb_tran.spice"), os.path.join(d, "ref_tr.spice"))
+    r["fall"] = r["edge"]                      # dout falls: tb_tran's edge is its 90-10 % fall
+    r["vtrip_v"] = vtrip
+    out = {k2: r[k2] for k2 in CMP_KEYS}
     out["vtrip_v"] = float("%.6f" % vtrip) if np.isfinite(vtrip) else vtrip
     return out
 
@@ -245,7 +241,6 @@ def xt_figs(txt):
 
 def ref_xtalk(d):
     """phase_xtalk's typical cell, cases a and q (its cell lines reproduced here)."""
-    S3, s = T.cmp_design()
     dut = os.path.join(d, "cmp_dut.spice")
     open(dut, "w").write(V.cmp_netlist())
     kind, L, wf, nf = bg.CMP_DIODE

@@ -1,0 +1,103 @@
+pex_gds_sha256 = c682d47c4544808b
+──────────────────────────── Command line arguments ────────────────────────────
+extract.py                                                                      
+───────────────────────────────── Input Layout ─────────────────────────────────
+[01:00:36] INFO     LVSDB input file passed, bypassing LVS       kpex_cli.py:407
+──────────────────────────────── Prepare LVSDB ─────────────────────────────────
+[01:00:36] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'comp'                                            
+[01:00:36] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'nwell'                                           
+[01:00:36] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'contact'                                         
+[01:00:36] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via1'                                            
+[01:00:36] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via4'                                            
+─────────────────────── Non-empty layers in LVS database ───────────────────────
+───────────────────────────── kpex/2.5D PEX Engine ─────────────────────────────
+[01:00:36] WARNING  Can't find GDS pair for layer M1-Poly       tech_info.py:261
+[01:00:36] WARNING  Can't find GDS pair for layer Via1_con      tech_info.py:261
+[01:00:36] WARNING  Can't find GDS pair for layer Via2_con      tech_info.py:261
+[01:00:36] WARNING  Can't find GDS pair for layer Via3_con      tech_info.py:261
+[01:00:36] WARNING  Can't find GDS pair for layer Via4_ncap     tech_info.py:261
+─────────────────── kpex/2.5D extracted netlist (CSV format) ───────────────────
+──────────────────────────── Extracted netlist CSV ─────────────────────────────
+────────────────── kpex/2.5D extracted netlist (SPICE format) ──────────────────
+──────────────────────────── Command line arguments ────────────────────────────
+───────────────────────────────── Input Layout ─────────────────────────────────
+──────────────────────────────── Prepare LVSDB ─────────────────────────────────
+[01:00:41] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'comp'                                            
+[01:00:41] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'nwell'                                           
+[01:00:41] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'contact'                                         
+[01:00:41] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via1'                                            
+[01:00:41] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via4'                                            
+─────────────────────── Non-empty layers in LVS database ───────────────────────
+───────────────────────────── kpex/2.5D PEX Engine ─────────────────────────────
+[01:00:41] WARNING  Can't find GDS pair for layer M1-Poly       tech_info.py:261
+[01:00:41] WARNING  Can't find GDS pair for layer Via1_con      tech_info.py:261
+[01:00:41] WARNING  Can't find GDS pair for layer Via2_con      tech_info.py:261
+[01:00:41] WARNING  Can't find GDS pair for layer Via3_con      tech_info.py:261
+[01:00:41] WARNING  Can't find GDS pair for layer Via4_ncap     tech_info.py:261
+─────────────────── kpex/2.5D extracted netlist (CSV format) ───────────────────
+──────────────────────────── Extracted netlist CSV ─────────────────────────────
+────────────────── kpex/2.5D extracted netlist (SPICE format) ──────────────────
+pex_kpex_5lm_lvs = match
+pex_mim_m4m5_overlap_out_vss_ff = 4.8290
+pex_mim_m4m5_overlap_vin_vss_ff = 0.7720
+pex_mos_real = 11
+pex_mos_dummies = 13
+pex_mos_fingers_total = 117
+pex_res_real = 8
+pex_res_dummies = 2
+pex_mims_magic = 2
+pex_mos_w_max_dev = 0.000000
+pex_mos_nf_mismatches = 0
+pex_klayout_vs_magic_sd_area_max_dev = 0.000000
+pex_stray_nets = 0 (none)
+pex_magic_cc_caps_count = 67
+pex_magic_cc_total_ff = 129.888
+pex_kpex_25d_total_ff = 89.620
+pex_rdiv_nodes_c_magic_ff = 5.711
+pex_rdiv_nodes_c_kpex_ff = 4.017
+pex_c_out_magic_ff = 37.034   (kpex: 30.381, kpex+poly: 48.171)
+pex_c_vin_magic_ff = 25.014   (kpex: 16.476, kpex+poly: 32.278)
+pex_c_a_magic_ff = 11.454   (kpex: 11.266, kpex+poly: 11.861)
+pex_c_b_magic_ff = 11.779   (kpex: 11.658, kpex+poly: 12.598)
+pex_c_p_magic_ff = 19.097   (kpex: 19.389, kpex+poly: 20.425)
+pex_c_n_magic_ff = 14.492   (kpex: 14.355, kpex+poly: 14.795)
+pex_c_pb_magic_ff = 3.081   (kpex: 2.959, kpex+poly: 3.900)
+pex_c_ib_magic_ff = 3.576   (kpex: 3.144, kpex+poly: 3.879)
+pex_pair_out_vss_ff = magic:11.6677 kpex:11.1346
+pex_pair_out_vdd_ff = magic:4.0544 kpex:0.4935
+pex_pair_vin_vss_ff = magic:10.1285 kpex:7.6037
+pex_pair_vdd_vin_ff = magic:5.3150 kpex:2.4014
+pex_pair_out_vin_ff = magic:3.3077 kpex:2.3252
+pex_pair_a_out_ff = magic:0.8734 kpex:0.8086
+pex_pair_b_out_ff = magic:1.1946 kpex:1.0819
+pex_pair_n_out_ff = magic:7.1640 kpex:6.7184
+pex_pair_out_p_ff = magic:8.3092 kpex:7.5636
+pex_pair_a_n_ff = magic:4.6444 kpex:4.4473
+pex_pair_b_p_ff = magic:6.8863 kpex:6.6499
+pex_pair_a_vin_ff = magic:1.5672 kpex:1.1746
+pex_pair_b_vin_ff = magic:1.5278 kpex:0.9644
+pex_pair_a_vss_ff = magic:2.3745 kpex:3.1052
+pex_pair_b_vdd_ff = magic:0.8158 kpex:0.2302
+pex_pair_n_vss_ff = magic:1.0777 kpex:1.9562
+pex_pair_p_vdd_ff = magic:1.5554 kpex:0.7913
+pex_pair_pb_vdd_ff = magic:1.0942 kpex:0.4442
+pex_pair_ib_vss_ff = magic:2.4616 kpex:2.0598
+pex_rc_r_out_kick_est_ohm = 13.13 (0.2 mA kick IR = 2.627 mV)
+pex_rc_r_vin_est_ohm = 50.7 (0.0497 % of 102 kohm R_tap)
+pex_rc_r_fvf_bound_ohm = 90.8 (tau_a=1.04, tau_b=1.07, tau_p=1.73, tau_n=1.32 ps)
+pex_rc_r_sup_bound_ohm = 9.26 (80 uA DC IR = 740.4 uV)
+pex_magic_rc_total_resistors = 104
+pex_magic_rc_signal_nets_split = none
+pex_magic_rc_vdd = count:34 min:0.96 max:251.5 ohm
+pex_magic_rc_vss = count:70 min:0.02 max:104037.0 ohm
+Wrote build/midref_pex.spice and data/pex_summary.json

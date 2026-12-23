@@ -1,0 +1,82 @@
+{
+ "run": "runs/cell-trannoise/20261130T083549Z",
+ "share_lsb": 0.25,
+ "n_pass": 34,
+ "n_fail": 9,
+ "fails": [
+  "FAIL: VACASK run work/g_cmp_c240/s3 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s1 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s2 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s3 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: VACASK run work/g_ramp_c240/s0 lost twice: Timestep too small. Transient analysis aborted.",
+  "FAIL: c240: no runs with ramp alone noisy",
+  "FAIL: c240: no group breakdown",
+  "FAIL: reltol: c240 sigma at 2e-7 / 1e-6 x1.411 (tol 0.308)",
+  "FAIL: cell_trannoise: 2 of 28 checks failed"
+ ],
+ "c16": {
+  "sigma": 0.0551863,
+  "ci95": 0.00318962,
+  "groups": {
+   "sw": 0.0484956,
+   "cmp": 0.0303909,
+   "ramp": 0.00491796,
+   "ff": 0.00181159
+  }
+ },
+ "c240": {
+  "sigma": 0.0495482,
+  "ci95": 0.00496881,
+  "groups": {
+   "sw": 0.0409312,
+   "cmp": 0.0349395,
+   "ramp": null,
+   "ff": 2.78783e-05
+  }
+ },
+ "tcount_ns": 50.0,
+ "tol_ratio": 1.41121,
+ "pex": {
+  "run": "runs/cell-trannoise-pex-mars/20261222T063422Z",
+  "n_pass": 37,
+  "n_fail": 0,
+  "tol_ratio": 1.11218,
+  "tol_limit": 0.308,
+  "c16": {
+   "sigma": 0.0546895,
+   "ci95": 0.0031609,
+   "groups": {
+    "sw": 0.0491891,
+    "cmp": 0.028782,
+    "ramp": 0.00495905,
+    "ff": 0.00140714
+   },
+   "groups_se": {
+    "sw": 0.00251673,
+    "cmp": 0.00147261,
+    "ramp": 0.000253727,
+    "ff": 7.19953e-05
+   },
+   "n": 576,
+   "rss": 1.046336598236868
+  },
+  "c240": {
+   "sigma": 0.05736,
+   "ci95": 0.0057522,
+   "groups": {
+    "sw": 0.0492683,
+    "cmp": 0.0219476,
+    "ramp": 0.00485269,
+    "ff": 0.00116441
+   },
+   "groups_se": {
+    "sw": 0.00438917,
+    "cmp": 0.00195525,
+    "ramp": 0.000432312,
+    "ff": 0.000103734
+   },
+   "n": 192,
+   "rss": 0.944318435628747
+  }
+ }
+}

@@ -162,7 +162,7 @@ def step_netlist():
         differ = [k for k in exp if k in got and got[k] != exp[k]]
         subs = {"midref_div": 3, "midref_buf": 12}
         if name == "cmp":
-            subs["comparator"] = 12
+            subs["comparator"] = 11
         cnt = {s: subckt_devices(text, s) for s in subs}
         ok = not (missing or extra or differ) and all(cnt[s] == n for s, n in subs.items())
         detail = "; ".join(x for x in (

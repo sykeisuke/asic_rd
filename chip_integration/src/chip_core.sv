@@ -4,44 +4,48 @@
 //
 //   u_digital  asic_digital_top, taken as is from its own hardened views
 //              (digital/asic_digital_top/physical/final_views): the 8-bit
-//              parallel Wilkinson controller + 32-bit serial readout.
-//   u_analog   wsa_analog_top, the Analog_top_v5 macro
-//              (analog_macro.py; mostly placeholder layout for now).
+//              parallel Wilkinson controller (synchronous capture, ADR 0010)
+//              + 32-bit serial readout.
+//   u_analog   wsa_analog_top, the analog top of
+//              mixed_signal/analog_layout/Analog_top: every block layout
+//              of analog_top placed and wired in one macro (DRC, antenna
+//              and LVS clean on its own). Its seven test-access pins
+//              (ext_ramp, amon, cmp_out, ramp_sel, amon_sel0/1,
+//              cmp_sa_en) are stubs with nothing behind them: the chip
+//              nets below reach them and end there.
 //
-// PROVISIONAL CONNECTION (2026-10-16). The per-cell sampling sequencer
-// does not exist in RTL yet, so the sampling controls are board-driven
-// (specification s.4, "board-controllable sampling controls"):
+// Interface of Analog_top v7 and later (ADR 0027): the macro makes the
+// S2 / S0 / S1 controls of its four cells itself (sample_seq), from the
+// count clock and one acquire level:
 //
-//   s1_i     = ramp_connect               (all four cells together)
-//   ramp_rst = ramp_reset
-//   s0_i     = samp_top[i] & acquire      (pads, gated by the controller)
-//   s2_i     = samp_bot[i] & acquire
-//   cnt_clk  = clk
-//   compare_high[i] = test_mode ? ext_compare : q_i
+//   acq, ramp_rst, cnt_clk   digital top -> macro, by the same names
+//   q[i] of the digital top = test_mode ? ext_q : q_i of the macro
 //
 // q_i is the latched comparator of cell i (dfxtn_2 on the falling count
-// clock); it falls once, at the code, which is the edge the Gray capture
-// in the digital top samples on. So q drives compare_high as is.
+// clock); it falls once, at the code. The digital top samples it as data
+// on the next rising edge, half a period later.
 // test_mode is the specification 7.3 digital test mode: the capture runs
-// from the ext_compare pad, independent of the analog crossing.
+// from the ext_compare pad, independent of the analog crossing. That pad
+// is asynchronous, so ext_q is ext_compare through two flops: a rising-
+// edge one, then a falling-edge one that gives it the timing of q_i.
 //
 // Pads (template positions; fig11b names in brackets):
 //
-//   clk [CLK]           -> digital clk, analog cnt_clk
+//   clk [CLK]           -> digital clk (-> cnt_clk -> analog macro)
 //   rst_n [RST_N]       -> digital rst_n
 //   input[0] [IN0]  start          input[2] [IN2]  test_mode
 //   input[1] [IN1]  shift_en       input[3] [IN3]  ext_compare
 //
 //   bidir outputs                  bidir inputs
-//   [0]  serial_data               [15..18] samp_top[0..3]
-//   [1]  data_ready                [19..22] samp_bot[0..3]
+//   [0]  serial_data               [15..22] unused (were samp_top /
+//   [1]  data_ready                         samp_bot): off, pull-down on
 //   [2]  conversion_busy           [23]     ramp_sel
 //   [3]  conversion_done           [24..25] amon_sel[0..1]
 //   [4..7] conversion_timeout[0..3] [26]    cmp_sa_en
-//   [8]  acquire                   [27..43] unused: driver and receiver
-//   [9]  ramp_connect                       off, pull-down on
-//   [10] ramp_reset
-//   [11..14] compare_high[0..3], as the capture sees it
+//   [8]  acq                       [27..43] unused: driver and receiver
+//   [9]  unused (was ramp_connect): off     off, pull-down on
+//   [10] ramp_rst
+//   [11..14] q[0..3], as the capture sees it
 //
 //   analog[3] [VIN]       asig_5p0 -> u_analog.vin
 //   analog[2] [EXT_RAMP]  bi_a ANA -> u_analog.ext_ramp
@@ -97,7 +101,8 @@ module chip_core #(
     output wire [2:0] ana_pdrv1
 );
     localparam N_OUT = 15;  // bidir[14:0] outputs
-    localparam N_IN  = 12;  // bidir[26:15] inputs
+    localparam N_FREE = 8;  // bidir[22:15] unused since the acq interface
+    localparam N_IN  = 4;   // bidir[26:23] inputs
 
     // west inputs
     wire start       = input_in[0];
@@ -109,20 +114,27 @@ module chip_core #(
     assign input_pd = '0;
 
     // bidir inputs
-    wire [3:0] samp_top  = bidir_in[18:15];
-    wire [3:0] samp_bot  = bidir_in[22:19];
     wire       ramp_sel  = bidir_in[23];
     wire [1:0] amon_sel  = bidir_in[25:24];
     wire       cmp_sa_en = bidir_in[26];
 
     // the digital top
-    wire       acquire, ramp_connect, ramp_reset;
+    wire       acq, ramp_rst, cnt_clk;
     wire       serial_data, data_ready, conversion_busy, conversion_done;
     wire [3:0] conversion_timeout;
-    wire [3:0] compare_high;
-    wire [3:0] q;
+    wire [3:0] q;           // latched comparators of the macro
+    wire [3:0] q_capture;   // what the digital top samples
 
-    assign compare_high = test_mode ? {4{ext_compare}} : q;
+    // test input: synchronizer, then the falling-edge launch of a real q
+    logic ext_meta, ext_q;
+    always_ff @(posedge clk or negedge rst_n)
+        if (!rst_n) ext_meta <= 1'b1;
+        else        ext_meta <= ext_compare;
+    always_ff @(negedge clk or negedge rst_n)
+        if (!rst_n) ext_q <= 1'b1;
+        else        ext_q <= ext_meta;
+
+    assign q_capture = test_mode ? {4{ext_q}} : q;
 
     asic_digital_top u_digital (
         `ifdef USE_POWER_PINS
@@ -132,11 +144,11 @@ module chip_core #(
         .clk                (clk),
         .rst_n              (rst_n),
         .start              (start),
-        .compare_high       (compare_high),
+        .q                  (q_capture),
         .shift_en           (shift_en),
-        .acquire            (acquire),
-        .ramp_connect       (ramp_connect),
-        .ramp_reset         (ramp_reset),
+        .acq                (acq),
+        .ramp_rst           (ramp_rst),
+        .cnt_clk            (cnt_clk),
         .serial_data        (serial_data),
         .data_ready         (data_ready),
         .conversion_busy    (conversion_busy),
@@ -145,9 +157,6 @@ module chip_core #(
     );
 
     // the analog top
-    wire [3:0] s0 = samp_top & {4{acquire}};
-    wire [3:0] s2 = samp_bot & {4{acquire}};
-
     wsa_analog_top u_analog (
         `ifdef USE_POWER_PINS
         .dvdd      (VDD),
@@ -159,20 +168,9 @@ module chip_core #(
         .ext_ramp  (ext_ramp),
         .amon      (amon),
         .cmp_out   (cmp_out),
-        .s0_0      (s0[0]),
-        .s0_1      (s0[1]),
-        .s0_2      (s0[2]),
-        .s0_3      (s0[3]),
-        .s1_0      (ramp_connect),
-        .s1_1      (ramp_connect),
-        .s1_2      (ramp_connect),
-        .s1_3      (ramp_connect),
-        .s2_0      (s2[0]),
-        .s2_1      (s2[1]),
-        .s2_2      (s2[2]),
-        .s2_3      (s2[3]),
-        .ramp_rst  (ramp_reset),
-        .cnt_clk   (clk),
+        .acq       (acq),
+        .ramp_rst  (ramp_rst),
+        .cnt_clk   (cnt_clk),
         .q0        (q[0]),
         .q1        (q[1]),
         .q2        (q[2]),
@@ -184,15 +182,18 @@ module chip_core #(
     );
 
     // bidir outputs
-    wire [N_OUT-1:0] outs = {compare_high, ramp_reset, ramp_connect, acquire,
+    wire [N_OUT-1:0] outs = {q_capture, ramp_rst, 1'b0, acq,
                              conversion_timeout, conversion_done,
                              conversion_busy, data_ready, serial_data};
-    localparam N_USED = N_OUT + N_IN;
+    localparam [N_OUT-1:0] OUT_ON = ~(15'd1 << 9);   // bidir[9] is unused
+    localparam N_USED = N_OUT + N_FREE + N_IN;
 
     assign bidir_out = {{(NUM_BIDIR_PADS-N_OUT){1'b0}}, outs};
-    assign bidir_oe  = {{(NUM_BIDIR_PADS-N_OUT){1'b0}}, {N_OUT{1'b1}}};
-    assign bidir_ie  = {{(NUM_BIDIR_PADS-N_USED){1'b0}}, {N_IN{1'b1}}, {N_OUT{1'b0}}};
-    assign bidir_pd  = {{(NUM_BIDIR_PADS-N_USED){1'b1}}, {N_USED{1'b0}}};
+    assign bidir_oe  = {{(NUM_BIDIR_PADS-N_OUT){1'b0}}, OUT_ON};
+    assign bidir_ie  = {{(NUM_BIDIR_PADS-N_USED){1'b0}}, {N_IN{1'b1}},
+                        {N_FREE{1'b0}}, {N_OUT{1'b0}}};
+    assign bidir_pd  = {{(NUM_BIDIR_PADS-N_USED){1'b1}}, {N_IN{1'b0}},
+                        {N_FREE{1'b1}}, ~OUT_ON};
     assign bidir_pu  = '0;
     assign bidir_cs  = '0;
     assign bidir_sl  = '0;
@@ -209,7 +210,8 @@ module chip_core #(
     assign ana_pdrv1 = '0;
 
     logic _unused;
-    assign _unused = &{bidir_in[NUM_BIDIR_PADS-1:N_USED], bidir_in[N_OUT-1:0]};
+    assign _unused = &{bidir_in[NUM_BIDIR_PADS-1:N_USED],
+                       bidir_in[N_OUT+N_FREE-1:0]};
 
 endmodule
 

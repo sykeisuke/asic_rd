@@ -1,0 +1,26 @@
+{
+  "gds_sha256": "41213b6f6b5ab72e",
+  "tap_vrlo_magic_ff": 3.0707,
+  "tap_vrlo_kpex_ff": 2.0106,
+  "tran_rec_worst_mv": 0.392,
+  "tran_rec_worst_cell": "ss/85 C/3 V",
+  "tran_rec_pass_count": 40,
+  "tran_rep_worst_mv": 0.178,
+  "tran_kick_worst_mv": 0.105,
+  "loop_reset_pm_min_deg": 80.6,
+  "loop_ramp_pm_min_deg": 52.53,
+  "ablation_ss85_rec_mv": {
+    "pre": 0.141,
+    "drawn_sd": 0.141,
+    "plus_dummies": 0.141,
+    "pex_magic": 0.392,
+    "pex_kpex": 0.267
+  },
+  "ablation_tt_rec_mv": {
+    "pre": 0.077,
+    "drawn_sd": 0.077,
+    "plus_dummies": 0.077,
+    "pex_magic": 0.228,
+    "pex_kpex": 0.153
+  }
+}

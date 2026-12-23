@@ -1,0 +1,40 @@
+event,t_us,value,comment
+avdd at 90 %,0.09,,supply ramp 0 -> 3.3 V in TPWR
+vmid settled to 1 mV,0.3260351,1.49991,value at TS0
+vref settled to 1 mV,0.3260351,1.49771,value at TS0
+pbias_r settled to 1 mV,0.5558913,2.09162,value at TS0
+pbias0 settled to 1 mV,0.5977776,2.03038,value at TS0
+pbias1 settled to 1 mV,0.5977776,2.03036,value at TS0
+pbias2 settled to 1 mV,0.5977776,2.03034,value at TS0
+pbias3 settled to 1 mV,0.5977776,2.03032,value at TS0
+vrlo settled to 1 mV,22.375,0.389367,value at TS0
+vramp settled to 1 mV,25.10545,0.392139,value at TS0
+T0,60,,"bias, references and ramp reset settled (tb_params.inc)"
+S2_0 opens (sample),60.3014,1.49771,bot_0 at TS
+S0_0 opens,60.3021,0.464725,top_0 before S1
+S1_0 closes,60.3026,1.42242,bot_0 at TS + TSEQ + 10 ns
+S2_1 opens (sample),60.3514,1.49578,bot_1 at TS
+S0_1 opens,60.3521,0.857823,top_1 before S1
+S1_1 closes,60.3526,1.13327,bot_1 at TS + TSEQ + 10 ns
+S2_2 opens (sample),60.4014,1.49624,bot_2 at TS
+S0_2 opens,60.4021,1.3582,top_2 before S1
+S1_2 closes,60.4026,0.760094,bot_2 at TS + TSEQ + 10 ns
+S2_3 opens (sample),60.4514,1.49701,bot_3 at TS
+S0_3 opens,60.4521,1.86621,top_3 before S1
+S1_3 closes,60.4525,0.386248,bot_3 at TS + TSEQ + 10 ns
+"TR: ramp_rst falls, count 0",60.75,0.392182,vramp
+cell 0: dout falls,61.5404,-3.36887e-08,comparator delay
+cell 0: bot crosses vref,61.5741,0.493717,vramp (= top)
+cell 0: q falls,61.5757,16,code
+cell 1: dout falls,64.7194,-3.36955e-08,comparator delay
+cell 1: q falls,64.7257,79,code
+cell 1: bot crosses vref,64.7531,0.886373,vramp (= top)
+cell 2: dout falls,68.6662,-3.37439e-08,comparator delay
+cell 2: q falls,68.6757,158,code
+cell 2: bot crosses vref,68.6999,1.37328,vramp (= top)
+cell 3: dout falls,72.616,-3.37505e-08,comparator delay
+cell 3: q falls,72.6257,237,code
+cell 3: bot crosses vref,72.6497,1.85977,vramp (= top)
+vramp reaches VR_HI,73.3126,251.252,counts after TR
+TE,73.55,1.9707,vramp
+TE + TOVR,73.7,1.98917,vramp

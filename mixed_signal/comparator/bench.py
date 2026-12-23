@@ -1,5 +1,6 @@
-"""comparator characterization in ngspice, with the base comparator in its
-base hookup run through the same code for a side-by-side record.
+"""comparator characterization in ngspice, with the present 12-device
+comparator (../comparator_bkp/comparator_12dev, frozen copy in ref/) run through the same code for a
+side-by-side record. (Copied from ../comparator_bkp/comparator_12dev/bench.py; the variants changed.)
 
     ./container.sh 'PHASE=verify python3 -u bench.py'      typical: delay, polarity, noise, MC
     ./container.sh 'PHASE=lin python3 -u bench.py'         offset signal-independence (ADR 0015 gate)
@@ -7,15 +8,15 @@ base hookup run through the same code for a side-by-side record.
                                                            sw at all 45 PVT cells (data/bias_req.csv, the
                                                            requirement ../bias_gen checks), base at 4 cells
 
-Variants (one netlist source each, all ideal bias into one tail finger):
-  base      comparator_core.spice's `comparator_core`, plate on inn (the macro before 2026-11-17), dout falls
-  sw        comparator.spice, plate on inp, reference on inn, dout falls (one more inverter)
-  sw_noinv  `comparator_core` with the plate on inp and no added inverter: dout RISES (cost of the inverter)
+Variants (one netlist source each, all ideal bias into one tail finger, plate on inp):
+  sw        comparator.spice's `comparator` (OTA + three skewed inverters, 11 devices), dout falls
+  base      ref/comparator_12dev.spice's `comparator` (OTA + starved inverter + two inverters,
+            12 devices; frozen copy of ../comparator_bkp/comparator_12dev/comparator.spice of 2026-11-18), dout falls
 
 Grid: ADR 0025, LSB = 6.701613 mV x VDD / 3.3, VR_LO = 7/55 VDD (both ratiometric to
 AVDD: ic_source's reference is 5/33 AVDD, vrlo_ref's 7/55 AVDD). TCOUNT = 50 ns.
-`base_old` re-runs the base comparator on the grid of its own record (LSB 5.859375 mV,
-VR_LO 0.5 V) as a harness check against runs/comparator/20261106T033213Z.
+The harness gate: `base` must reproduce its record runs/comparator/20261118T205951Z
+(c4 delay 13.4439 ns) through this copy of the bench.
 
 Every phase prints name = value lines (and writes data/values_<phase>.txt);
 check-comparator.awk turns them into PASS / FAIL lines. REPORT lines are
@@ -31,7 +32,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 
 BLOCK = os.path.dirname(os.path.abspath(__file__))
-BASE_SRC = os.path.join(BLOCK, "comparator_core.spice")
+BASE_SRC = os.path.join(BLOCK, "ref", "comparator_12dev.spice")
 SW_SRC = os.path.join(BLOCK, "comparator.spice")
 
 VDD_NOM = 3.3
@@ -50,10 +51,11 @@ NOMINAL = ("typical", 27.0, 3.3)
 LEVELS = (("c4", 4.5), ("plat", 40.5), ("mid", 128.5), ("top", 250.5))
 
 VARIANTS = {
-    "base": dict(sub="comparator_core", src=BASE_SRC, plate_pin="inn", edge="fall"),
+    "base": dict(sub="comparator_12dev", src=BASE_SRC, plate_pin="inp", edge="fall"),
     "sw": dict(sub="comparator", src=SW_SRC, plate_pin="inp", edge="fall"),
-    "sw_noinv": dict(sub="comparator_core", src=BASE_SRC, plate_pin="inp", edge="rise"),
 }
+VERIFY_VARIANTS = ("sw", "base")
+BASE_RECORD_C4 = 13.4439e-9     # [M] runs/comparator/20261118T205951Z sw_c4_delay_dyn (the 12-device cell)
 
 
 # ------------------------------------------------------------ netlists and decks
@@ -270,13 +272,11 @@ def phase_verify():
     o = Out("verify")
     base_job = dict(cell=NOMINAL, k=0, scale=1.0, geom=0, grid="new", phase="verify", wr=True)
     jobs = []
-    for var in ("base", "sw", "sw_noinv"):
+    for var in VERIFY_VARIANTS:
         for lt, k in LEVELS:
             # the whole conversion: TR .. count 260, so the plate's over-voltage tail is in the polarity check
             jobs.append(dict(base_job, var=var, lt=lt, k=k, window=260 * TCOUNT))
         jobs.append(dict(base_job, var=var, lt="mac", k=40.5, scale=MACRO_SCALE, window=None))
-    for lt, k in LEVELS[:2]:
-        jobs.append(dict(base_job, var="base", lt="old" + lt, k=k, grid="old", wr=False, window=None))
     with ThreadPoolExecutor(max_workers=JOBS) as ex:
         f_lv = [ex.submit(level, j) for j in jobs]
         f_nz = {v: ex.submit(noise, v) for v in ("base", "sw")}
@@ -286,12 +286,13 @@ def phase_verify():
         mcr = {v: f.result() for v, f in f_mc.items()}
     r = {}
     for job, res in lv:
-        name = job["var"] if job["grid"] == "new" else "base"
+        name = job["var"]
         r[(name, job["lt"])] = res
         for key, v in res.items():
             o.val(f"{name}_{job['lt']}_{key}", v)
+    o.val("base_record_c4_delay_dyn", BASE_RECORD_C4)
     alpha = {}
-    for var in ("base", "sw", "sw_noinv"):
+    for var in VERIFY_VARIANTS:
         dd = np.array([r[(var, lt)]["delay_dyn"] for lt, _ in LEVELS])
         o.val(f"{var}_delay_max", np.nanmax(dd) if np.any(np.isfinite(dd)) else float("nan"))
         o.val(f"{var}_delay_min", np.nanmin(dd) if np.any(np.isfinite(dd)) else float("nan"))

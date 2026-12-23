@@ -1,0 +1,7 @@
+net_a,net_b,magic_cc_dedup_ff,kpex_25d_dedup_ff,kpex_25d_raw_ff,kpex_poly2_dedup_ff
+vramp,vss,62.0454,73.6263,128.4285,73.6348
+vrlo,vss,1.0463,1.0930,1.0930,1.1035
+rst,vss,0.6141,0.4395,0.4395,0.7312
+vramp,vrlo,0.1126,0.1062,0.1062,0.1060
+rst,vramp,0.0469,0.0363,0.0363,0.0482
+rst,vrlo,0.0419,0.0335,0.0335,0.0443

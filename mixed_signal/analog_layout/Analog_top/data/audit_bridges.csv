@@ -1,0 +1,890 @@
+layer,class,block,net,x_um,y_um,terminals_cut_off,terminals_other_side,cut_off_by_kind,only_dummies_or_taps_cut_off,cut_off_devices
+Contact,b block generator,cmp0,avdd,47.56,54.16,1,302,S/D:1,0,cmp0.inv1px1
+Contact,b block generator,cmp0,avdd,52.2,54.16,1,302,S/D:1,0,cmp0.inv3px1
+Contact,b block generator,cmp0,avss,46.76,48.47,2,648,S/D:2,0,cmp0.inv1nx2
+Contact,b block generator,cmp0,avss,50.52,48.47,1,649,S/D:1,0,cmp0.inv3nx1
+Contact,b block generator,cmp0,avss,52.28,48.47,2,648,S/D:2,0,cmp0.inv3nx2
+Contact,b block generator,cmp0,avss,48.7,48.54,1,649,S/D:1,0,cmp0.inv2nx1
+Contact,b block generator,cmp0,avss,39.22,48.47,1,649,S/D:1,1,dummy cmp0.dum0x1
+Contact,b block generator,cmp0,avss,40.1,48.47,2,648,S/D:2,0,dummy cmp0.dum0x1 cmp0.loaddx1
+Contact,b block generator,cmp0,avss,41.86,48.47,2,648,S/D:2,0,dummy cmp0.dum1x1 cmp0.loadmx1
+Contact,b block generator,cmp0,avss,43.62,48.47,1,649,S/D:1,1,dummy cmp0.dum2x1
+Contact,b block generator,cmp0,avss,45.0,48.47,1,649,S/D:1,0,cmp0.inv1nx1
+Contact,b block generator,cmp0,cmp0.left,40.98,48.47,2,14,S/D:2,0,cmp0.loaddx1 dummy cmp0.dum1x1
+Contact,b block generator,cmp0,cmp0.outa,42.74,48.47,2,16,S/D:2,0,cmp0.loadmx1 dummy cmp0.dum2x1
+Contact,b block generator,cmp0,cmp0.outb,47.64,48.47,1,6,S/D:1,0,cmp0.inv1nx1
+Contact,b block generator,cmp0,cmp0.outb,45.88,48.47,2,5,S/D:2,0,cmp0.inv1nx2
+Contact,b block generator,cmp0,cmp0.outb,48.52,54.16,1,6,S/D:1,0,cmp0.inv1px1
+Contact,b block generator,cmp0,cmp0.outc,49.66,48.54,1,6,S/D:1,0,cmp0.inv2nx1
+Contact,b block generator,cmp0,dout_0,51.4,48.47,2,4,S/D:2,0,cmp0.inv3nx2
+Contact,b block generator,cmp0,dout_0,53.16,48.47,1,5,S/D:1,0,cmp0.inv3nx1
+Contact,b block generator,cmp0,dout_0,53.16,54.16,1,5,S/D:1,0,cmp0.inv3px1
+Contact,b block generator,cmp1,avdd,88.56,54.16,1,302,S/D:1,0,cmp1.inv1px1
+Contact,b block generator,cmp1,avdd,93.2,54.16,1,302,S/D:1,0,cmp1.inv3px1
+Contact,b block generator,cmp1,avss,91.52,48.47,1,649,S/D:1,0,cmp1.inv3nx1
+Contact,b block generator,cmp1,avss,93.28,48.47,2,648,S/D:2,0,cmp1.inv3nx2
+Contact,b block generator,cmp1,avss,89.7,48.54,1,649,S/D:1,0,cmp1.inv2nx1
+Contact,b block generator,cmp1,avss,84.62,48.47,1,649,S/D:1,1,dummy cmp1.dum2x1
+Contact,b block generator,cmp1,avss,86.0,48.47,1,649,S/D:1,0,cmp1.inv1nx1
+Contact,b block generator,cmp1,avss,87.76,48.47,2,648,S/D:2,0,cmp1.inv1nx2
+Contact,b block generator,cmp1,avss,80.22,48.47,1,649,S/D:1,1,dummy cmp1.dum0x1
+Contact,b block generator,cmp1,avss,81.1,48.47,2,648,S/D:2,0,dummy cmp1.dum0x1 cmp1.loaddx1
+Contact,b block generator,cmp1,avss,82.86,48.47,2,648,S/D:2,0,dummy cmp1.dum1x1 cmp1.loadmx1
+Contact,b block generator,cmp1,cmp1.left,81.98,48.47,2,14,S/D:2,0,cmp1.loaddx1 dummy cmp1.dum1x1
+Contact,b block generator,cmp1,cmp1.outa,83.74,48.47,2,16,S/D:2,0,cmp1.loadmx1 dummy cmp1.dum2x1
+Contact,b block generator,cmp1,cmp1.outb,88.64,48.47,1,6,S/D:1,0,cmp1.inv1nx1
+Contact,b block generator,cmp1,cmp1.outb,86.88,48.47,2,5,S/D:2,0,cmp1.inv1nx2
+Contact,b block generator,cmp1,cmp1.outb,89.52,54.16,1,6,S/D:1,0,cmp1.inv1px1
+Contact,b block generator,cmp1,cmp1.outc,90.66,48.54,1,6,S/D:1,0,cmp1.inv2nx1
+Contact,b block generator,cmp1,dout_1,92.4,48.47,2,4,S/D:2,0,cmp1.inv3nx2
+Contact,b block generator,cmp1,dout_1,94.16,48.47,1,5,S/D:1,0,cmp1.inv3nx1
+Contact,b block generator,cmp1,dout_1,94.16,54.16,1,5,S/D:1,0,cmp1.inv3px1
+Contact,b block generator,cmp2,avdd,129.56,54.16,1,302,S/D:1,0,cmp2.inv1px1
+Contact,b block generator,cmp2,avdd,134.2,54.16,1,302,S/D:1,0,cmp2.inv3px1
+Contact,b block generator,cmp2,avss,121.22,48.47,1,649,S/D:1,1,dummy cmp2.dum0x1
+Contact,b block generator,cmp2,avss,122.1,48.47,2,648,S/D:2,0,dummy cmp2.dum0x1 cmp2.loaddx1
+Contact,b block generator,cmp2,avss,123.86,48.47,2,648,S/D:2,0,dummy cmp2.dum1x1 cmp2.loadmx1
+Contact,b block generator,cmp2,avss,125.62,48.47,1,649,S/D:1,1,dummy cmp2.dum2x1
+Contact,b block generator,cmp2,avss,127.0,48.47,1,649,S/D:1,0,cmp2.inv1nx1
+Contact,b block generator,cmp2,avss,128.76,48.47,2,648,S/D:2,0,cmp2.inv1nx2
+Contact,b block generator,cmp2,avss,132.52,48.47,1,649,S/D:1,0,cmp2.inv3nx1
+Contact,b block generator,cmp2,avss,130.7,48.54,1,649,S/D:1,0,cmp2.inv2nx1
+Contact,b block generator,cmp2,avss,134.28,48.47,2,648,S/D:2,0,cmp2.inv3nx2
+Contact,b block generator,cmp2,cmp2.left,122.98,48.47,2,14,S/D:2,0,cmp2.loaddx1 dummy cmp2.dum1x1
+Contact,b block generator,cmp2,cmp2.outa,124.74,48.47,2,16,S/D:2,0,cmp2.loadmx1 dummy cmp2.dum2x1
+Contact,b block generator,cmp2,cmp2.outb,127.88,48.47,2,5,S/D:2,0,cmp2.inv1nx2
+Contact,b block generator,cmp2,cmp2.outb,129.64,48.47,1,6,S/D:1,0,cmp2.inv1nx1
+Contact,b block generator,cmp2,cmp2.outb,130.52,54.16,1,6,S/D:1,0,cmp2.inv1px1
+Contact,b block generator,cmp2,cmp2.outc,131.66,48.54,1,6,S/D:1,0,cmp2.inv2nx1
+Contact,b block generator,cmp2,dout_2,135.16,48.47,1,5,S/D:1,0,cmp2.inv3nx1
+Contact,b block generator,cmp2,dout_2,135.16,54.16,1,5,S/D:1,0,cmp2.inv3px1
+Contact,b block generator,cmp2,dout_2,133.4,48.47,2,4,S/D:2,0,cmp2.inv3nx2
+Contact,b block generator,cmp3,avdd,170.56,54.16,1,302,S/D:1,0,cmp3.inv1px1
+Contact,b block generator,cmp3,avdd,175.2,54.16,1,302,S/D:1,0,cmp3.inv3px1
+Contact,b block generator,cmp3,avss,163.1,48.47,2,648,S/D:2,0,dummy cmp3.dum0x1 cmp3.loaddx1
+Contact,b block generator,cmp3,avss,164.86,48.47,2,648,S/D:2,0,cmp3.loadmx1 dummy cmp3.dum1x1
+Contact,b block generator,cmp3,avss,166.62,48.47,1,649,S/D:1,1,dummy cmp3.dum2x1
+Contact,b block generator,cmp3,avss,168.0,48.47,1,649,S/D:1,0,cmp3.inv1nx1
+Contact,b block generator,cmp3,avss,169.76,48.47,2,648,S/D:2,0,cmp3.inv1nx2
+Contact,b block generator,cmp3,avss,173.52,48.47,1,649,S/D:1,0,cmp3.inv3nx1
+Contact,b block generator,cmp3,avss,175.28,48.47,2,648,S/D:2,0,cmp3.inv3nx2
+Contact,b block generator,cmp3,avss,171.7,48.54,1,649,S/D:1,0,cmp3.inv2nx1
+Contact,b block generator,cmp3,avss,162.22,48.47,1,649,S/D:1,1,dummy cmp3.dum0x1
+Contact,b block generator,cmp3,cmp3.left,163.98,48.47,2,14,S/D:2,0,cmp3.loaddx1 dummy cmp3.dum1x1
+Contact,b block generator,cmp3,cmp3.outa,165.74,48.47,2,16,S/D:2,0,cmp3.loadmx1 dummy cmp3.dum2x1
+Contact,b block generator,cmp3,cmp3.outb,168.88,48.47,2,5,S/D:2,0,cmp3.inv1nx2
+Contact,b block generator,cmp3,cmp3.outb,170.64,48.47,1,6,S/D:1,0,cmp3.inv1nx1
+Contact,b block generator,cmp3,cmp3.outb,171.52,54.16,1,6,S/D:1,0,cmp3.inv1px1
+Contact,b block generator,cmp3,cmp3.outc,172.66,48.54,1,6,S/D:1,0,cmp3.inv2nx1
+Contact,b block generator,cmp3,dout_3,174.4,48.47,2,4,S/D:2,0,cmp3.inv3nx2
+Contact,b block generator,cmp3,dout_3,176.16,48.47,1,5,S/D:1,0,cmp3.inv3nx1
+Contact,b block generator,cmp3,dout_3,176.16,54.16,1,5,S/D:1,0,cmp3.inv3px1
+Contact,b block generator,ic,avdd,49.12,163.8,1,302,S/D:1,0,ic.su1x1
+Contact,b block generator,ic,avss,42.37,184.4,1,649,S/D:1,0,ic.sgx1
+Contact,b block generator,ic,ic.a,44.13,184.4,1,36,S/D:1,0,ic.sax1
+Contact,b block generator,ic,ic.ct,43.25,184.4,1,2,mim top:1,0,ic.cu_0x1
+Contact,b block generator,ic,ic.su,48.16,163.8,1,2,gate:1,0,ic.su1x1
+Contact,b block generator,ic,ic.vg,47.2,163.8,1,118,S/D:1,0,ic.su2x1
+Contact,b block generator,midref,midref.a,104.52,95.5,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,106.24,95.5,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,107.96,95.5,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,96.78,95.5,1,33,S/D:1,1,dummy midref.dum0x1
+Contact,b block generator,midref,midref.a,97.64,95.5,2,32,S/D:2,0,dummy midref.dum0x1 midref.m4x1
+Contact,b block generator,midref,midref.a,99.36,95.5,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,101.08,95.5,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,102.8,95.5,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,120.0,98.3,2,32,S/D:2,0,midref.m4x1 dummy midref.dum0x1
+Contact,b block generator,midref,midref.a,120.86,98.3,1,33,S/D:1,1,dummy midref.dum0x1
+Contact,b block generator,midref,midref.a,109.68,98.3,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,111.4,98.3,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,113.12,98.3,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,114.84,98.3,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,116.56,98.3,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.a,118.28,98.3,2,32,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,119.14,98.3,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,105.38,98.3,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,107.1,98.3,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,108.82,98.3,2,53,S/D:2,0,midref.m5x1 midref.m4x1
+Contact,b block generator,midref,midref.n,110.54,98.3,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,112.26,98.3,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,113.98,98.3,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,115.7,98.3,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,117.42,98.3,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,98.5,98.3,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,100.22,98.3,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,101.94,98.3,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,103.66,98.3,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,119.14,95.5,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,105.38,95.5,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,107.1,95.5,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,108.82,95.5,2,53,S/D:2,0,midref.m4x1 midref.m5x1
+Contact,b block generator,midref,midref.n,110.54,95.5,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,112.26,95.5,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,113.98,95.5,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,115.7,95.5,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,117.42,95.5,2,53,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,midref.n,98.5,95.5,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,100.22,95.5,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,101.94,95.5,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,midref.n,103.66,95.5,2,53,S/D:2,0,midref.m4x2
+Contact,b block generator,midref,vref,120.0,95.5,2,147,S/D:2,0,midref.m5x1 dummy midref.dum1x1
+Contact,b block generator,midref,vref,120.86,95.5,1,148,S/D:1,1,dummy midref.dum1x1
+Contact,b block generator,midref,vref,109.68,95.5,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,111.4,95.5,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,113.12,95.5,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,114.84,95.5,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,116.56,95.5,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,118.28,95.5,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,104.52,98.3,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,106.24,98.3,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,107.96,98.3,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,96.78,98.3,1,148,S/D:1,1,dummy midref.dum1x1
+Contact,b block generator,midref,vref,97.64,98.3,2,147,S/D:2,0,dummy midref.dum1x1 midref.m5x1
+Contact,b block generator,midref,vref,99.36,98.3,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,101.08,98.3,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,midref,vref,102.8,98.3,2,147,S/D:2,0,midref.m5x2
+Contact,b block generator,ramp,vramp,180.5,95.35,1,87,S/D:1,1,dummy ramp.dum0x1
+Contact,b block generator,ramp,vramp,181.3,95.35,2,86,S/D:2,0,dummy ramp.dum0x1 ramp.rstx1
+Contact,b block generator,ramp,vrlo,182.1,95.35,2,36,S/D:2,0,ramp.rstx1 dummy ramp.dum1x1
+Contact,b block generator,ramp,vrlo,182.9,95.35,1,37,S/D:1,1,dummy ramp.dum1x1
+Contact,b block generator,sw0,bot_0,24.73,51.75,1,13,S/D:1,0,sw0.s2_xnx1
+Contact,b block generator,sw0,sw0.s0b,17.86,54.87,1,2,S/D:1,0,sw0.i0nx1
+Contact,b block generator,sw0,sw0.s1b,19.93,54.87,1,2,S/D:1,0,sw0.i1nx1
+Contact,b block generator,sw0,sw0.s2b,23.93,54.87,1,1,S/D:1,0,sw0.i2nx1
+Contact,b block generator,sw0,sw0.top,22.02,54.9,2,3,S/D:2,0,sw0.s0_xnx1 sw0.s1_xnx1
+Contact,b block generator,sw1,bot_1,65.73,51.75,1,13,S/D:1,0,sw1.s2_xnx1
+Contact,b block generator,sw1,sw1.s0b,58.86,54.87,1,2,S/D:1,0,sw1.i0nx1
+Contact,b block generator,sw1,sw1.s1b,60.93,54.87,1,2,S/D:1,0,sw1.i1nx1
+Contact,b block generator,sw1,sw1.s2b,64.93,54.87,1,1,S/D:1,0,sw1.i2nx1
+Contact,b block generator,sw1,sw1.top,63.02,54.9,2,3,S/D:2,0,sw1.s0_xnx1 sw1.s1_xnx1
+Contact,b block generator,sw2,bot_2,106.73,51.75,1,13,S/D:1,0,sw2.s2_xnx1
+Contact,b block generator,sw2,sw2.s0b,99.86,54.87,1,2,S/D:1,0,sw2.i0nx1
+Contact,b block generator,sw2,sw2.s1b,101.93,54.87,1,2,S/D:1,0,sw2.i1nx1
+Contact,b block generator,sw2,sw2.s2b,105.93,54.87,1,1,S/D:1,0,sw2.i2nx1
+Contact,b block generator,sw2,sw2.top,104.02,54.9,2,3,S/D:2,0,sw2.s0_xnx1 sw2.s1_xnx1
+Contact,b block generator,sw3,bot_3,147.73,51.75,1,13,S/D:1,0,sw3.s2_xnx1
+Contact,b block generator,sw3,sw3.s0b,140.86,54.87,1,2,S/D:1,0,sw3.i0nx1
+Contact,b block generator,sw3,sw3.s1b,142.93,54.87,1,2,S/D:1,0,sw3.i1nx1
+Contact,b block generator,sw3,sw3.s2b,146.93,54.87,1,1,S/D:1,0,sw3.i2px1
+Contact,b block generator,sw3,sw3.top,145.02,54.9,2,3,S/D:2,0,sw3.s0_xnx1 sw3.s1_xnx1
+Contact,c library cell,dig,cnt_clk,51.88,17.58,2,22,gate:2,0,dig.f0_m6x1 dig.f0_m24x1
+Contact,c library cell,dig,cnt_clk,49.64,29.7,2,22,gate:2,0,dig.c0_xff_m6x1 dig.c0_xff_m24x1
+Contact,c library cell,dig,cnt_clk,92.88,17.58,2,22,gate:2,0,dig.f1_m24x1 dig.f1_m6x1
+Contact,c library cell,dig,cnt_clk,90.64,29.7,2,22,gate:2,0,dig.c1_xff_m24x1 dig.c1_xff_m6x1
+Contact,c library cell,dig,cnt_clk,133.88,17.58,2,22,gate:2,0,dig.f2_m24x1 dig.f2_m6x1
+Contact,c library cell,dig,cnt_clk,131.64,29.7,2,22,gate:2,0,dig.c2_xff_m24x1 dig.c2_xff_m6x1
+Contact,c library cell,dig,cnt_clk,174.88,17.58,2,22,gate:2,0,dig.f3_m6x1 dig.f3_m24x1
+Contact,c library cell,dig,cnt_clk,172.64,29.7,2,22,gate:2,0,dig.c3_xff_m6x1 dig.c3_xff_m24x1
+Contact,c library cell,dig,dig.t0,65.025,18.18,2,8,S/D:2,0,dig.f0_m17x2
+Contact,c library cell,dig,dig.t0,65.025,16.96,2,8,S/D:2,0,dig.f0_m14x2
+Contact,c library cell,dig,dig.t0,96.365,17.61,2,8,gate:2,0,dig.f1_m12x1 dig.f1_m1x1
+Contact,c library cell,dig,dig.t0,49.62,17.605,4,6,gate:4,0,dig.g0_xi1_m1x2 dig.g0_xi1_m0x2
+Contact,c library cell,dig,dig.t1,106.025,16.96,2,8,S/D:2,0,dig.f1_m14x2
+Contact,c library cell,dig,dig.t1,106.025,18.18,2,8,S/D:2,0,dig.f1_m17x2
+Contact,c library cell,dig,dig.t1,137.365,17.61,2,8,gate:2,0,dig.f2_m12x1 dig.f2_m1x1
+Contact,c library cell,dig,dig.t1,90.62,17.605,4,6,gate:4,0,dig.g1_xi1_m0x2 dig.g1_xi1_m1x2
+Contact,c library cell,dig,dig.t2,147.025,18.18,2,8,S/D:2,0,dig.f2_m17x2
+Contact,c library cell,dig,dig.t2,147.025,16.96,2,8,S/D:2,0,dig.f2_m14x2
+Contact,c library cell,dig,dig.t2,178.365,17.61,2,8,gate:2,0,dig.f3_m1x1 dig.f3_m12x1
+Contact,c library cell,dig,dig.t2,131.62,17.605,4,6,gate:4,0,dig.g2_xi1_m1x2 dig.g2_xi1_m0x2
+Contact,c library cell,dig,dig.t3,188.025,16.96,2,6,S/D:2,0,dig.f3_m14x2
+Contact,c library cell,dig,dig.t3,188.025,18.18,2,6,S/D:2,0,dig.f3_m17x2
+Contact,c library cell,dig,dig.t3,172.62,17.605,4,4,S/D:4,0,dig.f3_m17x2 dig.f3_m14x2
+Contact,c library cell,dig,dig.xc0_xff_a_1315_24,56.875,30.32,2,4,S/D:2,0,dig.c0_xff_m3x1 dig.c0_xff_m22x1
+Contact,c library cell,dig,dig.xc0_xff_a_1315_24,56.875,29.1,2,4,S/D:2,0,dig.c0_xff_m0x1 dig.c0_xff_m16x1
+Contact,c library cell,dig,dig.xc0_xff_a_1315_24,55.715,29.67,2,4,gate:2,0,dig.c0_xff_m2x1 dig.c0_xff_m10x1
+Contact,c library cell,dig,dig.xc0_xff_a_1709_68,58.495,29.1,2,4,S/D:2,0,dig.c0_xff_m0x1 dig.c0_xff_m21x1
+Contact,c library cell,dig,dig.xc0_xff_a_1709_68,58.495,30.32,2,4,S/D:2,0,dig.c0_xff_m3x1 dig.c0_xff_m4x1
+Contact,c library cell,dig,dig.xc0_xff_a_1709_68,60.885,29.68,2,4,gate:2,0,dig.c0_xff_m18x1 dig.c0_xff_m9x1
+Contact,c library cell,dig,dig.xc0_xff_a_2187_24,61.495,29.68,4,4,gate:4,0,dig.c0_xff_m17x2 dig.c0_xff_m14x2
+Contact,c library cell,dig,dig.xc0_xff_a_2187_24,61.345,30.32,1,7,S/D:1,0,dig.c0_xff_m9x1
+Contact,c library cell,dig,dig.xc0_xff_a_2187_24,60.085,29.675,2,6,gate:2,0,dig.c0_xff_m8x1 dig.c0_xff_m15x1
+Contact,c library cell,dig,dig.xc0_xff_a_28_68,49.28,30.32,1,7,S/D:1,0,dig.c0_xff_m6x1
+Contact,c library cell,dig,dig.xc0_xff_a_28_68,49.28,28.66,1,7,S/D:1,0,dig.c0_xff_m24x1
+Contact,c library cell,dig,dig.xc0_xff_a_28_68,50.25,29.705,2,6,S/D:2,0,dig.c0_xff_m24x1 dig.c0_xff_m6x1
+Contact,c library cell,dig,dig.xc0_xff_a_28_68,51.325,29.56,4,4,S/D:2 gate:2,0,dig.c0_xff_m25x1 dig.c0_xff_m5x1 dig.c0_xff_m24x1 dig.c0_xff_m6x1
+Contact,c library cell,dig,dig.xc0_xff_a_28_68,52.525,29.63,1,7,gate:1,0,dig.c0_xff_m11x1
+Contact,c library cell,dig,dig.xc0_xff_a_28_68,57.4,29.675,1,7,gate:1,0,dig.c0_xff_m3x1
+Contact,c library cell,dig,dig.xc0_xff_a_28_68,59.465,29.675,1,7,gate:1,0,dig.c0_xff_m21x1
+Contact,c library cell,dig,dig.xc0_xff_a_28_68,55.115,29.67,1,7,gate:1,0,dig.c0_xff_m7x1
+Contact,c library cell,dig,dig.xc0_xff_a_332_68,50.88,30.32,1,5,S/D:1,0,dig.c0_xff_m25x1
+Contact,c library cell,dig,dig.xc0_xff_a_332_68,51.925,29.86,1,5,gate:1,0,dig.c0_xff_m13x1
+Contact,c library cell,dig,dig.xc0_xff_a_332_68,58.0,29.675,2,4,gate:2,0,dig.c0_xff_m0x1 dig.c0_xff_m4x1
+Contact,c library cell,dig,dig.xc0_xff_a_332_68,54.195,29.67,1,5,gate:1,0,dig.c0_xff_m20x1
+Contact,c library cell,dig,dig.xc0_xff_a_853_68,53.735,29.1,2,4,S/D:2,0,dig.c0_xff_m12x1 dig.c0_xff_m20x1
+Contact,c library cell,dig,dig.xc0_xff_a_853_68,53.735,30.32,2,4,S/D:2,0,dig.c0_xff_m1x1 dig.c0_xff_m7x1
+Contact,c library cell,dig,dig.xc0_xff_a_853_68,56.375,29.675,2,4,gate:2,0,dig.c0_xff_m22x1 dig.c0_xff_m16x1
+Contact,c library cell,dig,dig.xc1_xff_a_1315_24,97.875,29.1,2,4,S/D:2,0,dig.c1_xff_m16x1 dig.c1_xff_m0x1
+Contact,c library cell,dig,dig.xc1_xff_a_1315_24,97.875,30.32,2,4,S/D:2,0,dig.c1_xff_m22x1 dig.c1_xff_m3x1
+Contact,c library cell,dig,dig.xc1_xff_a_1315_24,96.715,29.67,2,4,gate:2,0,dig.c1_xff_m2x1 dig.c1_xff_m10x1
+Contact,c library cell,dig,dig.xc1_xff_a_1709_68,101.885,29.68,2,4,gate:2,0,dig.c1_xff_m18x1 dig.c1_xff_m9x1
+Contact,c library cell,dig,dig.xc1_xff_a_1709_68,99.495,30.32,2,4,S/D:2,0,dig.c1_xff_m3x1 dig.c1_xff_m4x1
+Contact,c library cell,dig,dig.xc1_xff_a_1709_68,99.495,29.1,2,4,S/D:2,0,dig.c1_xff_m0x1 dig.c1_xff_m21x1
+Contact,c library cell,dig,dig.xc1_xff_a_2187_24,101.085,29.675,2,6,gate:2,0,dig.c1_xff_m8x1 dig.c1_xff_m15x1
+Contact,c library cell,dig,dig.xc1_xff_a_2187_24,102.495,29.68,4,4,gate:4,0,dig.c1_xff_m17x2 dig.c1_xff_m14x2
+Contact,c library cell,dig,dig.xc1_xff_a_2187_24,102.345,30.32,1,7,S/D:1,0,dig.c1_xff_m9x1
+Contact,c library cell,dig,dig.xc1_xff_a_28_68,100.465,29.675,1,7,gate:1,0,dig.c1_xff_m21x1
+Contact,c library cell,dig,dig.xc1_xff_a_28_68,93.525,29.63,1,7,gate:1,0,dig.c1_xff_m11x1
+Contact,c library cell,dig,dig.xc1_xff_a_28_68,96.115,29.67,1,7,gate:1,0,dig.c1_xff_m7x1
+Contact,c library cell,dig,dig.xc1_xff_a_28_68,90.28,28.66,1,7,S/D:1,0,dig.c1_xff_m24x1
+Contact,c library cell,dig,dig.xc1_xff_a_28_68,90.28,30.32,1,7,S/D:1,0,dig.c1_xff_m6x1
+Contact,c library cell,dig,dig.xc1_xff_a_28_68,91.25,29.705,2,6,S/D:2,0,dig.c1_xff_m6x1 dig.c1_xff_m24x1
+Contact,c library cell,dig,dig.xc1_xff_a_28_68,92.325,29.56,4,4,S/D:2 gate:2,0,dig.c1_xff_m5x1 dig.c1_xff_m25x1 dig.c1_xff_m6x1 dig.c1_xff_m24x1
+Contact,c library cell,dig,dig.xc1_xff_a_28_68,98.4,29.675,1,7,gate:1,0,dig.c1_xff_m3x1
+Contact,c library cell,dig,dig.xc1_xff_a_332_68,95.195,29.67,1,5,gate:1,0,dig.c1_xff_m20x1
+Contact,c library cell,dig,dig.xc1_xff_a_332_68,92.925,29.86,1,5,gate:1,0,dig.c1_xff_m13x1
+Contact,c library cell,dig,dig.xc1_xff_a_332_68,91.88,30.32,1,5,S/D:1,0,dig.c1_xff_m25x1
+Contact,c library cell,dig,dig.xc1_xff_a_332_68,99.0,29.675,2,4,gate:2,0,dig.c1_xff_m0x1 dig.c1_xff_m4x1
+Contact,c library cell,dig,dig.xc1_xff_a_853_68,94.735,30.32,2,4,S/D:2,0,dig.c1_xff_m1x1 dig.c1_xff_m7x1
+Contact,c library cell,dig,dig.xc1_xff_a_853_68,94.735,29.1,2,4,S/D:2,0,dig.c1_xff_m20x1 dig.c1_xff_m12x1
+Contact,c library cell,dig,dig.xc1_xff_a_853_68,97.375,29.675,2,4,gate:2,0,dig.c1_xff_m16x1 dig.c1_xff_m22x1
+Contact,c library cell,dig,dig.xc2_xff_a_1315_24,137.715,29.67,2,4,gate:2,0,dig.c2_xff_m2x1 dig.c2_xff_m10x1
+Contact,c library cell,dig,dig.xc2_xff_a_1315_24,138.875,29.1,2,4,S/D:2,0,dig.c2_xff_m16x1 dig.c2_xff_m0x1
+Contact,c library cell,dig,dig.xc2_xff_a_1315_24,138.875,30.32,2,4,S/D:2,0,dig.c2_xff_m22x1 dig.c2_xff_m3x1
+Contact,c library cell,dig,dig.xc2_xff_a_1709_68,140.495,29.1,2,4,S/D:2,0,dig.c2_xff_m0x1 dig.c2_xff_m21x1
+Contact,c library cell,dig,dig.xc2_xff_a_1709_68,140.495,30.32,2,4,S/D:2,0,dig.c2_xff_m3x1 dig.c2_xff_m4x1
+Contact,c library cell,dig,dig.xc2_xff_a_1709_68,142.885,29.68,2,4,gate:2,0,dig.c2_xff_m9x1 dig.c2_xff_m18x1
+Contact,c library cell,dig,dig.xc2_xff_a_2187_24,143.495,29.68,4,4,gate:4,0,dig.c2_xff_m14x2 dig.c2_xff_m17x2
+Contact,c library cell,dig,dig.xc2_xff_a_2187_24,143.345,30.32,1,7,S/D:1,0,dig.c2_xff_m9x1
+Contact,c library cell,dig,dig.xc2_xff_a_2187_24,142.085,29.675,2,6,gate:2,0,dig.c2_xff_m15x1 dig.c2_xff_m8x1
+Contact,c library cell,dig,dig.xc2_xff_a_28_68,131.28,30.32,1,7,S/D:1,0,dig.c2_xff_m6x1
+Contact,c library cell,dig,dig.xc2_xff_a_28_68,134.525,29.63,1,7,gate:1,0,dig.c2_xff_m11x1
+Contact,c library cell,dig,dig.xc2_xff_a_28_68,137.115,29.67,1,7,gate:1,0,dig.c2_xff_m7x1
+Contact,c library cell,dig,dig.xc2_xff_a_28_68,141.465,29.675,1,7,gate:1,0,dig.c2_xff_m21x1
+Contact,c library cell,dig,dig.xc2_xff_a_28_68,139.4,29.675,1,7,gate:1,0,dig.c2_xff_m3x1
+Contact,c library cell,dig,dig.xc2_xff_a_28_68,133.325,29.56,4,4,gate:4,0,dig.c2_xff_m3x1 dig.c2_xff_m21x1 dig.c2_xff_m7x1 dig.c2_xff_m11x1
+Contact,c library cell,dig,dig.xc2_xff_a_28_68,132.25,29.705,2,6,S/D:2,0,dig.c2_xff_m6x1 dig.c2_xff_m24x1
+Contact,c library cell,dig,dig.xc2_xff_a_28_68,131.28,28.66,1,7,S/D:1,0,dig.c2_xff_m24x1
+Contact,c library cell,dig,dig.xc2_xff_a_332_68,132.88,30.32,1,5,S/D:1,0,dig.c2_xff_m25x1
+Contact,c library cell,dig,dig.xc2_xff_a_332_68,133.925,29.86,1,5,gate:1,0,dig.c2_xff_m13x1
+Contact,c library cell,dig,dig.xc2_xff_a_332_68,136.195,29.67,1,5,gate:1,0,dig.c2_xff_m20x1
+Contact,c library cell,dig,dig.xc2_xff_a_332_68,140.0,29.675,2,4,gate:2,0,dig.c2_xff_m4x1 dig.c2_xff_m0x1
+Contact,c library cell,dig,dig.xc2_xff_a_853_68,138.375,29.675,2,4,gate:2,0,dig.c2_xff_m22x1 dig.c2_xff_m16x1
+Contact,c library cell,dig,dig.xc2_xff_a_853_68,135.735,29.1,2,4,S/D:2,0,dig.c2_xff_m12x1 dig.c2_xff_m20x1
+Contact,c library cell,dig,dig.xc2_xff_a_853_68,135.735,30.32,2,4,S/D:2,0,dig.c2_xff_m1x1 dig.c2_xff_m7x1
+Contact,c library cell,dig,dig.xc3_xff_a_1315_24,179.875,30.32,2,4,S/D:2,0,dig.c3_xff_m22x1 dig.c3_xff_m3x1
+Contact,c library cell,dig,dig.xc3_xff_a_1315_24,178.715,29.67,2,4,gate:2,0,dig.c3_xff_m2x1 dig.c3_xff_m10x1
+Contact,c library cell,dig,dig.xc3_xff_a_1315_24,179.875,29.1,2,4,S/D:2,0,dig.c3_xff_m16x1 dig.c3_xff_m0x1
+Contact,c library cell,dig,dig.xc3_xff_a_1709_68,183.885,29.68,2,4,gate:2,0,dig.c3_xff_m9x1 dig.c3_xff_m18x1
+Contact,c library cell,dig,dig.xc3_xff_a_1709_68,181.495,30.32,2,4,S/D:2,0,dig.c3_xff_m3x1 dig.c3_xff_m4x1
+Contact,c library cell,dig,dig.xc3_xff_a_1709_68,181.495,29.1,2,4,S/D:2,0,dig.c3_xff_m0x1 dig.c3_xff_m21x1
+Contact,c library cell,dig,dig.xc3_xff_a_2187_24,183.085,29.675,2,6,gate:2,0,dig.c3_xff_m15x1 dig.c3_xff_m8x1
+Contact,c library cell,dig,dig.xc3_xff_a_2187_24,184.345,30.32,1,7,S/D:1,0,dig.c3_xff_m9x1
+Contact,c library cell,dig,dig.xc3_xff_a_2187_24,184.495,29.68,4,4,gate:4,0,dig.c3_xff_m14x2 dig.c3_xff_m17x2
+Contact,c library cell,dig,dig.xc3_xff_a_28_68,182.465,29.675,1,7,gate:1,0,dig.c3_xff_m21x1
+Contact,c library cell,dig,dig.xc3_xff_a_28_68,178.115,29.67,1,7,gate:1,0,dig.c3_xff_m7x1
+Contact,c library cell,dig,dig.xc3_xff_a_28_68,172.28,28.66,1,7,S/D:1,0,dig.c3_xff_m24x1
+Contact,c library cell,dig,dig.xc3_xff_a_28_68,172.28,30.32,1,7,S/D:1,0,dig.c3_xff_m6x1
+Contact,c library cell,dig,dig.xc3_xff_a_28_68,173.25,29.705,2,6,S/D:2,0,dig.c3_xff_m6x1 dig.c3_xff_m24x1
+Contact,c library cell,dig,dig.xc3_xff_a_28_68,174.325,29.56,4,4,S/D:2 gate:2,0,dig.c3_xff_m25x1 dig.c3_xff_m5x1 dig.c3_xff_m6x1 dig.c3_xff_m24x1
+Contact,c library cell,dig,dig.xc3_xff_a_28_68,175.525,29.63,1,7,gate:1,0,dig.c3_xff_m11x1
+Contact,c library cell,dig,dig.xc3_xff_a_28_68,180.4,29.675,1,7,gate:1,0,dig.c3_xff_m3x1
+Contact,c library cell,dig,dig.xc3_xff_a_332_68,177.195,29.67,1,5,gate:1,0,dig.c3_xff_m20x1
+Contact,c library cell,dig,dig.xc3_xff_a_332_68,173.88,30.32,1,5,S/D:1,0,dig.c3_xff_m25x1
+Contact,c library cell,dig,dig.xc3_xff_a_332_68,174.925,29.86,1,5,gate:1,0,dig.c3_xff_m13x1
+Contact,c library cell,dig,dig.xc3_xff_a_332_68,181.0,29.675,2,4,gate:2,0,dig.c3_xff_m4x1 dig.c3_xff_m0x1
+Contact,c library cell,dig,dig.xc3_xff_a_853_68,176.735,30.32,2,4,S/D:2,0,dig.c3_xff_m1x1 dig.c3_xff_m7x1
+Contact,c library cell,dig,dig.xc3_xff_a_853_68,176.735,29.1,2,4,S/D:2,0,dig.c3_xff_m12x1 dig.c3_xff_m20x1
+Contact,c library cell,dig,dig.xc3_xff_a_853_68,179.375,29.675,2,4,gate:2,0,dig.c3_xff_m22x1 dig.c3_xff_m16x1
+Contact,c library cell,dig,dig.xf0_a_1315_24,59.115,16.96,2,4,S/D:2,0,dig.f0_m22x1 dig.f0_m3x1
+Contact,c library cell,dig,dig.xf0_a_1315_24,57.955,17.61,2,4,gate:2,0,dig.f0_m2x1 dig.f0_m10x1
+Contact,c library cell,dig,dig.xf0_a_1315_24,59.115,18.18,2,4,S/D:2,0,dig.f0_m16x1 dig.f0_m0x1
+Contact,c library cell,dig,dig.xf0_a_1709_68,60.735,18.18,2,4,S/D:2,0,dig.f0_m0x1 dig.f0_m21x1
+Contact,c library cell,dig,dig.xf0_a_1709_68,60.735,16.96,2,4,S/D:2,0,dig.f0_m4x1 dig.f0_m3x1
+Contact,c library cell,dig,dig.xf0_a_1709_68,63.125,17.6,2,4,gate:2,0,dig.f0_m9x1 dig.f0_m18x1
+Contact,c library cell,dig,dig.xf0_a_2187_24,63.735,17.6,4,4,gate:4,0,dig.f0_m14x2 dig.f0_m17x2
+Contact,c library cell,dig,dig.xf0_a_2187_24,63.585,16.96,1,7,S/D:1,0,dig.f0_m9x1
+Contact,c library cell,dig,dig.xf0_a_2187_24,62.325,17.605,2,6,gate:2,0,dig.f0_m15x1 dig.f0_m8x1
+Contact,c library cell,dig,dig.xf0_a_28_68,51.52,16.96,1,7,S/D:1,0,dig.f0_m6x1
+Contact,c library cell,dig,dig.xf0_a_28_68,51.52,18.62,1,7,S/D:1,0,dig.f0_m24x1
+Contact,c library cell,dig,dig.xf0_a_28_68,56.435,17.61,1,7,gate:1,0,dig.f0_m20x1
+Contact,c library cell,dig,dig.xf0_a_28_68,60.24,17.605,2,6,gate:2,0,dig.f0_m4x1 dig.f0_m0x1
+Contact,c library cell,dig,dig.xf0_a_28_68,52.49,17.575,3,5,gate:3,0,dig.f0_m13x1 dig.f0_m25x1 dig.f0_m5x1
+Contact,c library cell,dig,dig.xf0_a_332_68,61.705,17.605,1,5,gate:1,0,dig.f0_m21x1
+Contact,c library cell,dig,dig.xf0_a_332_68,54.765,17.61,1,5,gate:1,0,dig.f0_m11x1
+Contact,c library cell,dig,dig.xf0_a_332_68,53.12,16.96,1,5,S/D:1,0,dig.f0_m25x1
+Contact,c library cell,dig,dig.xf0_a_332_68,53.12,18.18,1,5,S/D:1,0,dig.f0_m5x1
+Contact,c library cell,dig,dig.xf0_a_332_68,57.355,17.61,1,5,gate:1,0,dig.f0_m7x1
+Contact,c library cell,dig,dig.xf0_a_332_68,59.64,17.605,1,5,gate:1,0,dig.f0_m3x1
+Contact,c library cell,dig,dig.xf0_a_853_68,55.975,16.96,2,4,S/D:2,0,dig.f0_m1x1 dig.f0_m7x1
+Contact,c library cell,dig,dig.xf0_a_853_68,55.975,18.18,2,4,S/D:2,0,dig.f0_m12x1 dig.f0_m20x1
+Contact,c library cell,dig,dig.xf0_a_853_68,58.615,17.605,2,4,gate:2,0,dig.f0_m22x1 dig.f0_m16x1
+Contact,c library cell,dig,dig.xf1_a_1315_24,100.115,16.96,2,4,S/D:2,0,dig.f1_m22x1 dig.f1_m3x1
+Contact,c library cell,dig,dig.xf1_a_1315_24,98.955,17.61,2,4,gate:2,0,dig.f1_m10x1 dig.f1_m2x1
+Contact,c library cell,dig,dig.xf1_a_1315_24,100.115,18.18,2,4,S/D:2,0,dig.f1_m16x1 dig.f1_m0x1
+Contact,c library cell,dig,dig.xf1_a_1709_68,101.735,18.18,2,4,S/D:2,0,dig.f1_m21x1 dig.f1_m0x1
+Contact,c library cell,dig,dig.xf1_a_1709_68,101.735,16.96,2,4,S/D:2,0,dig.f1_m3x1 dig.f1_m4x1
+Contact,c library cell,dig,dig.xf1_a_1709_68,104.125,17.6,2,4,gate:2,0,dig.f1_m9x1 dig.f1_m18x1
+Contact,c library cell,dig,dig.xf1_a_2187_24,104.585,16.96,1,7,S/D:1,0,dig.f1_m9x1
+Contact,c library cell,dig,dig.xf1_a_2187_24,104.735,17.6,4,4,gate:4,0,dig.f1_m14x2 dig.f1_m17x2
+Contact,c library cell,dig,dig.xf1_a_2187_24,103.325,17.605,2,6,gate:2,0,dig.f1_m8x1 dig.f1_m15x1
+Contact,c library cell,dig,dig.xf1_a_28_68,97.435,17.61,1,7,gate:1,0,dig.f1_m20x1
+Contact,c library cell,dig,dig.xf1_a_28_68,92.52,16.96,1,7,S/D:1,0,dig.f1_m6x1
+Contact,c library cell,dig,dig.xf1_a_28_68,92.52,18.62,1,7,S/D:1,0,dig.f1_m24x1
+Contact,c library cell,dig,dig.xf1_a_28_68,101.24,17.605,2,6,gate:2,0,dig.f1_m0x1 dig.f1_m4x1
+Contact,c library cell,dig,dig.xf1_a_28_68,93.49,17.575,3,5,gate:3,0,dig.f1_m13x1 dig.f1_m5x1 dig.f1_m25x1
+Contact,c library cell,dig,dig.xf1_a_332_68,94.12,18.18,1,5,S/D:1,0,dig.f1_m5x1
+Contact,c library cell,dig,dig.xf1_a_332_68,98.355,17.61,1,5,gate:1,0,dig.f1_m7x1
+Contact,c library cell,dig,dig.xf1_a_332_68,95.765,17.61,1,5,gate:1,0,dig.f1_m11x1
+Contact,c library cell,dig,dig.xf1_a_332_68,100.64,17.605,1,5,gate:1,0,dig.f1_m3x1
+Contact,c library cell,dig,dig.xf1_a_332_68,102.705,17.605,1,5,gate:1,0,dig.f1_m21x1
+Contact,c library cell,dig,dig.xf1_a_332_68,94.12,16.96,1,5,S/D:1,0,dig.f1_m25x1
+Contact,c library cell,dig,dig.xf1_a_853_68,96.975,16.96,2,4,S/D:2,0,dig.f1_m1x1 dig.f1_m7x1
+Contact,c library cell,dig,dig.xf1_a_853_68,96.975,18.18,2,4,S/D:2,0,dig.f1_m20x1 dig.f1_m12x1
+Contact,c library cell,dig,dig.xf1_a_853_68,99.615,17.605,2,4,gate:2,0,dig.f1_m16x1 dig.f1_m22x1
+Contact,c library cell,dig,dig.xf2_a_1315_24,141.115,16.96,2,4,S/D:2,0,dig.f2_m3x1 dig.f2_m22x1
+Contact,c library cell,dig,dig.xf2_a_1315_24,139.955,17.61,2,4,gate:2,0,dig.f2_m10x1 dig.f2_m2x1
+Contact,c library cell,dig,dig.xf2_a_1315_24,141.115,18.18,2,4,S/D:2,0,dig.f2_m16x1 dig.f2_m0x1
+Contact,c library cell,dig,dig.xf2_a_1709_68,142.735,18.18,2,4,S/D:2,0,dig.f2_m0x1 dig.f2_m21x1
+Contact,c library cell,dig,dig.xf2_a_1709_68,142.735,16.96,2,4,S/D:2,0,dig.f2_m3x1 dig.f2_m4x1
+Contact,c library cell,dig,dig.xf2_a_1709_68,145.125,17.6,2,4,gate:2,0,dig.f2_m18x1 dig.f2_m9x1
+Contact,c library cell,dig,dig.xf2_a_2187_24,145.735,17.6,4,4,gate:4,0,dig.f2_m17x2 dig.f2_m14x2
+Contact,c library cell,dig,dig.xf2_a_2187_24,144.325,17.605,2,6,gate:2,0,dig.f2_m8x1 dig.f2_m15x1
+Contact,c library cell,dig,dig.xf2_a_2187_24,145.585,16.96,1,7,S/D:1,0,dig.f2_m9x1
+Contact,c library cell,dig,dig.xf2_a_28_68,133.52,18.62,1,7,S/D:1,0,dig.f2_m24x1
+Contact,c library cell,dig,dig.xf2_a_28_68,134.49,17.575,3,5,gate:3,0,dig.f2_m5x1 dig.f2_m25x1 dig.f2_m13x1
+Contact,c library cell,dig,dig.xf2_a_28_68,138.435,17.61,1,7,gate:1,0,dig.f2_m20x1
+Contact,c library cell,dig,dig.xf2_a_28_68,142.24,17.605,2,6,gate:2,0,dig.f2_m0x1 dig.f2_m4x1
+Contact,c library cell,dig,dig.xf2_a_28_68,133.52,16.96,1,7,S/D:1,0,dig.f2_m6x1
+Contact,c library cell,dig,dig.xf2_a_332_68,143.705,17.605,1,5,gate:1,0,dig.f2_m21x1
+Contact,c library cell,dig,dig.xf2_a_332_68,135.12,18.18,1,5,S/D:1,0,dig.f2_m5x1
+Contact,c library cell,dig,dig.xf2_a_332_68,135.12,16.96,1,5,S/D:1,0,dig.f2_m25x1
+Contact,c library cell,dig,dig.xf2_a_332_68,136.765,17.61,1,5,gate:1,0,dig.f2_m11x1
+Contact,c library cell,dig,dig.xf2_a_332_68,139.355,17.61,1,5,gate:1,0,dig.f2_m7x1
+Contact,c library cell,dig,dig.xf2_a_332_68,141.64,17.605,1,5,gate:1,0,dig.f2_m3x1
+Contact,c library cell,dig,dig.xf2_a_853_68,137.975,18.18,2,4,S/D:2,0,dig.f2_m20x1 dig.f2_m12x1
+Contact,c library cell,dig,dig.xf2_a_853_68,137.975,16.96,2,4,S/D:2,0,dig.f2_m1x1 dig.f2_m7x1
+Contact,c library cell,dig,dig.xf2_a_853_68,140.615,17.605,2,4,gate:2,0,dig.f2_m16x1 dig.f2_m22x1
+Contact,c library cell,dig,dig.xf3_a_1315_24,182.115,18.18,2,4,S/D:2,0,dig.f3_m0x1 dig.f3_m16x1
+Contact,c library cell,dig,dig.xf3_a_1315_24,180.955,17.61,2,4,gate:2,0,dig.f3_m2x1 dig.f3_m10x1
+Contact,c library cell,dig,dig.xf3_a_1315_24,182.115,16.96,2,4,S/D:2,0,dig.f3_m22x1 dig.f3_m3x1
+Contact,c library cell,dig,dig.xf3_a_1709_68,183.735,16.96,2,4,S/D:2,0,dig.f3_m3x1 dig.f3_m4x1
+Contact,c library cell,dig,dig.xf3_a_1709_68,183.735,18.18,2,4,S/D:2,0,dig.f3_m21x1 dig.f3_m0x1
+Contact,c library cell,dig,dig.xf3_a_1709_68,186.125,17.6,2,4,gate:2,0,dig.f3_m9x1 dig.f3_m18x1
+Contact,c library cell,dig,dig.xf3_a_2187_24,185.325,17.605,2,6,gate:2,0,dig.f3_m8x1 dig.f3_m15x1
+Contact,c library cell,dig,dig.xf3_a_2187_24,186.585,16.96,1,7,S/D:1,0,dig.f3_m9x1
+Contact,c library cell,dig,dig.xf3_a_2187_24,186.735,17.6,4,4,S/D:2 gate:2,0,dig.f3_m9x1 dig.f3_m8x1 dig.f3_m15x1 dig.f3_m18x1
+Contact,c library cell,dig,dig.xf3_a_28_68,174.52,18.62,1,7,S/D:1,0,dig.f3_m24x1
+Contact,c library cell,dig,dig.xf3_a_28_68,175.49,17.575,3,5,gate:3,0,dig.f3_m25x1 dig.f3_m13x1 dig.f3_m5x1
+Contact,c library cell,dig,dig.xf3_a_28_68,179.435,17.61,1,7,gate:1,0,dig.f3_m20x1
+Contact,c library cell,dig,dig.xf3_a_28_68,183.24,17.605,2,6,gate:2,0,dig.f3_m4x1 dig.f3_m0x1
+Contact,c library cell,dig,dig.xf3_a_28_68,174.52,16.96,1,7,S/D:1,0,dig.f3_m6x1
+Contact,c library cell,dig,dig.xf3_a_332_68,176.12,18.18,1,5,S/D:1,0,dig.f3_m5x1
+Contact,c library cell,dig,dig.xf3_a_332_68,177.765,17.61,1,5,gate:1,0,dig.f3_m11x1
+Contact,c library cell,dig,dig.xf3_a_332_68,180.355,17.61,1,5,gate:1,0,dig.f3_m7x1
+Contact,c library cell,dig,dig.xf3_a_332_68,182.64,17.605,1,5,gate:1,0,dig.f3_m3x1
+Contact,c library cell,dig,dig.xf3_a_332_68,184.705,17.605,1,5,gate:1,0,dig.f3_m21x1
+Contact,c library cell,dig,dig.xf3_a_332_68,176.12,16.96,1,5,S/D:1,0,dig.f3_m25x1
+Contact,c library cell,dig,dig.xf3_a_853_68,178.975,16.96,2,4,S/D:2,0,dig.f3_m1x1 dig.f3_m7x1
+Contact,c library cell,dig,dig.xf3_a_853_68,178.975,18.18,2,4,S/D:2,0,dig.f3_m12x1 dig.f3_m20x1
+Contact,c library cell,dig,dig.xf3_a_853_68,181.615,17.605,2,4,gate:2,0,dig.f3_m22x1 dig.f3_m16x1
+Contact,c library cell,dig,dig.xg0.a1,31.04,22.48,2,18,S/D:2,0,dig.g0_xi9_m1x2
+Contact,c library cell,dig,dig.xg0.a1,32.64,22.48,2,18,S/D:2,0,dig.g0_xi9_m1x2
+Contact,c library cell,dig,dig.xg0.a1,30.58,29.675,8,12,gate:8,0,dig.g0_xi11_m0x4 dig.g0_xi11_m1x4
+Contact,c library cell,dig,dig.xg0.a2,52.88,24.8,2,14,S/D:2,0,dig.g0_xi10_m1x2
+Contact,c library cell,dig,dig.xg0.a2,54.48,24.8,2,14,S/D:2,0,dig.g0_xi10_m1x2
+Contact,c library cell,dig,dig.xg0.a2,41.78,29.675,8,8,S/D:8,0,dig.g0_xi10_m1x4 dig.g0_xi10_m0x4
+Contact,c library cell,dig,dig.xg0.b1,45.52,22.48,2,14,S/D:2,0,dig.g0_xi13_m1x2
+Contact,c library cell,dig,dig.xg0.b1,43.92,22.48,2,14,S/D:2,0,dig.g0_xi13_m1x2
+Contact,c library cell,dig,dig.xg0.b2,38.88,24.8,2,10,S/D:2,0,dig.g0_xi14_m1x2
+Contact,c library cell,dig,dig.xg0.b2,40.48,24.8,2,10,S/D:2,0,dig.g0_xi14_m1x2
+Contact,c library cell,dig,dig.xg0.clkinb,50.08,16.73,2,10,S/D:2,0,dig.g0_xi1_m1x2
+Contact,c library cell,dig,dig.xg0.clkinb,42.34,17.605,4,8,gate:4,0,dig.g0_xi2_m1x2 dig.g0_xi2_m0x2
+Contact,c library cell,dig,dig.xg0.clkinbb,42.8,16.73,2,6,S/D:2,0,dig.g0_xi2_m1x2
+Contact,c library cell,dig,dig.xg0.k1,64.64,24.8,2,14,S/D:2,0,dig.g0_xi4_m1x2
+Contact,c library cell,dig,dig.xg0.k1,66.24,24.8,2,14,S/D:2,0,dig.g0_xi4_m1x2
+Contact,c library cell,dig,dig.xg0.k1,60.26,25.445,8,8,gate:8,0,dig.g0_xi6_m0x4 dig.g0_xi6_m1x4
+Contact,c library cell,dig,dig.xg0.k2,60.72,24.8,2,14,S/D:2,0,dig.g0_xi6_m1x2
+Contact,c library cell,dig,dig.xg0.k2,62.32,24.8,2,14,S/D:2,0,dig.g0_xi6_m1x2
+Contact,c library cell,dig,dig.xg0.k2,56.34,25.445,8,8,gate:8,0,dig.g0_xi8_m0x4 dig.g0_xi8_m1x4
+Contact,c library cell,dig,dig.xg0.k3,56.8,24.8,2,14,S/D:2,0,dig.g0_xi8_m1x2
+Contact,c library cell,dig,dig.xg0.k3,58.4,24.8,2,14,S/D:2,0,dig.g0_xi8_m1x2
+Contact,c library cell,dig,dig.xg0.k3,52.42,25.445,8,8,gate:8,0,dig.g0_xi10_m0x4 dig.g0_xi10_m1x4
+Contact,c library cell,dig,dig.xg0.m1,38.88,16.96,2,14,S/D:2,0,dig.g0_xi3_m1x2
+Contact,c library cell,dig,dig.xg0.m1,40.48,16.96,2,14,S/D:2,0,dig.g0_xi3_m1x2
+Contact,c library cell,dig,dig.xg0.m1,34.5,17.605,8,8,gate:8,0,dig.g0_xi5_m1x4 dig.g0_xi5_m0x4
+Contact,c library cell,dig,dig.xg0.m2,34.96,16.96,2,14,S/D:2,0,dig.g0_xi5_m1x2
+Contact,c library cell,dig,dig.xg0.m2,36.56,16.96,2,14,S/D:2,0,dig.g0_xi5_m1x2
+Contact,c library cell,dig,dig.xg0.m2,30.58,17.605,8,8,S/D:8,0,dig.g0_xi5_m1x4 dig.g0_xi5_m0x4
+Contact,c library cell,dig,dig.xg0.m3,32.64,16.96,2,14,S/D:2,0,dig.g0_xi7_m1x2
+Contact,c library cell,dig,dig.xg0.m3,31.04,16.96,2,14,S/D:2,0,dig.g0_xi7_m1x2
+Contact,c library cell,dig,dig.xg0.m3,30.58,21.835,8,8,S/D:8,0,dig.g0_xi7_m1x4 dig.g0_xi7_m0x4
+Contact,c library cell,dig,dig.xg0.n1,45.04,18.79,2,12,S/D:2,0,dig.g0_xn1_m0x2
+Contact,c library cell,dig,dig.xg0.n1,46.64,16.96,2,12,S/D:2,0,dig.g0_xn1_m3x2
+Contact,c library cell,dig,dig.xg0.n1,46.64,18.79,2,12,S/D:2,0,dig.g0_xn1_m2x2
+Contact,c library cell,dig,dig.xg0.n1,38.42,17.605,6,8,S/D:6,0,dig.g0_xn1_m2x2 dig.g0_xn1_m3x2 dig.g0_xn1_m0x2
+Contact,c library cell,dig,dig.xg0.n2,52.88,20.65,2,8,S/D:2,0,dig.g0_xn2_m0x2
+Contact,c library cell,dig,dig.xg0.n2,54.48,20.65,2,8,S/D:2,0,dig.g0_xn2_m2x2
+Contact,c library cell,dig,dig.xg0.n2,56.9,21.835,4,6,gate:4,0,dig.g0_xl2_xd1_m1x2 dig.g0_xl2_xd1_m0x2
+Contact,c library cell,dig,dig.xg0.n2,54.48,22.48,2,8,S/D:2,0,dig.g0_xn2_m3x2
+Contact,c library cell,dig,dig.xg0.n2d,64.08,22.71,2,10,S/D:2,0,dig.g0_xl2_xd4_m1x2
+Contact,c library cell,dig,dig.xg0.n2d,64.18,25.445,4,8,S/D:4,0,dig.g0_xl2_xd4_m1x2 dig.g0_xl2_xd4_m0x2
+Contact,c library cell,dig,dig.xg0.x1,41.68,22.71,2,10,S/D:2,0,dig.g0_xl1_xd4_m1x2
+Contact,c library cell,dig,dig.xg0.x1,43.46,21.835,4,8,S/D:4,0,dig.g0_xl1_xd4_m1x2 dig.g0_xl1_xd4_m0x2
+Contact,c library cell,dig,dig.xg0.x2,42.8,24.57,2,10,S/D:2,0,dig.g0_xl3_xd4_m1x2
+Contact,c library cell,dig,dig.xg0.x2,38.42,25.445,4,8,S/D:4,0,dig.g0_xl3_xd4_m1x2 dig.g0_xl3_xd4_m0x2
+Contact,c library cell,dig,dig.xg0.xl1.d1,34.96,22.71,2,6,S/D:2,0,dig.g0_xl1_xd1_m1x2
+Contact,c library cell,dig,dig.xg0.xl1.d1,36.74,21.835,4,4,gate:4,0,dig.g0_xl1_xd2_m0x2 dig.g0_xl1_xd2_m1x2
+Contact,c library cell,dig,dig.xg0.xl1.d2,37.2,22.71,2,6,S/D:2,0,dig.g0_xl1_xd2_m1x2
+Contact,c library cell,dig,dig.xg0.xl1.d2,38.98,21.835,4,4,gate:4,0,dig.g0_xl1_xd3_m1x2 dig.g0_xl1_xd3_m0x2
+Contact,c library cell,dig,dig.xg0.xl1.d3,39.44,22.71,2,6,S/D:2,0,dig.g0_xl1_xd3_m1x2
+Contact,c library cell,dig,dig.xg0.xl1.d3,41.22,21.835,4,4,gate:4,0,dig.g0_xl1_xd4_m1x2 dig.g0_xl1_xd4_m0x2
+Contact,c library cell,dig,dig.xg0.xl2.d1,57.36,22.71,2,6,S/D:2,0,dig.g0_xl2_xd1_m1x2
+Contact,c library cell,dig,dig.xg0.xl2.d1,59.14,21.835,4,4,S/D:4,0,dig.g0_xl2_xd1_m1x2 dig.g0_xl2_xd1_m0x2
+Contact,c library cell,dig,dig.xg0.xl2.d2,59.6,22.71,2,6,S/D:2,0,dig.g0_xl2_xd2_m1x2
+Contact,c library cell,dig,dig.xg0.xl2.d2,61.38,21.835,4,4,S/D:4,0,dig.g0_xl2_xd2_m1x2 dig.g0_xl2_xd2_m0x2
+Contact,c library cell,dig,dig.xg0.xl2.d3,61.84,22.71,2,6,S/D:2,0,dig.g0_xl2_xd3_m1x2
+Contact,c library cell,dig,dig.xg0.xl2.d3,63.62,21.835,4,4,gate:4,0,dig.g0_xl2_xd4_m0x2 dig.g0_xl2_xd4_m1x2
+Contact,c library cell,dig,dig.xg0.xl3.d1,50.64,24.57,2,6,S/D:2,0,dig.g0_xl3_xd1_m1x2
+Contact,c library cell,dig,dig.xg0.xl3.d1,46.82,25.445,4,4,gate:4,0,dig.g0_xl3_xd2_m0x2 dig.g0_xl3_xd2_m1x2
+Contact,c library cell,dig,dig.xg0.xl3.d2,47.28,24.57,2,6,S/D:2,0,dig.g0_xl3_xd2_m1x2
+Contact,c library cell,dig,dig.xg0.xl3.d2,44.58,25.445,4,4,S/D:4,0,dig.g0_xl3_xd2_m1x2 dig.g0_xl3_xd2_m0x2
+Contact,c library cell,dig,dig.xg0.xl3.d3,45.04,24.57,2,6,S/D:2,0,dig.g0_xl3_xd3_m1x2
+Contact,c library cell,dig,dig.xg0.xl3.d3,42.34,25.445,4,4,gate:4,0,dig.g0_xl3_xd4_m0x2 dig.g0_xl3_xd4_m1x2
+Contact,c library cell,dig,dig.xg0.y1,50.0,22.48,2,12,S/D:2,0,dig.g0_xn3_m3x2
+Contact,c library cell,dig,dig.xg0.y1,48.4,20.65,2,12,S/D:2,0,dig.g0_xn3_m0x2
+Contact,c library cell,dig,dig.xg0.y1,50.0,20.65,2,12,S/D:2,0,dig.g0_xn3_m2x2
+Contact,c library cell,dig,dig.xg0.y1,34.5,25.445,6,8,S/D:6,0,dig.g0_xn3_m2x2 dig.g0_xn3_m0x2 dig.g0_xn3_m3x2
+Contact,c library cell,dig,dig.xg0.y1b,34.96,24.8,2,22,S/D:2,0,dig.g0_xi15_m1x2
+Contact,c library cell,dig,dig.xg0.y1b,36.56,24.8,2,22,S/D:2,0,dig.g0_xi15_m1x2
+Contact,c library cell,dig,dig.xg0.y1b,34.5,29.675,8,16,S/D:8,0,dig.g0_xi15_m1x4 dig.g0_xi15_m0x4
+Contact,c library cell,dig,dig.xg0_xn1_a_28_68,47.44,16.445,1,3,S/D:1,0,dig.g0_xn1_m3x1
+Contact,c library cell,dig,dig.xg0_xn1_a_28_68,45.84,16.775,2,2,S/D:2,0,dig.g0_xn1_m1x1 dig.g0_xn1_m3x1
+Contact,c library cell,dig,dig.xg0_xn1_a_28_68,44.24,16.775,1,3,S/D:1,0,dig.g0_xn1_m1x1
+Contact,c library cell,dig,dig.xg0_xn2_a_28_68,53.68,22.665,2,2,S/D:2,0,dig.g0_xn2_m1x1 dig.g0_xn2_m3x1
+Contact,c library cell,dig,dig.xg0_xn2_a_28_68,55.28,22.995,1,3,S/D:1,0,dig.g0_xn2_m3x1
+Contact,c library cell,dig,dig.xg0_xn2_a_28_68,52.08,22.665,1,3,S/D:1,0,dig.g0_xn2_m1x1
+Contact,c library cell,dig,dig.xg0_xn3_a_28_68,49.2,22.665,2,2,S/D:2,0,dig.g0_xn3_m1x1 dig.g0_xn3_m3x1
+Contact,c library cell,dig,dig.xg0_xn3_a_28_68,50.8,22.995,1,3,S/D:1,0,dig.g0_xn3_m3x1
+Contact,c library cell,dig,dig.xg0_xn3_a_28_68,47.6,22.665,1,3,S/D:1,0,dig.g0_xn3_m1x1
+Contact,c library cell,dig,dig.xg1.a1,72.04,22.48,2,18,S/D:2,0,dig.g1_xi9_m1x2
+Contact,c library cell,dig,dig.xg1.a1,73.64,22.48,2,18,S/D:2,0,dig.g1_xi9_m1x2
+Contact,c library cell,dig,dig.xg1.a1,71.58,29.675,8,12,gate:8,0,dig.g1_xi11_m0x4 dig.g1_xi11_m1x4
+Contact,c library cell,dig,dig.xg1.a2,93.88,24.8,2,14,S/D:2,0,dig.g1_xi10_m1x2
+Contact,c library cell,dig,dig.xg1.a2,95.48,24.8,2,14,S/D:2,0,dig.g1_xi10_m1x2
+Contact,c library cell,dig,dig.xg1.a2,82.78,29.675,8,8,gate:8,0,dig.g1_xi12_m0x4 dig.g1_xi12_m1x4
+Contact,c library cell,dig,dig.xg1.b1,84.92,22.48,2,14,S/D:2,0,dig.g1_xi13_m1x2
+Contact,c library cell,dig,dig.xg1.b1,86.52,22.48,2,14,S/D:2,0,dig.g1_xi13_m1x2
+Contact,c library cell,dig,dig.xg1.b2,79.88,24.8,2,10,S/D:2,0,dig.g1_xi14_m1x2
+Contact,c library cell,dig,dig.xg1.b2,81.48,24.8,2,10,S/D:2,0,dig.g1_xi14_m1x2
+Contact,c library cell,dig,dig.xg1.clkinb,83.34,17.605,4,8,gate:4,0,dig.g1_xi2_m1x2 dig.g1_xi2_m0x2
+Contact,c library cell,dig,dig.xg1.clkinb,91.08,16.73,2,10,S/D:2,0,dig.g1_xi1_m1x2
+Contact,c library cell,dig,dig.xg1.clkinbb,83.8,16.73,2,6,S/D:2,0,dig.g1_xi2_m1x2
+Contact,c library cell,dig,dig.xg1.k1,105.64,24.8,2,14,S/D:2,0,dig.g1_xi4_m1x2
+Contact,c library cell,dig,dig.xg1.k1,107.24,24.8,2,14,S/D:2,0,dig.g1_xi4_m1x2
+Contact,c library cell,dig,dig.xg1.k1,101.26,25.445,8,8,S/D:8,0,dig.g1_xi4_m1x4 dig.g1_xi4_m0x4
+Contact,c library cell,dig,dig.xg1.k2,101.72,24.8,2,14,S/D:2,0,dig.g1_xi6_m1x2
+Contact,c library cell,dig,dig.xg1.k2,103.32,24.8,2,14,S/D:2,0,dig.g1_xi6_m1x2
+Contact,c library cell,dig,dig.xg1.k2,97.34,25.445,8,8,gate:8,0,dig.g1_xi8_m0x4 dig.g1_xi8_m1x4
+Contact,c library cell,dig,dig.xg1.k3,97.8,24.8,2,14,S/D:2,0,dig.g1_xi8_m1x2
+Contact,c library cell,dig,dig.xg1.k3,99.4,24.8,2,14,S/D:2,0,dig.g1_xi8_m1x2
+Contact,c library cell,dig,dig.xg1.k3,93.42,25.445,8,8,gate:8,0,dig.g1_xi10_m1x4 dig.g1_xi10_m0x4
+Contact,c library cell,dig,dig.xg1.m1,79.88,16.96,2,14,S/D:2,0,dig.g1_xi3_m1x2
+Contact,c library cell,dig,dig.xg1.m1,81.48,16.96,2,14,S/D:2,0,dig.g1_xi3_m1x2
+Contact,c library cell,dig,dig.xg1.m1,75.5,17.605,8,8,gate:8,0,dig.g1_xi5_m0x4 dig.g1_xi5_m1x4
+Contact,c library cell,dig,dig.xg1.m2,75.96,16.96,2,14,S/D:2,0,dig.g1_xi5_m1x2
+Contact,c library cell,dig,dig.xg1.m2,77.56,16.96,2,14,S/D:2,0,dig.g1_xi5_m1x2
+Contact,c library cell,dig,dig.xg1.m2,71.58,17.605,8,8,S/D:8,0,dig.g1_xi5_m0x4 dig.g1_xi5_m1x4
+Contact,c library cell,dig,dig.xg1.m3,72.04,16.96,2,14,S/D:2,0,dig.g1_xi7_m1x2
+Contact,c library cell,dig,dig.xg1.m3,73.64,16.96,2,14,S/D:2,0,dig.g1_xi7_m1x2
+Contact,c library cell,dig,dig.xg1.m3,71.58,21.835,8,8,S/D:8,0,dig.g1_xi7_m1x4 dig.g1_xi7_m0x4
+Contact,c library cell,dig,dig.xg1.n1,86.04,18.79,2,12,S/D:2,0,dig.g1_xn1_m0x2
+Contact,c library cell,dig,dig.xg1.n1,87.64,18.79,2,12,S/D:2,0,dig.g1_xn1_m2x2
+Contact,c library cell,dig,dig.xg1.n1,79.42,17.605,6,8,S/D:6,0,dig.g1_xn1_m2x2 dig.g1_xn1_m0x2 dig.g1_xn1_m3x2
+Contact,c library cell,dig,dig.xg1.n1,87.64,16.96,2,12,S/D:2,0,dig.g1_xn1_m3x2
+Contact,c library cell,dig,dig.xg1.n2,93.88,20.65,2,8,S/D:2,0,dig.g1_xn2_m0x2
+Contact,c library cell,dig,dig.xg1.n2,95.48,20.65,2,8,S/D:2,0,dig.g1_xn2_m2x2
+Contact,c library cell,dig,dig.xg1.n2,97.9,21.835,4,6,gate:4,0,dig.g1_xl2_xd1_m1x2 dig.g1_xl2_xd1_m0x2
+Contact,c library cell,dig,dig.xg1.n2,95.48,22.48,2,8,S/D:2,0,dig.g1_xn2_m3x2
+Contact,c library cell,dig,dig.xg1.n2d,105.08,22.71,2,10,S/D:2,0,dig.g1_xl2_xd4_m1x2
+Contact,c library cell,dig,dig.xg1.n2d,105.18,25.445,4,8,S/D:4,0,dig.g1_xl2_xd4_m0x2 dig.g1_xl2_xd4_m1x2
+Contact,c library cell,dig,dig.xg1.x1,82.68,22.71,2,10,S/D:2,0,dig.g1_xl1_xd4_m1x2
+Contact,c library cell,dig,dig.xg1.x1,84.46,21.835,4,8,S/D:4,0,dig.g1_xl1_xd4_m1x2 dig.g1_xl1_xd4_m0x2
+Contact,c library cell,dig,dig.xg1.x2,83.8,24.57,2,10,S/D:2,0,dig.g1_xl3_xd4_m1x2
+Contact,c library cell,dig,dig.xg1.x2,79.42,25.445,4,8,S/D:4,0,dig.g1_xl3_xd4_m1x2 dig.g1_xl3_xd4_m0x2
+Contact,c library cell,dig,dig.xg1.xl1.d1,75.96,22.71,2,6,S/D:2,0,dig.g1_xl1_xd1_m1x2
+Contact,c library cell,dig,dig.xg1.xl1.d1,77.74,21.835,4,4,S/D:4,0,dig.g1_xl1_xd1_m0x2 dig.g1_xl1_xd1_m1x2
+Contact,c library cell,dig,dig.xg1.xl1.d2,79.98,21.835,4,4,gate:4,0,dig.g1_xl1_xd3_m0x2 dig.g1_xl1_xd3_m1x2
+Contact,c library cell,dig,dig.xg1.xl1.d2,78.2,22.71,2,6,S/D:2,0,dig.g1_xl1_xd2_m1x2
+Contact,c library cell,dig,dig.xg1.xl1.d3,80.44,22.71,2,6,S/D:2,0,dig.g1_xl1_xd3_m1x2
+Contact,c library cell,dig,dig.xg1.xl1.d3,82.22,21.835,4,4,S/D:4,0,dig.g1_xl1_xd3_m0x2 dig.g1_xl1_xd3_m1x2
+Contact,c library cell,dig,dig.xg1.xl2.d1,98.36,22.71,2,6,S/D:2,0,dig.g1_xl2_xd1_m1x2
+Contact,c library cell,dig,dig.xg1.xl2.d1,100.14,21.835,4,4,S/D:4,0,dig.g1_xl2_xd1_m0x2 dig.g1_xl2_xd1_m1x2
+Contact,c library cell,dig,dig.xg1.xl2.d2,100.6,22.71,2,6,S/D:2,0,dig.g1_xl2_xd2_m1x2
+Contact,c library cell,dig,dig.xg1.xl2.d2,102.38,21.835,4,4,S/D:4,0,dig.g1_xl2_xd2_m0x2 dig.g1_xl2_xd2_m1x2
+Contact,c library cell,dig,dig.xg1.xl2.d3,104.62,21.835,4,4,gate:4,0,dig.g1_xl2_xd4_m1x2 dig.g1_xl2_xd4_m0x2
+Contact,c library cell,dig,dig.xg1.xl2.d3,102.84,22.71,2,6,S/D:2,0,dig.g1_xl2_xd3_m1x2
+Contact,c library cell,dig,dig.xg1.xl3.d1,91.64,24.57,2,6,S/D:2,0,dig.g1_xl3_xd1_m1x2
+Contact,c library cell,dig,dig.xg1.xl3.d1,87.82,25.445,4,4,gate:4,0,dig.g1_xl3_xd2_m0x2 dig.g1_xl3_xd2_m1x2
+Contact,c library cell,dig,dig.xg1.xl3.d2,88.28,24.57,2,6,S/D:2,0,dig.g1_xl3_xd2_m1x2
+Contact,c library cell,dig,dig.xg1.xl3.d2,85.58,25.445,4,4,gate:4,0,dig.g1_xl3_xd3_m0x2 dig.g1_xl3_xd3_m1x2
+Contact,c library cell,dig,dig.xg1.xl3.d3,86.04,24.57,2,6,S/D:2,0,dig.g1_xl3_xd3_m1x2
+Contact,c library cell,dig,dig.xg1.xl3.d3,83.34,25.445,4,4,gate:4,0,dig.g1_xl3_xd4_m0x2 dig.g1_xl3_xd4_m1x2
+Contact,c library cell,dig,dig.xg1.y1,91.0,22.48,2,12,S/D:2,0,dig.g1_xn3_m3x2
+Contact,c library cell,dig,dig.xg1.y1,91.0,20.65,2,12,S/D:2,0,dig.g1_xn3_m2x2
+Contact,c library cell,dig,dig.xg1.y1,75.5,25.445,6,8,S/D:6,0,dig.g1_xn3_m2x2 dig.g1_xn3_m3x2 dig.g1_xn3_m0x2
+Contact,c library cell,dig,dig.xg1.y1,89.4,20.65,2,12,S/D:2,0,dig.g1_xn3_m0x2
+Contact,c library cell,dig,dig.xg1.y1b,75.96,24.8,2,22,S/D:2,0,dig.g1_xi15_m1x2
+Contact,c library cell,dig,dig.xg1.y1b,77.56,24.8,2,22,S/D:2,0,dig.g1_xi15_m1x2
+Contact,c library cell,dig,dig.xg1.y1b,75.5,29.675,8,16,S/D:8,0,dig.g1_xi15_m1x4 dig.g1_xi15_m0x4
+Contact,c library cell,dig,dig.xg1_xn1_a_28_68,85.24,16.775,1,3,S/D:1,0,dig.g1_xn1_m1x1
+Contact,c library cell,dig,dig.xg1_xn1_a_28_68,86.84,16.775,2,2,S/D:2,0,dig.g1_xn1_m1x1 dig.g1_xn1_m3x1
+Contact,c library cell,dig,dig.xg1_xn1_a_28_68,88.44,16.445,1,3,S/D:1,0,dig.g1_xn1_m3x1
+Contact,c library cell,dig,dig.xg1_xn2_a_28_68,94.68,22.665,2,2,S/D:2,0,dig.g1_xn2_m3x1 dig.g1_xn2_m1x1
+Contact,c library cell,dig,dig.xg1_xn2_a_28_68,96.28,22.995,1,3,S/D:1,0,dig.g1_xn2_m3x1
+Contact,c library cell,dig,dig.xg1_xn2_a_28_68,93.08,22.665,1,3,S/D:1,0,dig.g1_xn2_m1x1
+Contact,c library cell,dig,dig.xg1_xn3_a_28_68,91.8,22.995,1,3,S/D:1,0,dig.g1_xn3_m3x1
+Contact,c library cell,dig,dig.xg1_xn3_a_28_68,88.6,22.665,1,3,S/D:1,0,dig.g1_xn3_m1x1
+Contact,c library cell,dig,dig.xg1_xn3_a_28_68,90.2,22.665,2,2,S/D:2,0,dig.g1_xn3_m1x1 dig.g1_xn3_m3x1
+Contact,c library cell,dig,dig.xg2.a1,113.04,22.48,2,18,S/D:2,0,dig.g2_xi9_m1x2
+Contact,c library cell,dig,dig.xg2.a1,114.64,22.48,2,18,S/D:2,0,dig.g2_xi9_m1x2
+Contact,c library cell,dig,dig.xg2.a1,112.58,29.675,8,12,gate:8,0,dig.g2_xi11_m1x4 dig.g2_xi11_m0x4
+Contact,c library cell,dig,dig.xg2.a2,134.88,24.8,2,14,S/D:2,0,dig.g2_xi10_m1x2
+Contact,c library cell,dig,dig.xg2.a2,136.48,24.8,2,14,S/D:2,0,dig.g2_xi10_m1x2
+Contact,c library cell,dig,dig.xg2.a2,123.78,29.675,8,8,S/D:8,0,dig.g2_xi10_m1x4 dig.g2_xi10_m0x4
+Contact,c library cell,dig,dig.xg2.b1,125.92,22.48,2,14,S/D:2,0,dig.g2_xi13_m1x2
+Contact,c library cell,dig,dig.xg2.b1,127.52,22.48,2,14,S/D:2,0,dig.g2_xi13_m1x2
+Contact,c library cell,dig,dig.xg2.b2,120.88,24.8,2,10,S/D:2,0,dig.g2_xi14_m1x2
+Contact,c library cell,dig,dig.xg2.b2,122.48,24.8,2,10,S/D:2,0,dig.g2_xi14_m1x2
+Contact,c library cell,dig,dig.xg2.clkinb,132.08,16.73,2,10,S/D:2,0,dig.g2_xi1_m1x2
+Contact,c library cell,dig,dig.xg2.clkinb,124.34,17.605,4,8,gate:4,0,dig.g2_xi2_m1x2 dig.g2_xi2_m0x2
+Contact,c library cell,dig,dig.xg2.clkinbb,124.8,16.73,2,6,S/D:2,0,dig.g2_xi2_m1x2
+Contact,c library cell,dig,dig.xg2.k1,148.24,24.8,2,14,S/D:2,0,dig.g2_xi4_m1x2
+Contact,c library cell,dig,dig.xg2.k1,146.64,24.8,2,14,S/D:2,0,dig.g2_xi4_m1x2
+Contact,c library cell,dig,dig.xg2.k1,142.26,25.445,8,8,gate:8,0,dig.g2_xi6_m0x4 dig.g2_xi6_m1x4
+Contact,c library cell,dig,dig.xg2.k2,142.72,24.8,2,14,S/D:2,0,dig.g2_xi6_m1x2
+Contact,c library cell,dig,dig.xg2.k2,144.32,24.8,2,14,S/D:2,0,dig.g2_xi6_m1x2
+Contact,c library cell,dig,dig.xg2.k2,138.34,25.445,8,8,gate:8,0,dig.g2_xi8_m0x4 dig.g2_xi8_m1x4
+Contact,c library cell,dig,dig.xg2.k3,138.8,24.8,2,14,S/D:2,0,dig.g2_xi8_m1x2
+Contact,c library cell,dig,dig.xg2.k3,140.4,24.8,2,14,S/D:2,0,dig.g2_xi8_m1x2
+Contact,c library cell,dig,dig.xg2.k3,134.42,25.445,8,8,gate:8,0,dig.g2_xi10_m0x4 dig.g2_xi10_m1x4
+Contact,c library cell,dig,dig.xg2.m1,120.88,16.96,2,14,S/D:2,0,dig.g2_xi3_m1x2
+Contact,c library cell,dig,dig.xg2.m1,122.48,16.96,2,14,S/D:2,0,dig.g2_xi3_m1x2
+Contact,c library cell,dig,dig.xg2.m1,116.5,17.605,8,8,S/D:8,0,dig.g2_xi3_m1x4 dig.g2_xi3_m0x4
+Contact,c library cell,dig,dig.xg2.m2,116.96,16.96,2,14,S/D:2,0,dig.g2_xi5_m1x2
+Contact,c library cell,dig,dig.xg2.m2,118.56,16.96,2,14,S/D:2,0,dig.g2_xi5_m1x2
+Contact,c library cell,dig,dig.xg2.m2,112.58,17.605,8,8,gate:8,0,dig.g2_xi7_m1x4 dig.g2_xi7_m0x4
+Contact,c library cell,dig,dig.xg2.m3,113.04,16.96,2,14,S/D:2,0,dig.g2_xi7_m1x2
+Contact,c library cell,dig,dig.xg2.m3,114.64,16.96,2,14,S/D:2,0,dig.g2_xi7_m1x2
+Contact,c library cell,dig,dig.xg2.m3,112.58,21.835,8,8,S/D:8,0,dig.g2_xi7_m1x4 dig.g2_xi7_m0x4
+Contact,c library cell,dig,dig.xg2.n1,128.64,16.96,2,12,S/D:2,0,dig.g2_xn1_m3x2
+Contact,c library cell,dig,dig.xg2.n1,128.64,18.79,2,12,S/D:2,0,dig.g2_xn1_m2x2
+Contact,c library cell,dig,dig.xg2.n1,120.42,17.605,6,8,S/D:6,0,dig.g2_xn1_m2x2 dig.g2_xn1_m3x2 dig.g2_xn1_m0x2
+Contact,c library cell,dig,dig.xg2.n1,127.04,18.79,2,12,S/D:2,0,dig.g2_xn1_m0x2
+Contact,c library cell,dig,dig.xg2.n2,134.88,20.65,2,8,S/D:2,0,dig.g2_xn2_m0x2
+Contact,c library cell,dig,dig.xg2.n2,136.48,20.65,2,8,S/D:2,0,dig.g2_xn2_m2x2
+Contact,c library cell,dig,dig.xg2.n2,138.9,21.835,4,6,gate:4,0,dig.g2_xl2_xd1_m0x2 dig.g2_xl2_xd1_m1x2
+Contact,c library cell,dig,dig.xg2.n2,136.48,22.48,2,8,S/D:2,0,dig.g2_xn2_m3x2
+Contact,c library cell,dig,dig.xg2.n2d,146.08,22.71,2,10,S/D:2,0,dig.g2_xl2_xd4_m1x2
+Contact,c library cell,dig,dig.xg2.n2d,146.18,25.445,4,8,S/D:4,0,dig.g2_xl2_xd4_m1x2 dig.g2_xl2_xd4_m0x2
+Contact,c library cell,dig,dig.xg2.x1,125.46,21.835,4,8,S/D:4,0,dig.g2_xl1_xd4_m0x2 dig.g2_xl1_xd4_m1x2
+Contact,c library cell,dig,dig.xg2.x1,123.68,22.71,2,10,S/D:2,0,dig.g2_xl1_xd4_m1x2
+Contact,c library cell,dig,dig.xg2.x2,124.8,24.57,2,10,S/D:2,0,dig.g2_xl3_xd4_m1x2
+Contact,c library cell,dig,dig.xg2.x2,120.42,25.445,4,8,S/D:4,0,dig.g2_xl3_xd4_m1x2 dig.g2_xl3_xd4_m0x2
+Contact,c library cell,dig,dig.xg2.xl1.d1,116.96,22.71,2,6,S/D:2,0,dig.g2_xl1_xd1_m1x2
+Contact,c library cell,dig,dig.xg2.xl1.d1,118.74,21.835,4,4,S/D:4,0,dig.g2_xl1_xd1_m1x2 dig.g2_xl1_xd1_m0x2
+Contact,c library cell,dig,dig.xg2.xl1.d2,119.2,22.71,2,6,S/D:2,0,dig.g2_xl1_xd2_m1x2
+Contact,c library cell,dig,dig.xg2.xl1.d2,120.98,21.835,4,4,gate:4,0,dig.g2_xl1_xd3_m0x2 dig.g2_xl1_xd3_m1x2
+Contact,c library cell,dig,dig.xg2.xl1.d3,121.44,22.71,2,6,S/D:2,0,dig.g2_xl1_xd3_m1x2
+Contact,c library cell,dig,dig.xg2.xl1.d3,123.22,21.835,4,4,gate:4,0,dig.g2_xl1_xd4_m0x2 dig.g2_xl1_xd4_m1x2
+Contact,c library cell,dig,dig.xg2.xl2.d1,139.36,22.71,2,6,S/D:2,0,dig.g2_xl2_xd1_m1x2
+Contact,c library cell,dig,dig.xg2.xl2.d1,141.14,21.835,4,4,gate:4,0,dig.g2_xl2_xd2_m0x2 dig.g2_xl2_xd2_m1x2
+Contact,c library cell,dig,dig.xg2.xl2.d2,141.6,22.71,2,6,S/D:2,0,dig.g2_xl2_xd2_m1x2
+Contact,c library cell,dig,dig.xg2.xl2.d2,143.38,21.835,4,4,gate:4,0,dig.g2_xl2_xd3_m0x2 dig.g2_xl2_xd3_m1x2
+Contact,c library cell,dig,dig.xg2.xl2.d3,143.84,22.71,2,6,S/D:2,0,dig.g2_xl2_xd3_m1x2
+Contact,c library cell,dig,dig.xg2.xl2.d3,145.62,21.835,4,4,gate:4,0,dig.g2_xl2_xd4_m0x2 dig.g2_xl2_xd4_m1x2
+Contact,c library cell,dig,dig.xg2.xl3.d1,132.64,24.57,2,6,S/D:2,0,dig.g2_xl3_xd1_m1x2
+Contact,c library cell,dig,dig.xg2.xl3.d1,128.82,25.445,4,4,gate:4,0,dig.g2_xl3_xd2_m0x2 dig.g2_xl3_xd2_m1x2
+Contact,c library cell,dig,dig.xg2.xl3.d2,129.28,24.57,2,6,S/D:2,0,dig.g2_xl3_xd2_m1x2
+Contact,c library cell,dig,dig.xg2.xl3.d2,126.58,25.445,4,4,gate:4,0,dig.g2_xl3_xd3_m0x2 dig.g2_xl3_xd3_m1x2
+Contact,c library cell,dig,dig.xg2.xl3.d3,127.04,24.57,2,6,S/D:2,0,dig.g2_xl3_xd3_m1x2
+Contact,c library cell,dig,dig.xg2.xl3.d3,124.34,25.445,4,4,gate:4,0,dig.g2_xl3_xd4_m0x2 dig.g2_xl3_xd4_m1x2
+Contact,c library cell,dig,dig.xg2.y1,130.4,20.65,2,12,S/D:2,0,dig.g2_xn3_m0x2
+Contact,c library cell,dig,dig.xg2.y1,132.0,20.65,2,12,S/D:2,0,dig.g2_xn3_m2x2
+Contact,c library cell,dig,dig.xg2.y1,116.5,25.445,6,8,S/D:6,0,dig.g2_xn3_m2x2 dig.g2_xn3_m0x2 dig.g2_xn3_m3x2
+Contact,c library cell,dig,dig.xg2.y1,132.0,22.48,2,12,S/D:2,0,dig.g2_xn3_m3x2
+Contact,c library cell,dig,dig.xg2.y1b,116.96,24.8,2,22,S/D:2,0,dig.g2_xi15_m1x2
+Contact,c library cell,dig,dig.xg2.y1b,118.56,24.8,2,22,S/D:2,0,dig.g2_xi15_m1x2
+Contact,c library cell,dig,dig.xg2.y1b,116.5,29.675,8,16,S/D:8,0,dig.g2_xi15_m1x4 dig.g2_xi15_m0x4
+Contact,c library cell,dig,dig.xg2_xn1_a_28_68,126.24,16.775,1,3,S/D:1,0,dig.g2_xn1_m1x1
+Contact,c library cell,dig,dig.xg2_xn1_a_28_68,127.84,16.775,2,2,S/D:2,0,dig.g2_xn1_m1x1 dig.g2_xn1_m3x1
+Contact,c library cell,dig,dig.xg2_xn1_a_28_68,129.44,16.445,1,3,S/D:1,0,dig.g2_xn1_m3x1
+Contact,c library cell,dig,dig.xg2_xn2_a_28_68,137.28,22.995,1,3,S/D:1,0,dig.g2_xn2_m3x1
+Contact,c library cell,dig,dig.xg2_xn2_a_28_68,134.08,22.665,1,3,S/D:1,0,dig.g2_xn2_m1x1
+Contact,c library cell,dig,dig.xg2_xn2_a_28_68,135.68,22.665,2,2,S/D:2,0,dig.g2_xn2_m1x1 dig.g2_xn2_m3x1
+Contact,c library cell,dig,dig.xg2_xn3_a_28_68,131.2,22.665,2,2,S/D:2,0,dig.g2_xn3_m1x1 dig.g2_xn3_m3x1
+Contact,c library cell,dig,dig.xg2_xn3_a_28_68,132.8,22.995,1,3,S/D:1,0,dig.g2_xn3_m3x1
+Contact,c library cell,dig,dig.xg2_xn3_a_28_68,129.6,22.665,1,3,S/D:1,0,dig.g2_xn3_m1x1
+Contact,c library cell,dig,dig.xg3.a1,154.04,22.48,2,18,S/D:2,0,dig.g3_xi9_m1x2
+Contact,c library cell,dig,dig.xg3.a1,155.64,22.48,2,18,S/D:2,0,dig.g3_xi9_m1x2
+Contact,c library cell,dig,dig.xg3.a1,153.58,29.675,8,12,gate:8,0,dig.g3_xi11_m1x4 dig.g3_xi11_m0x4
+Contact,c library cell,dig,dig.xg3.a2,177.48,24.8,2,14,S/D:2,0,dig.g3_xi10_m1x2
+Contact,c library cell,dig,dig.xg3.a2,175.88,24.8,2,14,S/D:2,0,dig.g3_xi10_m1x2
+Contact,c library cell,dig,dig.xg3.a2,164.78,29.675,8,8,gate:8,0,dig.g3_xi12_m1x4 dig.g3_xi12_m0x4
+Contact,c library cell,dig,dig.xg3.b1,166.92,22.48,2,14,S/D:2,0,dig.g3_xi13_m1x2
+Contact,c library cell,dig,dig.xg3.b1,168.52,22.48,2,14,S/D:2,0,dig.g3_xi13_m1x2
+Contact,c library cell,dig,dig.xg3.b2,161.88,24.8,2,10,S/D:2,0,dig.g3_xi14_m1x2
+Contact,c library cell,dig,dig.xg3.b2,163.48,24.8,2,10,S/D:2,0,dig.g3_xi14_m1x2
+Contact,c library cell,dig,dig.xg3.clkinb,173.08,16.73,2,10,S/D:2,0,dig.g3_xi1_m1x2
+Contact,c library cell,dig,dig.xg3.clkinb,165.34,17.605,4,8,gate:4,0,dig.g3_xi2_m1x2 dig.g3_xi2_m0x2
+Contact,c library cell,dig,dig.xg3.clkinbb,165.8,16.73,2,6,S/D:2,0,dig.g3_xi2_m1x2
+Contact,c library cell,dig,dig.xg3.k1,187.64,24.8,2,14,S/D:2,0,dig.g3_xi4_m1x2
+Contact,c library cell,dig,dig.xg3.k1,189.24,24.8,2,14,S/D:2,0,dig.g3_xi4_m1x2
+Contact,c library cell,dig,dig.xg3.k1,183.26,25.445,8,8,gate:8,0,dig.g3_xi6_m0x4 dig.g3_xi6_m1x4
+Contact,c library cell,dig,dig.xg3.k2,183.72,24.8,2,14,S/D:2,0,dig.g3_xi6_m1x2
+Contact,c library cell,dig,dig.xg3.k2,185.32,24.8,2,14,S/D:2,0,dig.g3_xi6_m1x2
+Contact,c library cell,dig,dig.xg3.k2,179.34,25.445,8,8,gate:8,0,dig.g3_xi8_m0x4 dig.g3_xi8_m1x4
+Contact,c library cell,dig,dig.xg3.k3,179.8,24.8,2,14,S/D:2,0,dig.g3_xi8_m1x2
+Contact,c library cell,dig,dig.xg3.k3,181.4,24.8,2,14,S/D:2,0,dig.g3_xi8_m1x2
+Contact,c library cell,dig,dig.xg3.k3,175.42,25.445,8,8,gate:8,0,dig.g3_xi10_m0x4 dig.g3_xi10_m1x4
+Contact,c library cell,dig,dig.xg3.m1,163.48,16.96,2,14,S/D:2,0,dig.g3_xi3_m1x2
+Contact,c library cell,dig,dig.xg3.m1,157.5,17.605,8,8,gate:8,0,dig.g3_xi5_m1x4 dig.g3_xi5_m0x4
+Contact,c library cell,dig,dig.xg3.m1,161.88,16.96,2,14,S/D:2,0,dig.g3_xi3_m1x2
+Contact,c library cell,dig,dig.xg3.m2,157.96,16.96,2,14,S/D:2,0,dig.g3_xi5_m1x2
+Contact,c library cell,dig,dig.xg3.m2,159.56,16.96,2,14,S/D:2,0,dig.g3_xi5_m1x2
+Contact,c library cell,dig,dig.xg3.m2,153.58,17.605,8,8,gate:8,0,dig.g3_xi7_m1x4 dig.g3_xi7_m0x4
+Contact,c library cell,dig,dig.xg3.m3,155.64,16.96,2,14,S/D:2,0,dig.g3_xi7_m1x2
+Contact,c library cell,dig,dig.xg3.m3,154.04,16.96,2,14,S/D:2,0,dig.g3_xi7_m1x2
+Contact,c library cell,dig,dig.xg3.m3,153.58,21.835,8,8,S/D:8,0,dig.g3_xi7_m1x4 dig.g3_xi7_m0x4
+Contact,c library cell,dig,dig.xg3.n1,168.04,18.79,2,12,S/D:2,0,dig.g3_xn1_m0x2
+Contact,c library cell,dig,dig.xg3.n1,169.64,18.79,2,12,S/D:2,0,dig.g3_xn1_m2x2
+Contact,c library cell,dig,dig.xg3.n1,169.64,16.96,2,12,S/D:2,0,dig.g3_xn1_m3x2
+Contact,c library cell,dig,dig.xg3.n1,161.42,17.605,6,8,S/D:6,0,dig.g3_xn1_m3x2 dig.g3_xn1_m2x2 dig.g3_xn1_m0x2
+Contact,c library cell,dig,dig.xg3.n2,177.48,22.48,2,8,S/D:2,0,dig.g3_xn2_m3x2
+Contact,c library cell,dig,dig.xg3.n2,175.88,20.65,2,8,S/D:2,0,dig.g3_xn2_m0x2
+Contact,c library cell,dig,dig.xg3.n2,179.9,21.835,4,6,gate:4,0,dig.g3_xl2_xd1_m1x2 dig.g3_xl2_xd1_m0x2
+Contact,c library cell,dig,dig.xg3.n2,177.48,20.65,2,8,S/D:2,0,dig.g3_xn2_m2x2
+Contact,c library cell,dig,dig.xg3.n2d,187.08,22.71,2,10,S/D:2,0,dig.g3_xl2_xd4_m1x2
+Contact,c library cell,dig,dig.xg3.n2d,187.18,25.445,4,8,S/D:4,0,dig.g3_xl2_xd4_m1x2 dig.g3_xl2_xd4_m0x2
+Contact,c library cell,dig,dig.xg3.x1,164.68,22.71,2,10,S/D:2,0,dig.g3_xl1_xd4_m1x2
+Contact,c library cell,dig,dig.xg3.x1,166.46,21.835,4,8,S/D:4,0,dig.g3_xl1_xd4_m0x2 dig.g3_xl1_xd4_m1x2
+Contact,c library cell,dig,dig.xg3.x2,165.8,24.57,2,10,S/D:2,0,dig.g3_xl3_xd4_m1x2
+Contact,c library cell,dig,dig.xg3.x2,161.42,25.445,4,8,S/D:4,0,dig.g3_xl3_xd4_m1x2 dig.g3_xl3_xd4_m0x2
+Contact,c library cell,dig,dig.xg3.xl1.d1,157.96,22.71,2,6,S/D:2,0,dig.g3_xl1_xd1_m1x2
+Contact,c library cell,dig,dig.xg3.xl1.d1,159.74,21.835,4,4,S/D:4,0,dig.g3_xl1_xd1_m0x2 dig.g3_xl1_xd1_m1x2
+Contact,c library cell,dig,dig.xg3.xl1.d2,160.2,22.71,2,6,S/D:2,0,dig.g3_xl1_xd2_m1x2
+Contact,c library cell,dig,dig.xg3.xl1.d2,161.98,21.835,4,4,S/D:4,0,dig.g3_xl1_xd2_m0x2 dig.g3_xl1_xd2_m1x2
+Contact,c library cell,dig,dig.xg3.xl1.d3,162.44,22.71,2,6,S/D:2,0,dig.g3_xl1_xd3_m1x2
+Contact,c library cell,dig,dig.xg3.xl1.d3,164.22,21.835,4,4,gate:4,0,dig.g3_xl1_xd4_m0x2 dig.g3_xl1_xd4_m1x2
+Contact,c library cell,dig,dig.xg3.xl2.d1,180.36,22.71,2,6,S/D:2,0,dig.g3_xl2_xd1_m1x2
+Contact,c library cell,dig,dig.xg3.xl2.d1,182.14,21.835,4,4,S/D:4,0,dig.g3_xl2_xd1_m1x2 dig.g3_xl2_xd1_m0x2
+Contact,c library cell,dig,dig.xg3.xl2.d2,182.6,22.71,2,6,S/D:2,0,dig.g3_xl2_xd2_m1x2
+Contact,c library cell,dig,dig.xg3.xl2.d2,184.38,21.835,4,4,gate:4,0,dig.g3_xl2_xd3_m1x2 dig.g3_xl2_xd3_m0x2
+Contact,c library cell,dig,dig.xg3.xl2.d3,186.62,21.835,4,4,gate:4,0,dig.g3_xl2_xd4_m1x2 dig.g3_xl2_xd4_m0x2
+Contact,c library cell,dig,dig.xg3.xl2.d3,184.84,22.71,2,6,S/D:2,0,dig.g3_xl2_xd3_m1x2
+Contact,c library cell,dig,dig.xg3.xl3.d1,173.64,24.57,2,6,S/D:2,0,dig.g3_xl3_xd1_m1x2
+Contact,c library cell,dig,dig.xg3.xl3.d1,169.82,25.445,4,4,gate:4,0,dig.g3_xl3_xd2_m0x2 dig.g3_xl3_xd2_m1x2
+Contact,c library cell,dig,dig.xg3.xl3.d2,170.28,24.57,2,6,S/D:2,0,dig.g3_xl3_xd2_m1x2
+Contact,c library cell,dig,dig.xg3.xl3.d2,167.58,25.445,4,4,gate:4,0,dig.g3_xl3_xd3_m0x2 dig.g3_xl3_xd3_m1x2
+Contact,c library cell,dig,dig.xg3.xl3.d3,168.04,24.57,2,6,S/D:2,0,dig.g3_xl3_xd3_m1x2
+Contact,c library cell,dig,dig.xg3.xl3.d3,165.34,25.445,4,4,gate:4,0,dig.g3_xl3_xd4_m0x2 dig.g3_xl3_xd4_m1x2
+Contact,c library cell,dig,dig.xg3.y1,173.0,22.48,2,12,S/D:2,0,dig.g3_xn3_m3x2
+Contact,c library cell,dig,dig.xg3.y1,171.4,20.65,2,12,S/D:2,0,dig.g3_xn3_m0x2
+Contact,c library cell,dig,dig.xg3.y1,173.0,20.65,2,12,S/D:2,0,dig.g3_xn3_m2x2
+Contact,c library cell,dig,dig.xg3.y1,157.5,25.445,6,8,S/D:6,0,dig.g3_xn3_m2x2 dig.g3_xn3_m0x2 dig.g3_xn3_m3x2
+Contact,c library cell,dig,dig.xg3.y1b,157.96,24.8,2,22,S/D:2,0,dig.g3_xi15_m1x2
+Contact,c library cell,dig,dig.xg3.y1b,159.56,24.8,2,22,S/D:2,0,dig.g3_xi15_m1x2
+Contact,c library cell,dig,dig.xg3.y1b,157.5,29.675,8,16,S/D:8,0,dig.g3_xi15_m1x4 dig.g3_xi15_m0x4
+Contact,c library cell,dig,dig.xg3_xn1_a_28_68,167.24,16.775,1,3,S/D:1,0,dig.g3_xn1_m1x1
+Contact,c library cell,dig,dig.xg3_xn1_a_28_68,168.84,16.775,2,2,S/D:2,0,dig.g3_xn1_m1x1 dig.g3_xn1_m3x1
+Contact,c library cell,dig,dig.xg3_xn1_a_28_68,170.44,16.445,1,3,S/D:1,0,dig.g3_xn1_m3x1
+Contact,c library cell,dig,dig.xg3_xn2_a_28_68,175.08,22.665,1,3,S/D:1,0,dig.g3_xn2_m1x1
+Contact,c library cell,dig,dig.xg3_xn2_a_28_68,176.68,22.665,2,2,S/D:2,0,dig.g3_xn2_m1x1 dig.g3_xn2_m3x1
+Contact,c library cell,dig,dig.xg3_xn2_a_28_68,178.28,22.995,1,3,S/D:1,0,dig.g3_xn2_m3x1
+Contact,c library cell,dig,dig.xg3_xn3_a_28_68,170.6,22.665,1,3,S/D:1,0,dig.g3_xn3_m1x1
+Contact,c library cell,dig,dig.xg3_xn3_a_28_68,172.2,22.665,2,2,S/D:2,0,dig.g3_xn3_m1x1 dig.g3_xn3_m3x1
+Contact,c library cell,dig,dig.xg3_xn3_a_28_68,173.8,22.995,1,3,S/D:1,0,dig.g3_xn3_m3x1
+Contact,c library cell,dig,dout_0,53.125,29.67,2,4,gate:2,0,dig.c0_xff_m12x1 dig.c0_xff_m1x1
+Contact,c library cell,dig,dout_1,94.125,29.67,2,4,gate:2,0,dig.c1_xff_m12x1 dig.c1_xff_m1x1
+Contact,c library cell,dig,dout_2,135.125,29.67,2,4,gate:2,0,dig.c2_xff_m12x1 dig.c2_xff_m1x1
+Contact,c library cell,dig,dout_3,176.125,29.67,2,4,gate:2,0,dig.c3_xff_m1x1 dig.c3_xff_m12x1
+Contact,c library cell,dig,dvdd,133.565,28.08,1,543,S/D:1,0,dig.c2_xff_m11x1
+Contact,c library cell,dig,dvdd,60.435,28.08,2,542,S/D:2,0,dig.c0_xff_m8x1 dig.c0_xff_m18x1
+Contact,c library cell,dig,dvdd,56.075,28.08,2,542,S/D:2,0,dig.c0_xff_m10x1 dig.c0_xff_m16x1
+Contact,c library cell,dig,dvdd,51.565,28.08,1,543,S/D:1,0,dig.c0_xff_m11x1
+Contact,c library cell,dig,dvdd,50.08,28.08,2,542,S/D:2,0,dig.c0_xff_m24x1 dig.c0_xff_m5x1
+Contact,c library cell,dig,dvdd,97.075,28.08,2,542,S/D:2,0,dig.c1_xff_m16x1 dig.c1_xff_m10x1
+Contact,c library cell,dig,dvdd,101.435,28.08,2,542,S/D:2,0,dig.c1_xff_m8x1 dig.c1_xff_m18x1
+Contact,c library cell,dig,dvdd,92.565,28.08,1,543,S/D:1,0,dig.c1_xff_m11x1
+Contact,c library cell,dig,dvdd,91.08,28.08,2,542,S/D:2,0,dig.c1_xff_m24x1 dig.c1_xff_m5x1
+Contact,c library cell,dig,dvdd,132.08,28.08,2,542,S/D:2,0,dig.c2_xff_m24x1 dig.c2_xff_m5x1
+Contact,c library cell,dig,dvdd,142.435,28.08,2,542,S/D:2,0,dig.c2_xff_m8x1 dig.c2_xff_m18x1
+Contact,c library cell,dig,dvdd,138.075,28.08,2,542,S/D:2,0,dig.c2_xff_m10x1 dig.c2_xff_m16x1
+Contact,c library cell,dig,dvdd,179.075,28.08,2,542,S/D:2,0,dig.c3_xff_m16x1 dig.c3_xff_m10x1
+Contact,c library cell,dig,dvdd,183.435,28.08,2,542,S/D:2,0,dig.c3_xff_m8x1 dig.c3_xff_m18x1
+Contact,c library cell,dig,dvdd,173.08,28.08,2,542,S/D:2,0,dig.c3_xff_m24x1 dig.c3_xff_m5x1
+Contact,c library cell,dig,dvdd,174.565,28.08,1,543,S/D:1,0,dig.c3_xff_m11x1
+Contact,c library cell,dig,dvdd,44.24,19.01,1,543,S/D:1,0,dig.g0_xn1_m0x1
+Contact,c library cell,dig,dvdd,47.6,20.43,1,543,S/D:1,0,dig.g0_xn3_m0x1
+Contact,c library cell,dig,dvdd,45.84,19.2,2,542,S/D:2,0,dig.g0_xn1_m0x1 dig.g0_xn1_m2x1
+Contact,c library cell,dig,dvdd,52.08,20.43,1,543,S/D:1,0,dig.g0_xn2_m0x1
+Contact,c library cell,dig,dvdd,47.445,19.2,1,543,S/D:1,0,dig.g0_xn1_m2x1
+Contact,c library cell,dig,dvdd,52.32,19.2,2,542,S/D:2,0,dig.f0_m24x1 dig.f0_m5x1
+Contact,c library cell,dig,dvdd,53.805,19.2,1,543,S/D:1,0,dig.f0_m11x1
+Contact,c library cell,dig,dvdd,58.315,19.2,2,542,S/D:2,0,dig.f0_m10x1 dig.f0_m16x1
+Contact,c library cell,dig,dvdd,49.2,20.24,2,542,S/D:2,0,dig.g0_xn3_m0x1 dig.g0_xn3_m2x1
+Contact,c library cell,dig,dvdd,50.805,20.24,1,543,S/D:1,0,dig.g0_xn3_m2x1
+Contact,c library cell,dig,dvdd,53.68,20.24,2,542,S/D:2,0,dig.g0_xn2_m0x1 dig.g0_xn2_m2x1
+Contact,c library cell,dig,dvdd,55.285,20.24,1,543,S/D:1,0,dig.g0_xn2_m2x1
+Contact,c library cell,dig,dvdd,62.675,19.2,2,542,S/D:2,0,dig.f0_m8x1 dig.f0_m18x1
+Contact,c library cell,dig,dvdd,88.6,20.43,1,543,S/D:1,0,dig.g1_xn3_m0x1
+Contact,c library cell,dig,dvdd,86.84,19.2,2,542,S/D:2,0,dig.g1_xn1_m2x1 dig.g1_xn1_m0x1
+Contact,c library cell,dig,dvdd,88.445,19.2,1,543,S/D:1,0,dig.g1_xn1_m2x1
+Contact,c library cell,dig,dvdd,85.24,19.01,1,543,S/D:1,0,dig.g1_xn1_m0x1
+Contact,c library cell,dig,dvdd,93.32,19.2,2,542,S/D:2,0,dig.f1_m24x1 dig.f1_m5x1
+Contact,c library cell,dig,dvdd,94.805,19.2,1,543,S/D:1,0,dig.f1_m11x1
+Contact,c library cell,dig,dvdd,99.315,19.2,2,542,S/D:2,0,dig.f1_m10x1 dig.f1_m16x1
+Contact,c library cell,dig,dvdd,103.675,19.2,2,542,S/D:2,0,dig.f1_m8x1 dig.f1_m18x1
+Contact,c library cell,dig,dvdd,93.08,20.43,1,543,S/D:1,0,dig.g1_xn2_m0x1
+Contact,c library cell,dig,dvdd,90.2,20.24,2,542,S/D:2,0,dig.g1_xn3_m0x1 dig.g1_xn3_m2x1
+Contact,c library cell,dig,dvdd,91.805,20.24,1,543,S/D:1,0,dig.g1_xn3_m2x1
+Contact,c library cell,dig,dvdd,94.68,20.24,2,542,S/D:2,0,dig.g1_xn2_m2x1 dig.g1_xn2_m0x1
+Contact,c library cell,dig,dvdd,96.285,20.24,1,543,S/D:1,0,dig.g1_xn2_m2x1
+Contact,c library cell,dig,dvdd,129.6,20.43,1,543,S/D:1,0,dig.g2_xn3_m0x1
+Contact,c library cell,dig,dvdd,129.445,19.2,1,543,S/D:1,0,dig.g2_xn1_m2x1
+Contact,c library cell,dig,dvdd,127.84,19.2,2,542,S/D:2,0,dig.g2_xn1_m0x1 dig.g2_xn1_m2x1
+Contact,c library cell,dig,dvdd,131.2,20.24,2,542,S/D:2,0,dig.g2_xn3_m0x1 dig.g2_xn3_m2x1
+Contact,c library cell,dig,dvdd,132.805,20.24,1,543,S/D:1,0,dig.g2_xn3_m2x1
+Contact,c library cell,dig,dvdd,126.24,19.01,1,543,S/D:1,0,dig.g2_xn1_m0x1
+Contact,c library cell,dig,dvdd,137.285,20.24,1,543,S/D:1,0,dig.g2_xn2_m2x1
+Contact,c library cell,dig,dvdd,140.315,19.2,2,542,S/D:2,0,dig.f2_m10x1 dig.f2_m16x1
+Contact,c library cell,dig,dvdd,144.675,19.2,2,542,S/D:2,0,dig.f2_m8x1 dig.f2_m18x1
+Contact,c library cell,dig,dvdd,135.68,20.24,2,542,S/D:2,0,dig.g2_xn2_m0x1 dig.g2_xn2_m2x1
+Contact,c library cell,dig,dvdd,134.32,19.2,2,542,S/D:2,0,dig.f2_m24x1 dig.f2_m5x1
+Contact,c library cell,dig,dvdd,135.805,19.2,1,543,S/D:1,0,dig.f2_m11x1
+Contact,c library cell,dig,dvdd,134.08,20.43,1,543,S/D:1,0,dig.g2_xn2_m0x1
+Contact,c library cell,dig,dvdd,176.805,19.2,1,543,S/D:1,0,dig.f3_m11x1
+Contact,c library cell,dig,dvdd,175.32,19.2,2,542,S/D:2,0,dig.f3_m24x1 dig.f3_m5x1
+Contact,c library cell,dig,dvdd,172.2,20.24,2,542,S/D:2,0,dig.g3_xn3_m0x1 dig.g3_xn3_m2x1
+Contact,c library cell,dig,dvdd,173.805,20.24,1,543,S/D:1,0,dig.g3_xn3_m2x1
+Contact,c library cell,dig,dvdd,176.68,20.24,2,542,S/D:2,0,dig.g3_xn2_m0x1 dig.g3_xn2_m2x1
+Contact,c library cell,dig,dvdd,170.445,19.2,1,543,S/D:1,0,dig.g3_xn1_m2x1
+Contact,c library cell,dig,dvdd,170.6,20.43,1,543,S/D:1,0,dig.g3_xn3_m0x1
+Contact,c library cell,dig,dvdd,175.08,20.43,1,543,S/D:1,0,dig.g3_xn2_m0x1
+Contact,c library cell,dig,dvdd,167.24,19.01,1,543,S/D:1,0,dig.g3_xn1_m0x1
+Contact,c library cell,dig,dvdd,168.84,19.2,2,542,S/D:2,0,dig.g3_xn1_m0x1 dig.g3_xn1_m2x1
+Contact,c library cell,dig,dvdd,178.285,20.24,1,543,S/D:1,0,dig.g3_xn2_m2x1
+Contact,c library cell,dig,dvdd,181.315,19.2,2,542,S/D:2,0,dig.f3_m10x1 dig.f3_m16x1
+Contact,c library cell,dig,dvdd,185.675,19.2,2,542,S/D:2,0,dig.f3_m18x1 dig.f3_m8x1
+Contact,c library cell,dig,dvss,52.88,23.12,2,522,S/D:2,0,dig.g0_xn2_m1x2
+Contact,c library cell,dig,dvss,48.4,23.12,2,522,S/D:2,0,dig.g0_xn3_m1x2
+Contact,c library cell,dig,dvss,89.4,23.12,2,522,S/D:2,0,dig.g1_xn3_m1x2
+Contact,c library cell,dig,dvss,93.88,23.12,2,522,S/D:2,0,dig.g1_xn2_m1x2
+Contact,c library cell,dig,dvss,130.4,23.12,2,522,S/D:2,0,dig.g2_xn3_m1x2
+Contact,c library cell,dig,dvss,134.88,23.12,2,522,S/D:2,0,dig.g2_xn2_m1x2
+Contact,c library cell,dig,dvss,171.4,23.12,2,522,S/D:2,0,dig.g3_xn3_m1x2
+Contact,c library cell,dig,dvss,175.88,23.12,2,522,S/D:2,0,dig.g3_xn2_m1x2
+Contact,c library cell,dig,dvss,45.04,16.32,2,522,S/D:2,0,dig.g0_xn1_m1x2
+Contact,c library cell,dig,dvss,52.32,16.32,2,522,S/D:2,0,dig.f0_m6x1 dig.f0_m25x1
+Contact,c library cell,dig,dvss,53.805,16.32,1,523,S/D:1,0,dig.f0_m13x1
+Contact,c library cell,dig,dvss,58.315,16.32,2,522,S/D:2,0,dig.f0_m2x1 dig.f0_m22x1
+Contact,c library cell,dig,dvss,62.675,16.32,2,522,S/D:2,0,dig.f0_m15x1 dig.f0_m9x1
+Contact,c library cell,dig,dvss,86.04,16.32,2,522,S/D:2,0,dig.g1_xn1_m1x2
+Contact,c library cell,dig,dvss,93.32,16.32,2,522,S/D:2,0,dig.f1_m6x1 dig.f1_m25x1
+Contact,c library cell,dig,dvss,94.805,16.32,1,523,S/D:1,0,dig.f1_m13x1
+Contact,c library cell,dig,dvss,99.315,16.32,2,522,S/D:2,0,dig.f1_m2x1 dig.f1_m22x1
+Contact,c library cell,dig,dvss,103.675,16.32,2,522,S/D:2,0,dig.f1_m9x1 dig.f1_m15x1
+Contact,c library cell,dig,dvss,127.04,16.32,2,522,S/D:2,0,dig.g2_xn1_m1x2
+Contact,c library cell,dig,dvss,134.32,16.32,2,522,S/D:2,0,dig.f2_m6x1 dig.f2_m25x1
+Contact,c library cell,dig,dvss,135.805,16.32,1,523,S/D:1,0,dig.f2_m13x1
+Contact,c library cell,dig,dvss,140.315,16.32,2,522,S/D:2,0,dig.f2_m2x1 dig.f2_m22x1
+Contact,c library cell,dig,dvss,144.675,16.32,2,522,S/D:2,0,dig.f2_m15x1 dig.f2_m9x1
+Contact,c library cell,dig,dvss,175.32,16.32,2,522,S/D:2,0,dig.f3_m6x1 dig.f3_m25x1
+Contact,c library cell,dig,dvss,176.805,16.32,1,523,S/D:1,0,dig.f3_m13x1
+Contact,c library cell,dig,dvss,168.04,16.32,2,522,S/D:2,0,dig.g3_xn1_m1x2
+Contact,c library cell,dig,dvss,181.315,16.32,2,522,S/D:2,0,dig.f3_m2x1 dig.f3_m22x1
+Contact,c library cell,dig,dvss,185.675,16.32,2,522,S/D:2,0,dig.f3_m9x1 dig.f3_m15x1
+Contact,c library cell,dig,dvss,133.565,30.96,1,523,S/D:1,0,dig.c2_xff_m13x1
+Contact,c library cell,dig,dvss,60.435,30.96,2,522,S/D:2,0,dig.c0_xff_m15x1 dig.c0_xff_m9x1
+Contact,c library cell,dig,dvss,56.075,30.96,2,522,S/D:2,0,dig.c0_xff_m2x1 dig.c0_xff_m22x1
+Contact,c library cell,dig,dvss,50.08,30.96,2,522,S/D:2,0,dig.c0_xff_m6x1 dig.c0_xff_m25x1
+Contact,c library cell,dig,dvss,51.565,30.96,1,523,S/D:1,0,dig.c0_xff_m13x1
+Contact,c library cell,dig,dvss,97.075,30.96,2,522,S/D:2,0,dig.c1_xff_m22x1 dig.c1_xff_m2x1
+Contact,c library cell,dig,dvss,101.435,30.96,2,522,S/D:2,0,dig.c1_xff_m15x1 dig.c1_xff_m9x1
+Contact,c library cell,dig,dvss,91.08,30.96,2,522,S/D:2,0,dig.c1_xff_m6x1 dig.c1_xff_m25x1
+Contact,c library cell,dig,dvss,92.565,30.96,1,523,S/D:1,0,dig.c1_xff_m13x1
+Contact,c library cell,dig,dvss,132.08,30.96,2,522,S/D:2,0,dig.c2_xff_m6x1 dig.c2_xff_m25x1
+Contact,c library cell,dig,dvss,142.435,30.96,2,522,S/D:2,0,dig.c2_xff_m15x1 dig.c2_xff_m9x1
+Contact,c library cell,dig,dvss,138.075,30.96,2,522,S/D:2,0,dig.c2_xff_m2x1 dig.c2_xff_m22x1
+Contact,c library cell,dig,dvss,179.075,30.96,2,522,S/D:2,0,dig.c3_xff_m2x1 dig.c3_xff_m22x1
+Contact,c library cell,dig,dvss,183.435,30.96,2,522,S/D:2,0,dig.c3_xff_m15x1 dig.c3_xff_m9x1
+Contact,c library cell,dig,dvss,173.08,30.96,2,522,S/D:2,0,dig.c3_xff_m6x1 dig.c3_xff_m25x1
+Contact,c library cell,dig,dvss,174.565,30.96,1,523,S/D:1,0,dig.c3_xff_m13x1
+Contact,c library cell,dig,q0,62.785,30.32,2,2,S/D:2,0,dig.c0_xff_m14x2
+Contact,c library cell,dig,q0,62.785,29.1,2,2,S/D:2,0,dig.c0_xff_m14x2
+Contact,c library cell,dig,q1,103.785,30.32,2,2,S/D:2,0,dig.c1_xff_m14x2
+Contact,c library cell,dig,q1,103.785,29.1,2,2,S/D:2,0,dig.c1_xff_m14x2
+Contact,c library cell,dig,q2,144.785,29.1,2,2,S/D:2,0,dig.c2_xff_m17x2
+Contact,c library cell,dig,q2,144.785,30.32,2,2,S/D:2,0,dig.c2_xff_m17x2
+Contact,c library cell,dig,q3,185.785,30.32,2,2,S/D:2,0,dig.c3_xff_m14x2
+Contact,c library cell,dig,q3,185.785,29.1,2,2,S/D:2,0,dig.c3_xff_m14x2
+Contact,c library cell,dig,s0_0,38.16,30.32,2,17,S/D:2,0,dig.g0_xi17_m0x2
+Contact,c library cell,dig,s0_0,39.76,30.32,2,17,S/D:2,0,dig.g0_xi17_m0x2
+Contact,c library cell,dig,s0_0,34.96,30.32,2,17,S/D:2,0,dig.g0_xi17_m0x2
+Contact,c library cell,dig,s0_0,36.56,30.32,2,17,S/D:2,0,dig.g0_xi17_m0x2
+Contact,c library cell,dig,s0_1,77.56,30.32,2,17,S/D:2,0,dig.g1_xi17_m0x2
+Contact,c library cell,dig,s0_1,79.16,30.32,2,17,S/D:2,0,dig.g1_xi17_m0x2
+Contact,c library cell,dig,s0_1,80.76,30.32,2,17,S/D:2,0,dig.g1_xi17_m0x2
+Contact,c library cell,dig,s0_1,75.96,30.32,2,17,S/D:2,0,dig.g1_xi17_m0x2
+Contact,c library cell,dig,s0_2,120.16,30.32,2,17,S/D:2,0,dig.g2_xi17_m0x2
+Contact,c library cell,dig,s0_2,121.76,30.32,2,17,S/D:2,0,dig.g2_xi17_m0x2
+Contact,c library cell,dig,s0_2,116.96,30.32,2,17,S/D:2,0,dig.g2_xi17_m0x2
+Contact,c library cell,dig,s0_2,118.56,30.32,2,17,S/D:2,0,dig.g2_xi17_m0x2
+Contact,c library cell,dig,s0_3,162.76,30.32,2,17,S/D:2,0,dig.g3_xi17_m0x2
+Contact,c library cell,dig,s0_3,157.96,30.32,2,17,S/D:2,0,dig.g3_xi17_m0x2
+Contact,c library cell,dig,s0_3,159.56,30.32,2,17,S/D:2,0,dig.g3_xi17_m0x2
+Contact,c library cell,dig,s0_3,161.16,30.32,2,17,S/D:2,0,dig.g3_xi17_m0x2
+Contact,c library cell,dig,s1_0,42.24,30.32,2,13,S/D:2,0,dig.g0_xi12_m1x2
+Contact,c library cell,dig,s1_0,43.84,30.32,2,13,S/D:2,0,dig.g0_xi12_m1x2
+Contact,c library cell,dig,s1_0,50.18,25.445,4,11,gate:4,0,dig.g0_xl3_xd1_m0x2 dig.g0_xl3_xd1_m1x2
+Contact,c library cell,dig,s1_1,83.24,30.32,2,13,S/D:2,0,dig.g1_xi12_m1x2
+Contact,c library cell,dig,s1_1,84.84,30.32,2,13,S/D:2,0,dig.g1_xi12_m1x2
+Contact,c library cell,dig,s1_1,91.18,25.445,4,11,gate:4,0,dig.g1_xl3_xd1_m0x2 dig.g1_xl3_xd1_m1x2
+Contact,c library cell,dig,s1_2,125.84,30.32,2,13,S/D:2,0,dig.g2_xi12_m1x2
+Contact,c library cell,dig,s1_2,124.24,30.32,2,13,S/D:2,0,dig.g2_xi12_m1x2
+Contact,c library cell,dig,s1_2,132.18,25.445,4,11,gate:4,0,dig.g2_xl3_xd1_m0x2 dig.g2_xl3_xd1_m1x2
+Contact,c library cell,dig,s1_3,165.24,30.32,2,13,S/D:2,0,dig.g3_xi12_m1x2
+Contact,c library cell,dig,s1_3,166.84,30.32,2,13,S/D:2,0,dig.g3_xi12_m1x2
+Contact,c library cell,dig,s1_3,173.18,25.445,4,11,gate:4,0,dig.g3_xl3_xd1_m0x2 dig.g3_xl3_xd1_m1x2
+Contact,c library cell,dig,s2_0,31.04,30.32,2,13,S/D:2,0,dig.g0_xi11_m1x2
+Contact,c library cell,dig,s2_0,32.64,30.32,2,13,S/D:2,0,dig.g0_xi11_m1x2
+Contact,c library cell,dig,s2_0,34.5,21.835,4,11,gate:4,0,dig.g0_xl1_xd1_m0x2 dig.g0_xl1_xd1_m1x2
+Contact,c library cell,dig,s2_1,72.04,30.32,2,13,S/D:2,0,dig.g1_xi11_m1x2
+Contact,c library cell,dig,s2_1,73.64,30.32,2,13,S/D:2,0,dig.g1_xi11_m1x2
+Contact,c library cell,dig,s2_1,75.5,21.835,4,11,gate:4,0,dig.g1_xl1_xd1_m1x2 dig.g1_xl1_xd1_m0x2
+Contact,c library cell,dig,s2_2,113.04,30.32,2,13,S/D:2,0,dig.g2_xi11_m1x2
+Contact,c library cell,dig,s2_2,114.64,30.32,2,13,S/D:2,0,dig.g2_xi11_m1x2
+Contact,c library cell,dig,s2_2,116.5,21.835,4,11,gate:4,0,dig.g2_xl1_xd1_m0x2 dig.g2_xl1_xd1_m1x2
+Contact,c library cell,dig,s2_3,155.64,30.32,2,13,S/D:2,0,dig.g3_xi11_m1x2
+Contact,c library cell,dig,s2_3,154.04,30.32,2,13,S/D:2,0,dig.g3_xi11_m1x2
+Contact,c library cell,dig,s2_3,157.5,21.835,4,11,gate:4,0,dig.g3_xl1_xd1_m0x2 dig.g3_xl1_xd1_m1x2
+Contact,c library cell,ic,cnt_clk,24.77,174.805,4,20,gate:4,0,ic.i0_x_m1x2 ic.i0_x_m0x2
+Contact,c library cell,ic,dvdd,28.23,177.44,2,542,S/D:2,0,ic.nr2_x_m0x2
+Contact,c library cell,ic,dvdd,28.23,176.4,2,542,S/D:2,0,ic.nr1_x_m0x2
+Contact,c library cell,ic,dvss,25.83,173.52,1,523,S/D:1,0,ic.nr1_x_m3x1
+Contact,c library cell,ic,dvss,27.43,173.52,2,522,S/D:2,0,ic.nr1_x_m3x1 ic.nr1_x_m1x1
+Contact,c library cell,ic,dvss,29.03,173.52,1,523,S/D:1,0,ic.nr1_x_m1x1
+Contact,c library cell,ic,dvss,25.83,180.32,1,523,S/D:1,0,ic.nr2_x_m3x1
+Contact,c library cell,ic,dvss,27.43,180.32,2,522,S/D:2,0,ic.nr2_x_m3x1 ic.nr2_x_m1x1
+Contact,c library cell,ic,dvss,29.03,180.32,1,523,S/D:1,0,ic.nr2_x_m1x1
+Contact,c library cell,ic,ic.clkb,24.31,173.93,2,6,S/D:2,0,ic.i0_x_m1x2
+Contact,c library cell,ic,ic.p1,26.63,174.16,2,8,S/D:2,0,ic.nr1_x_m3x2
+Contact,c library cell,ic,ic.p1,26.63,175.4,2,8,S/D:2,0,ic.nr1_x_m2x2
+Contact,c library cell,ic,ic.p1,30.93,174.805,4,6,gate:4,0,ic.i1_x_m1x2 ic.i1_x_m0x2
+Contact,c library cell,ic,ic.p1,28.23,174.105,2,8,S/D:2,0,ic.nr1_x_m1x2
+Contact,c library cell,ic,ic.p1b,30.47,173.93,2,6,S/D:2,0,ic.i1_x_m1x2
+Contact,c library cell,ic,ic.p1b,33.17,174.805,4,4,gate:4,0,ic.i2_x_m1x2 ic.i2_x_m0x2
+Contact,c library cell,ic,ic.p2,26.63,178.44,2,8,S/D:2,0,ic.nr2_x_m2x2
+Contact,c library cell,ic,ic.p2,26.63,179.68,2,8,S/D:2,0,ic.nr2_x_m3x2
+Contact,c library cell,ic,ic.p2,28.23,179.735,2,8,S/D:2,0,ic.nr2_x_m1x2
+Contact,c library cell,ic,ic.p2,30.93,179.035,4,6,gate:4,0,ic.i3_x_m0x2 ic.i3_x_m1x2
+Contact,c library cell,ic,ic.p2b,30.47,179.91,2,6,S/D:2,0,ic.i3_x_m1x2
+Contact,c library cell,ic,ic.p2b,33.17,179.035,4,4,S/D:4,0,ic.i3_x_m1x2 ic.i3_x_m0x2
+Contact,c library cell,ic,ic.phi1,32.71,173.93,2,7,S/D:2,0,ic.i2_x_m1x2
+Contact,c library cell,ic,ic.phi2,32.71,179.91,2,7,S/D:2,0,ic.i4_x_m1x2
+Contact,c library cell,ic,ic.xnr1_a_28_440,27.43,176.275,2,2,S/D:2,0,ic.nr1_x_m2x1 ic.nr1_x_m0x1
+Contact,c library cell,ic,ic.xnr1_a_28_440,29.03,175.87,1,3,S/D:1,0,ic.nr1_x_m0x1
+Contact,c library cell,ic,ic.xnr1_a_28_440,25.83,176.275,1,3,S/D:1,0,ic.nr1_x_m2x1
+Contact,c library cell,ic,ic.xnr2_a_28_440,25.83,177.565,1,3,S/D:1,0,ic.nr2_x_m2x1
+Contact,c library cell,ic,ic.xnr2_a_28_440,27.43,177.565,2,2,S/D:2,0,ic.nr2_x_m2x1 ic.nr2_x_m0x1
+Contact,c library cell,ic,ic.xnr2_a_28_440,29.03,177.97,1,3,S/D:1,0,ic.nr2_x_m0x1

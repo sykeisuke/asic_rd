@@ -1,0 +1,154 @@
+layer,class,block,lower,cuts,second_cut_fits_in_overlap,only_connection_of_net_on_layer,count
+Contact,b block generator,bias,gate poly,2,0,0,8
+Contact,b block generator,bias,gate poly,2,1,0,250
+Contact,b block generator,bias,resistor head,2,1,0,14
+Contact,b block generator,cmp0,gate poly,2,1,0,19
+Contact,b block generator,cmp0,n S/D,1,0,0,16
+Contact,b block generator,cmp0,p S/D,1,0,0,4
+Contact,b block generator,cmp0,p S/D,2,0,0,15
+Contact,b block generator,cmp0,p S/D,2,1,0,37
+Contact,b block generator,cmp1,gate poly,2,1,0,19
+Contact,b block generator,cmp1,n S/D,1,0,0,16
+Contact,b block generator,cmp1,p S/D,1,0,0,4
+Contact,b block generator,cmp1,p S/D,2,0,0,15
+Contact,b block generator,cmp1,p S/D,2,1,0,37
+Contact,b block generator,cmp2,gate poly,2,1,0,19
+Contact,b block generator,cmp2,n S/D,1,0,0,16
+Contact,b block generator,cmp2,p S/D,1,0,0,4
+Contact,b block generator,cmp2,p S/D,2,0,0,15
+Contact,b block generator,cmp2,p S/D,2,1,0,37
+Contact,b block generator,cmp3,gate poly,2,1,0,19
+Contact,b block generator,cmp3,n S/D,1,0,0,16
+Contact,b block generator,cmp3,p S/D,1,0,0,4
+Contact,b block generator,cmp3,p S/D,2,0,0,15
+Contact,b block generator,cmp3,p S/D,2,1,0,37
+Contact,b block generator,ic,gate poly,2,0,0,26
+Contact,b block generator,ic,gate poly,2,1,0,272
+Contact,b block generator,ic,n S/D,1,0,0,2
+Contact,b block generator,ic,n S/D,1,0,1,1
+Contact,b block generator,ic,n S/D,2,1,0,12
+Contact,b block generator,ic,p S/D,1,0,0,3
+Contact,b block generator,ic,resistor head,2,1,0,112
+Contact,b block generator,midref,gate poly,2,1,0,23
+Contact,b block generator,midref,n S/D,1,0,0,58
+Contact,b block generator,midref,n S/D,2,0,0,13
+Contact,b block generator,midref,resistor head,2,1,0,20
+Contact,b block generator,ramp,gate poly,2,1,0,2
+Contact,b block generator,ramp,gate poly,2,1,1,1
+Contact,b block generator,ramp,n S/D,1,0,0,4
+Contact,b block generator,sw0,gate poly,2,1,0,7
+Contact,b block generator,sw0,n S/D,1,0,0,5
+Contact,b block generator,sw0,n S/D,2,0,0,5
+Contact,b block generator,sw0,p S/D,2,0,0,4
+Contact,b block generator,sw0,p S/D,2,1,0,3
+Contact,b block generator,sw1,gate poly,2,1,0,7
+Contact,b block generator,sw1,n S/D,1,0,0,5
+Contact,b block generator,sw1,n S/D,2,0,0,5
+Contact,b block generator,sw1,p S/D,2,0,0,4
+Contact,b block generator,sw1,p S/D,2,1,0,3
+Contact,b block generator,sw2,gate poly,2,1,0,7
+Contact,b block generator,sw2,n S/D,1,0,0,5
+Contact,b block generator,sw2,n S/D,2,0,0,5
+Contact,b block generator,sw2,p S/D,2,0,0,4
+Contact,b block generator,sw2,p S/D,2,1,0,3
+Contact,b block generator,sw3,gate poly,2,1,0,7
+Contact,b block generator,sw3,n S/D,1,0,0,5
+Contact,b block generator,sw3,n S/D,2,0,0,5
+Contact,b block generator,sw3,p S/D,2,0,0,4
+Contact,b block generator,sw3,p S/D,2,1,0,3
+Contact,b block generator,vrlo,gate poly,2,1,0,64
+Contact,b block generator,vrlo,n S/D,2,0,0,19
+Contact,b block generator,vrlo,n S/D,2,1,0,25
+Contact,b block generator,vrlo,resistor head,2,1,0,120
+Contact,c library cell,dig,gate poly,1,0,0,216
+Contact,c library cell,dig,gate poly,1,1,0,15
+Contact,c library cell,dig,gate poly,1,1,1,1
+Contact,c library cell,dig,gate poly,2,0,0,12
+Contact,c library cell,dig,gate poly,2,1,0,12
+Contact,c library cell,dig,n S/D,1,0,0,324
+Contact,c library cell,dig,n S/D,2,0,0,304
+Contact,c library cell,dig,p S/D,1,0,0,132
+Contact,c library cell,dig,p S/D,1,1,0,4
+Contact,c library cell,dig,p S/D,2,0,0,376
+Contact,c library cell,dig,p S/D,2,1,0,36
+Contact,c library cell,dig,ptap,2,0,0,52
+Contact,c library cell,ic,gate poly,1,0,0,5
+Contact,c library cell,ic,gate poly,2,0,0,2
+Contact,c library cell,ic,gate poly,2,1,0,2
+Contact,c library cell,ic,n S/D,1,0,0,15
+Contact,c library cell,ic,n S/D,2,0,0,10
+Contact,c library cell,ic,p S/D,1,0,0,10
+Contact,c library cell,ic,p S/D,2,0,0,12
+Contact,c library cell,ic,p S/D,2,1,0,3
+Contact,c library cell,ic,ptap,2,0,0,6
+Via1,a top wiring,top,Metal1,2,1,0,4
+Via1,b block generator,bias,Metal1,2,1,0,210
+Via1,b block generator,cmp0,Metal1,2,0,0,23
+Via1,b block generator,cmp0,Metal1,2,1,0,39
+Via1,b block generator,cmp1,Metal1,2,0,0,23
+Via1,b block generator,cmp1,Metal1,2,1,0,39
+Via1,b block generator,cmp2,Metal1,2,0,0,23
+Via1,b block generator,cmp2,Metal1,2,1,0,39
+Via1,b block generator,cmp3,Metal1,2,0,0,23
+Via1,b block generator,cmp3,Metal1,2,1,0,39
+Via1,b block generator,ic,Metal1,2,0,0,8
+Via1,b block generator,ic,Metal1,2,0,1,1
+Via1,b block generator,ic,Metal1,2,1,0,226
+Via1,b block generator,midref,Metal1,2,0,0,40
+Via1,b block generator,midref,Metal1,2,1,0,18
+Via1,b block generator,ramp,Metal1,2,0,1,1
+Via1,b block generator,ramp,Metal1,2,1,0,2
+Via1,b block generator,sw0,Metal1,2,1,0,13
+Via1,b block generator,sw0,Metal1,2,1,1,1
+Via1,b block generator,sw1,Metal1,2,1,0,13
+Via1,b block generator,sw1,Metal1,2,1,1,1
+Via1,b block generator,sw2,Metal1,2,1,0,13
+Via1,b block generator,sw2,Metal1,2,1,1,1
+Via1,b block generator,sw3,Metal1,2,1,0,13
+Via1,b block generator,sw3,Metal1,2,1,1,1
+Via1,b block generator,vrlo,Metal1,2,1,0,55
+Via1,c library cell,dig,Metal1,2,0,0,15
+Via1,c library cell,dig,Metal1,2,1,0,6
+Via1,r router,dig,Metal1,1,0,0,24
+Via1,r router,dig,Metal1,2,0,0,192
+Via1,r router,dig,Metal1,2,0,1,5
+Via1,r router,dig,Metal1,2,1,0,86
+Via2,a top wiring,top,Metal2,2,1,0,86
+Via2,b block generator,bias,Metal2,2,1,0,131
+Via2,b block generator,cmp0,Metal2,2,1,0,33
+Via2,b block generator,cmp1,Metal2,2,1,0,33
+Via2,b block generator,cmp2,Metal2,2,1,0,33
+Via2,b block generator,cmp3,Metal2,2,1,0,33
+Via2,b block generator,ic,Metal2,2,0,0,4
+Via2,b block generator,ic,Metal2,2,1,0,92
+Via2,b block generator,ic,Metal2,2,1,1,1
+Via2,b block generator,midref,Metal2,2,1,0,18
+Via2,b block generator,ramp,Metal2,2,1,0,1
+Via2,b block generator,sw0,Metal2,2,1,0,7
+Via2,b block generator,sw0,Metal2,2,1,1,1
+Via2,b block generator,sw1,Metal2,2,1,0,7
+Via2,b block generator,sw1,Metal2,2,1,1,1
+Via2,b block generator,sw2,Metal2,2,1,0,7
+Via2,b block generator,sw2,Metal2,2,1,1,1
+Via2,b block generator,sw3,Metal2,2,1,0,7
+Via2,b block generator,sw3,Metal2,2,1,1,1
+Via2,b block generator,vrlo,Metal2,2,1,0,19
+Via2,r router,dig,Metal2,2,0,0,140
+Via2,w island wrapper,dig,Metal2,2,1,0,21
+Via3,a top wiring,top,Metal3,2,1,0,31
+Via3,b block generator,ic,Metal3,2,1,1,1
+Via3,b block generator,midref,Metal3,2,1,0,1
+Via3,b block generator,sw0,Metal3,2,1,0,2
+Via3,b block generator,sw0,Metal3,2,1,1,1
+Via3,b block generator,sw1,Metal3,2,1,0,2
+Via3,b block generator,sw1,Metal3,2,1,1,1
+Via3,b block generator,sw2,Metal3,2,1,0,2
+Via3,b block generator,sw2,Metal3,2,1,1,1
+Via3,b block generator,sw3,Metal3,2,1,0,2
+Via3,b block generator,sw3,Metal3,2,1,1,1
+Via4,a top wiring,top,Metal4,2,1,0,2
+Via4,b block generator,ic,Metal4,2,1,1,1
+Via4,b block generator,sw0,Metal4,2,1,0,3
+Via4,b block generator,sw1,Metal4,2,1,0,3
+Via4,b block generator,sw2,Metal4,2,1,0,3
+Via4,b block generator,sw3,Metal4,2,1,0,3

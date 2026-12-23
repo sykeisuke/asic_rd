@@ -1,0 +1,98 @@
+pex_gds_sha256 = ea404ccd700088e2
+──────────────────────────── Command line arguments ────────────────────────────
+extract.py                                                                      
+───────────────────────────────── Input Layout ─────────────────────────────────
+[00:45:34] INFO     LVSDB input file passed, bypassing LVS       kpex_cli.py:407
+──────────────────────────────── Prepare LVSDB ─────────────────────────────────
+[00:45:34] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'comp'                                            
+[00:45:34] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'nwell'                                           
+[00:45:34] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'contact'                                         
+[00:45:34] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via1'                                            
+[00:45:34] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via4'                                            
+─────────────────────── Non-empty layers in LVS database ───────────────────────
+───────────────────────────── kpex/2.5D PEX Engine ─────────────────────────────
+[00:45:34] WARNING  Can't find GDS pair for layer M1-Poly       tech_info.py:261
+[00:45:34] WARNING  Can't find GDS pair for layer Via1_con      tech_info.py:261
+[00:45:34] WARNING  Can't find GDS pair for layer Via2_con      tech_info.py:261
+[00:45:34] WARNING  Can't find GDS pair for layer Via3_con      tech_info.py:261
+[00:45:34] WARNING  Can't find GDS pair for layer Via4_ncap     tech_info.py:261
+─────────────────── kpex/2.5D extracted netlist (CSV format) ───────────────────
+──────────────────────────── Extracted netlist CSV ─────────────────────────────
+────────────────── kpex/2.5D extracted netlist (SPICE format) ──────────────────
+──────────────────────────── Command line arguments ────────────────────────────
+───────────────────────────────── Input Layout ─────────────────────────────────
+──────────────────────────────── Prepare LVSDB ─────────────────────────────────
+[00:45:37] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'comp'                                            
+[00:45:37] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'nwell'                                           
+[00:45:37] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'contact'                                         
+[00:45:37] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via1'                                            
+[00:45:37] WARNING  Unable to find info about extracted   lvsdb_extractor.py:218
+                    LVS layer 'via4'                                            
+─────────────────────── Non-empty layers in LVS database ───────────────────────
+───────────────────────────── kpex/2.5D PEX Engine ─────────────────────────────
+[00:45:37] WARNING  Can't find GDS pair for layer M1-Poly       tech_info.py:261
+[00:45:37] WARNING  Can't find GDS pair for layer Via1_con      tech_info.py:261
+[00:45:37] WARNING  Can't find GDS pair for layer Via2_con      tech_info.py:261
+[00:45:37] WARNING  Can't find GDS pair for layer Via3_con      tech_info.py:261
+[00:45:37] WARNING  Can't find GDS pair for layer Via4_ncap     tech_info.py:261
+─────────────────── kpex/2.5D extracted netlist (CSV format) ───────────────────
+──────────────────────────── Extracted netlist CSV ─────────────────────────────
+────────────────── kpex/2.5D extracted netlist (SPICE format) ──────────────────
+pex_kpex_5lm_lvs = match
+pex_mim_m4m5_overlap_avss_tap_ff = 18.5750
+pex_mim_m4m5_overlap_avss_vrlo_ff = 65.5750
+pex_mos_real = 11
+pex_mos_dummies = 9
+pex_mos_fingers_total = 64
+pex_res_real = 55
+pex_res_dummies = 5
+pex_mims_magic = 2
+pex_mos_w_max_dev = 0.000000
+pex_mos_nf_mismatches = 0
+pex_klayout_vs_magic_sd_area_max_dev = 0.000000
+pex_stray_nets = 0 (none)
+pex_magic_cc_caps_count = 216
+pex_magic_cc_total_ff = 144.819
+pex_kpex_25d_total_ff = 91.671
+pex_rdiv_nodes_c_magic_ff = 32.284
+pex_rdiv_nodes_c_kpex_ff = 17.111
+pex_c_vrlo_magic_ff = 31.949   (kpex: 28.407, kpex+poly: 98.647)
+pex_c_tap_magic_ff = 20.484   (kpex: 15.036, kpex+poly: 38.182)
+pex_c_g_magic_ff = 16.021   (kpex: 10.314, kpex+poly: 20.656)
+pex_c_d1_magic_ff = 13.350   (kpex: 10.783, kpex+poly: 15.946)
+pex_c_ts_magic_ff = 6.757   (kpex: 6.609, kpex+poly: 7.007)
+pex_c_pb_magic_ff = 6.540   (kpex: 4.278, kpex+poly: 9.117)
+pex_c_ib_magic_ff = 2.564   (kpex: 1.970, kpex+poly: 3.103)
+pex_pair_avss_vrlo_ff = magic:19.9451 kpex:22.5039
+pex_pair_avss_tap_ff = magic:14.1441 kpex:11.9688
+pex_pair_avss_g_ff = magic:8.3973 kpex:4.6871
+pex_pair_avss_d1_ff = magic:6.9562 kpex:5.6010
+pex_pair_avdd_ts_ff = magic:0.3724 kpex:0.2299
+pex_pair_avdd_pb_ff = magic:3.6825 kpex:1.0636
+pex_pair_avdd_tap_ff = magic:2.4691 kpex:0.7429
+pex_pair_avdd_vrlo_ff = magic:4.0264 kpex:2.0907
+pex_pair_g_vrlo_ff = magic:2.3734 kpex:1.5364
+pex_pair_tap_vrlo_ff = magic:1.1309 kpex:0.3524
+pex_pair_d1_g_ff = magic:1.5252 kpex:1.1382
+pex_pair_d1_ts_ff = magic:2.2092 kpex:2.1082
+pex_pair_g_ts_ff = magic:2.3484 kpex:2.2528
+pex_pair_avss_ib_ff = magic:1.8637 kpex:1.4584
+pex_pair_avss_pb_ff = magic:1.1993 kpex:2.1471
+pex_rc_r_vrlo_dump_est_ohm = 13.73 (1 mA dump IR = 13.73 mV)
+pex_rc_r_tap_est_ohm = 36.9 (0.0096 % of 386 kohm R_tap)
+pex_rc_r_ota_bound_ohm = 93.9 (tau_g=1.50 ps, tau_d1=1.25 ps)
+pex_rc_r_sup_bound_ohm = 11.16 (15 uA DC IR = 167.4 uV)
+pex_magic_rc_total_resistors = 129
+pex_magic_rc_signal_nets_split = none
+pex_magic_rc_avdd = count:29 min:1.00 max:104.6 ohm
+pex_magic_rc_avss = count:100 min:0.03 max:18939.6 ohm
+Wrote build/vrlo_ref_pex.spice and data/pex_summary.json

@@ -1,0 +1,25 @@
+ramp_simple_census_GateContact = 1cut:3 2cut:0 more:0 (connections 3, cuts 3)
+ramp_simple_census_ResContact = 1cut:0 2cut:0 more:0 (connections 0, cuts 0)
+ramp_simple_census_SDContact = 1cut:4 2cut:0 more:3 (connections 7, cuts 56)
+ramp_simple_census_Via1 = 1cut:5 2cut:0 more:2 (connections 7, cuts 13)
+ramp_simple_census_Via2 = 1cut:3 2cut:0 more:2 (connections 5, cuts 11)
+ramp_simple_census_Via3 = 1cut:0 2cut:0 more:3 (connections 3, cuts 12)
+ramp_simple_census_Via4 = 1cut:0 2cut:0 more:9 (connections 9, cuts 106)
+ramp_simple_census_Via4_MIM = 1cut:0 2cut:0 more:73 (connections 73, cuts 2628)
+ramp_simple_single_cut_connections = 11
+ramp_simple_single_cut_sd_contacts = 4
+REPORT: single cut GateContact x=49.900 y=2.200 net=rst reason=unexplained
+REPORT: single cut GateContact x=49.100 y=3.700 net=vss reason=unexplained
+REPORT: single cut GateContact x=50.700 y=3.700 net=vss reason=unexplained
+REPORT: single cut SDContact x=48.700 y=2.950 net=vramp reason=unexplained
+REPORT: single cut SDContact x=49.500 y=2.950 net=vramp reason=unexplained
+REPORT: single cut SDContact x=50.300 y=2.950 net=vrlo reason=unexplained
+REPORT: single cut SDContact x=51.100 y=2.950 net=vrlo reason=unexplained
+REPORT: single cut Via1 x=49.900 y=2.200 net=rst reason=unexplained
+REPORT: single cut Via1 x=48.700 y=2.950 net=vramp reason=unexplained
+REPORT: single cut Via1 x=49.500 y=2.950 net=vramp reason=unexplained
+REPORT: single cut Via1 x=50.300 y=2.950 net=vrlo reason=unexplained
+REPORT: single cut Via1 x=51.100 y=2.950 net=vrlo reason=unexplained
+REPORT: single cut Via2 x=49.900 y=2.200 net=rst reason=unexplained
+REPORT: single cut Via2 x=44.800 y=2.950 net=vramp reason=unexplained
+REPORT: single cut Via2 x=55.000 y=2.950 net=vrlo reason=unexplained

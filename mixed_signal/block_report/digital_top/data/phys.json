@@ -1,0 +1,69 @@
+{
+ "source": "digital/asic_digital_top/physical/final_views/metrics.csv",
+ "die_um": [
+  239.44,
+  257.36
+ ],
+ "util_pct": 36.959599999999995,
+ "stdcells": 954,
+ "instances": 2832,
+ "flops": 108,
+ "tie": 108,
+ "logic": 259,
+ "clock": 20,
+ "timing_buf": 21,
+ "tap": 438,
+ "fill": 1878,
+ "setup_ns": 43.24550440153482,
+ "hold_ns": 0.3643705440503757,
+ "power_mw": 1.4596192631870508,
+ "wire_mm": 19.517,
+ "vias": 3347,
+ "corners": [
+  "min_ss_125C_3v00",
+  "nom_ss_125C_3v00",
+  "max_ss_125C_3v00",
+  "min_tt_025C_3v30",
+  "nom_tt_025C_3v30",
+  "max_tt_025C_3v30",
+  "min_ff_n40C_3v60",
+  "nom_ff_n40C_3v60",
+  "max_ff_n40C_3v60"
+ ],
+ "setup": [
+  43.28304948075423,
+  43.266277119002254,
+  43.24550440153482,
+  43.7154609329715,
+  43.70269958507634,
+  43.68742646853922,
+  43.98532507164547,
+  43.974698904731646,
+  43.96198729482939
+ ],
+ "hold": [
+  0.619324387081933,
+  0.6251696004495959,
+  0.6321523483604614,
+  0.46381805264877574,
+  0.46802135713888415,
+  0.4731176695441058,
+  0.3643705440503757,
+  0.3676357655692963,
+  0.37153253747363635
+ ],
+ "zero": {
+  "timing__setup_vio__count": 0,
+  "timing__hold_vio__count": 0,
+  "route__drc_errors": 0,
+  "klayout__drc_error__count": 0,
+  "magic__drc_error__count": 0,
+  "design__lvs_error__count": 0,
+  "antenna__violating__nets": 0,
+  "design__disconnected_pin__count": 0,
+  "design__max_slew_violation__count": 0,
+  "design__max_cap_violation__count": 0,
+  "design__max_fanout_violation__count": 0,
+  "design__xor_difference__count": 0
+ }
+}

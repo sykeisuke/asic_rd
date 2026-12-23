@@ -1,0 +1,9 @@
+{
+  "typ_r": 1.0,
+  "typ_delta_mean_mv": 0.00301,
+  "typ_delta_std_mv": 0.00261,
+  "mchr_ff_err_r": 1.0,
+  "mchr_ff_hr_r": 1.0,
+  "mchr_ss_err_r": 1.0,
+  "mchr_ss_hr_r": 1.0
+}

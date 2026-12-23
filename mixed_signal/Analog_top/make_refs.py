@@ -49,13 +49,13 @@ def rename_net(line, a, b):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    # comparator (../comparator: the sized core's ten devices + XBUF5 / XBUF6)
+    # comparator (../comparator: PMOS 5T OTA + three skewed inverters, 11 devices, ADR 0033)
     src = getsub(os.path.join(MS, "comparator", "comparator.spice"), "comparator")
     assert src[0].split() == [".subckt", "comparator", "inp", "inn", "dout", "clk", "vdd", "vss", "nbias",
                               "pbias"], src[0]
     body = [rename_net(ln, "pbias", "ibias") for ln in src[1:-1]]
     assert not any(t in ("clk", "nbias") for ln in body for t in ln.split()), "clk / nbias used in comparator"
-    assert len(body) == 12, "comparator: %d devices, expected 12" % len(body)
+    assert len(body) == 11, "comparator: %d devices, expected 11" % len(body)
     ref = ([".subckt comparator_d inp inn ibias dout vdd vss"] + body
            + ["XREFP ibias ibias vdd vdd pfet_03v3 L=0.28u W=1u nf=1 m=1", ".ends comparator_d"])
     with open(os.path.join(OUT, "ref_comparator_d.spice"), "w") as f:
@@ -66,7 +66,7 @@ def main():
     b = [ln.split() for ln in sw_d[1:-1] if ln.split() and not ln.startswith("*")]
     if sorted(a) == sorted(b) and sw_d[0].split()[2:] == ref[0].split()[2:]:
         print("PASS: schematic: make_refs: ref_comparator_d (comparator.spice + ibias + XREFP) equals "
-              "../comparator/comparator_d.spice device for device (13 devices, ports %s)" % " ".join(ref[0].split()[2:]))
+              "../comparator/comparator_d.spice device for device (12 devices, ports %s)" % " ".join(ref[0].split()[2:]))
     else:
         print("FAIL: schematic: make_refs: ref_comparator_d differs from ../comparator/comparator_d.spice")
     # bias generator

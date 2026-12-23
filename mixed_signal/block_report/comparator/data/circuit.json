@@ -1,0 +1,173 @@
+{
+ "source": "mixed_signal/comparator/comparator.spice, comparator_d.spice + intent.py (design currents)",
+ "macro_i_b_ua": 3.25,
+ "i_b_ua": 1.93077,
+ "macro_ua": {
+  "xtail": 33.0,
+  "xinp": 16.5,
+  "xinn": 16.5,
+  "xloadd": 16.5,
+  "xloadm": 16.5,
+  "xinv1n": 23.0,
+  "xinv2p": 0.0,
+  "xinv3n": 0.0
+ },
+ "intent_ua": {
+  "xtail": 20.0,
+  "xinp": 9.9,
+  "xinn": 9.9,
+  "xloadd": 9.9,
+  "xloadm": 9.9,
+  "xinv1n": 23.0,
+  "xinv2p": 31.0,
+  "xinv3n": 0.0
+ },
+ "tracking_only": [
+  "xinv1n",
+  "xinv2p",
+  "xinv3n"
+ ],
+ "devices": {
+  "XINP": {
+   "d": "left",
+   "g": "inp",
+   "s": "tail",
+   "b": "vdd",
+   "model": "pfet_03v3",
+   "L": "0.32u",
+   "W": "12u",
+   "nf": 12
+  },
+  "XINN": {
+   "d": "outa",
+   "g": "inn",
+   "s": "tail",
+   "b": "vdd",
+   "model": "pfet_03v3",
+   "L": "0.32u",
+   "W": "12u",
+   "nf": 12
+  },
+  "XLOADD": {
+   "d": "left",
+   "g": "left",
+   "s": "vss",
+   "b": "vss",
+   "model": "nfet_03v3",
+   "L": "0.36u",
+   "W": "0.5u",
+   "nf": 1
+  },
+  "XLOADM": {
+   "d": "outa",
+   "g": "left",
+   "s": "vss",
+   "b": "vss",
+   "model": "nfet_03v3",
+   "L": "0.36u",
+   "W": "0.5u",
+   "nf": 1
+  },
+  "XTAIL": {
+   "d": "tail",
+   "g": "pbias",
+   "s": "vdd",
+   "b": "vdd",
+   "model": "pfet_03v3",
+   "L": "0.28u",
+   "W": "11u",
+   "nf": 11
+  },
+  "XINV1N": {
+   "d": "outb",
+   "g": "outa",
+   "s": "vss",
+   "b": "vss",
+   "model": "nfet_03v3",
+   "L": "0.36u",
+   "W": "1.5u",
+   "nf": 3
+  },
+  "XINV1P": {
+   "d": "outb",
+   "g": "outa",
+   "s": "vdd",
+   "b": "vdd",
+   "model": "pfet_03v3",
+   "L": "0.36u",
+   "W": "0.22u",
+   "nf": 1
+  },
+  "XINV2N": {
+   "d": "outc",
+   "g": "outb",
+   "s": "vss",
+   "b": "vss",
+   "model": "nfet_03v3",
+   "L": "0.36u",
+   "W": "0.22u",
+   "nf": 1
+  },
+  "XINV2P": {
+   "d": "outc",
+   "g": "outb",
+   "s": "vdd",
+   "b": "vdd",
+   "model": "pfet_03v3",
+   "L": "0.36u",
+   "W": "2u",
+   "nf": 2
+  },
+  "XINV3N": {
+   "d": "dout",
+   "g": "outc",
+   "s": "vss",
+   "b": "vss",
+   "model": "nfet_03v3",
+   "L": "0.36u",
+   "W": "1.5u",
+   "nf": 3
+  },
+  "XINV3P": {
+   "d": "dout",
+   "g": "outc",
+   "s": "vdd",
+   "b": "vdd",
+   "model": "pfet_03v3",
+   "L": "0.36u",
+   "W": "0.22u",
+   "nf": 1
+  }
+ },
+ "bias_diode": {
+  "d": "ibias",
+  "g": "ibias",
+  "s": "vdd",
+  "b": "vdd",
+  "model": "pfet_03v3",
+  "L": "0.28u",
+  "W": "1u",
+  "nf": 1
+ },
+ "run_sch": "runs/comparator-schematic/20261130T083601Z",
+ "ngspice_macro_ua": {
+  "xtail": 29.6879,
+  "xinp": 14.8439,
+  "xinn": 14.8439,
+  "xloadd": 14.8439,
+  "xloadm": 14.8439,
+  "xinv1n": 23.1743,
+  "xinv2p": 0.0,
+  "xinv3n": 0.0
+ },
+ "ngspice_ib_ua": {
+  "xtail": 16.8917,
+  "xinp": 8.4459,
+  "xinn": 8.4459,
+  "xloadd": 8.4459,
+  "xloadm": 8.4459,
+  "xinv1n": 23.0933,
+  "xinv2p": 30.4998,
+  "xinv3n": 0.0023
+ }
+}

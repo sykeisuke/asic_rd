@@ -12,12 +12,26 @@ signs it off with the PDK's own KLayout decks.
 make gf-inverter                  # draw INV_GF, render, KLayout DRC + LVS
 ./scripts/sim.sh gf-inverter      # same, recorded in runs/gf-inverter/latest/metrics.json
 ./scripts/sim.sh gf-comparator    # CMP_LP: draw, DRC, LVS, pin check, extraction
+./scripts/sim.sh comparator-layout   # comparator_d: generator-routed and auto-routed (LibreLane)
 ```
+
+**`comparator_d`**, the `Analog_top` comparator, is drawn twice from one row
+description: once **generator-routed** (`comparator_d`, one cell) and once
+**auto-routed** (`comparator_pnr`, three row macros routed by LibreLane /
+OpenROAD). The layouts, placement rules, scripted vs router decisions, area,
+parasitics and run records are in **[REPORT.md](REPORT.md)**. That report
+also explains the names: "generator-routed" replaces the earlier
+"hand-routed", and the `hand` / `pnr` keys stay.
 
 | | |
 | --- | --- |
 | `gfp_misc/cells/inverter.py` | the cell: `INV_GF`, a `@gf.cell` factory |
 | `gfp_misc/cells/comparator.py` | the cell: `CMP_LP`, the 8-bit minimum-power comparator of `../../comparator_lp/cmp_lp.spice` |
+| `gfp_misc/cells/comparator_d.py` | `ROWS` (the comparator's finger rows) and the generator-routed cell `comparator_d` |
+| `gfp_misc/cells/comparator_pnr.py` | the same rows as three LibreLane macros (`cmp_row_n`, `cmp_row_p1`, `cmp_row_p2`) |
+| `librelane/` | `build_pnr.py` (LEF, top netlist, config), `harden.sh`, `collect.py`: the auto-routed `comparator_pnr` |
+| `pin_names.py`, `check-comparator-layout.awk` | net-name check and PASS/FAIL lines of `comparator-layout` |
+| `assets/` | renders of the comparator layouts used by `REPORT.md` |
 | `INV_GF.spice` | LVS reference, the devices of `../spice/INV.spice` |
 | `build.py` | headless build of either cell (`python3 build.py [CMP_LP]`); generates `CMP_LP`'s LVS reference from `cmp_lp.spice`; `--control` writes the swapped-pin control |
 | `extract.py` | kpex extraction of `CMP_LP` into the drop-in `build/CMP_LP_pex.spice`; `--names` is the pin/net-name check |
